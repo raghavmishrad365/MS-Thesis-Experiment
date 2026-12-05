@@ -1,0 +1,37 @@
+{
+ "name": "drybean_smoke",
+ "dataset": "dry_bean",
+ "selected_at": "2026-10-02",
+ "n": 7,
+ "rule": {
+  "source": "Dry Bean test split outside the core set; one instance per predicted class, random.Random(42)",
+  "purpose": "pre-freeze smoke test of the Dry Bean prompt and parser; never scored in the study"
+ },
+ "true_label_counts": {
+  "BARBUNYA": 1,
+  "BOMBAY": 1,
+  "CALI": 1,
+  "DERMASON": 1,
+  "HOROZ": 1,
+  "SEKER": 1,
+  "SIRA": 1
+ },
+ "predicted_label_counts": {
+  "BARBUNYA": 1,
+  "BOMBAY": 1,
+  "CALI": 1,
+  "DERMASON": 1,
+  "HOROZ": 1,
+  "SEKER": 1,
+  "SIRA": 1
+ },
+ "row_ids": [
+  1347,
+  2419,
+  3851,
+  4859,
+  6960,
+  8652,
+  10226
+ ]
+}

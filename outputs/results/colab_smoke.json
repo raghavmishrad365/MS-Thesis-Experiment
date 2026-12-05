@@ -1,0 +1,232 @@
+{
+  "conditions": {
+    "phi3_mini:INT4": {
+      "n_gpu_layers": -1,
+      "n_gpu_layers_probed": false,
+      "exit_code": 0,
+      "model": {
+        "status": "first Colab build, recorded",
+        "sha256": "357562e7660e2bc593e4c77a558d290ce8b7ec95b590f1efd142f9075fd2db50",
+        "identical_to_local_build": true
+      },
+      "stats": {
+        "explanation": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 2.5,
+          "tokens_per_second": 47.2
+        },
+        "label": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 0.8,
+          "tokens_per_second": 40.4
+        }
+      },
+      "at": "2026-10-14 17:09"
+    },
+    "phi3_mini:INT8": {
+      "n_gpu_layers": -1,
+      "n_gpu_layers_probed": false,
+      "exit_code": 0,
+      "model": {
+        "status": "first Colab build, recorded",
+        "sha256": "902db762343372e4c086f33221227865f6921e122e6787ecbee7d1c8baf4ea4f",
+        "identical_to_local_build": true
+      },
+      "stats": {
+        "explanation": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 3.1,
+          "tokens_per_second": 39.6
+        },
+        "label": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 0.9,
+          "tokens_per_second": 35.6
+        }
+      },
+      "at": "2026-10-14 17:13"
+    },
+    "phi3_mini:FP16": {
+      "n_gpu_layers": -1,
+      "n_gpu_layers_probed": false,
+      "exit_code": 0,
+      "model": {
+        "status": "FP16 matches the Hugging Face sha256"
+      },
+      "stats": {
+        "explanation": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 4.9,
+          "tokens_per_second": 25.7
+        },
+        "label": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 1.4,
+          "tokens_per_second": 22.7
+        }
+      },
+      "at": "2026-10-14 17:15"
+    },
+    "llama3_8b:INT4": {
+      "n_gpu_layers": -1,
+      "n_gpu_layers_probed": false,
+      "exit_code": 0,
+      "model": {
+        "status": "first Colab build, recorded",
+        "sha256": "588bf4e0bbf6cc48078436e55bff84152f04c5476733803a90764f2cdeebb373",
+        "identical_to_local_build": true
+      },
+      "stats": {
+        "explanation": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 5.3,
+          "tokens_per_second": 29.4
+        },
+        "label": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 0.4,
+          "tokens_per_second": 8.1
+        }
+      },
+      "at": "2026-10-14 17:40"
+    },
+    "llama3_8b:INT8": {
+      "n_gpu_layers": -1,
+      "n_gpu_layers_probed": false,
+      "exit_code": 0,
+      "model": {
+        "status": "first Colab build, recorded",
+        "sha256": "246eec0b2e0c189803e41bbc362a07882c29fdf1e3a31da12ba277fae2f5d52d",
+        "identical_to_local_build": true
+      },
+      "stats": {
+        "explanation": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 5.9,
+          "tokens_per_second": 24.7
+        },
+        "label": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 0.4,
+          "tokens_per_second": 7.3
+        }
+      },
+      "at": "2026-10-14 17:47"
+    },
+    "llama3_8b:FP16": {
+      "n_gpu_layers": 32,
+      "n_gpu_layers_probed": true,
+      "exit_code": 0,
+      "model": {
+        "status": "FP16 matches the Hugging Face sha256"
+      },
+      "stats": {
+        "explanation": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 16.6,
+          "tokens_per_second": 9.1
+        },
+        "label": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 1.2,
+          "tokens_per_second": 2.9
+        }
+      },
+      "at": "2026-10-14 17:59"
+    },
+    "phi3_mini:BNB8": {
+      "n_gpu_layers": null,
+      "n_gpu_layers_probed": false,
+      "exit_code": 0,
+      "model": {
+        "status": "Hugging Face weights at the pinned revision (loaded by the runner)"
+      },
+      "stats": {
+        "explanation": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 12.8,
+          "tokens_per_second": 9.8
+        },
+        "label": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 0.8,
+          "tokens_per_second": 7.5
+        }
+      },
+      "at": "2026-10-14 18:03"
+    },
+    "phi3_mini:BNB4": {
+      "n_gpu_layers": null,
+      "n_gpu_layers_probed": false,
+      "exit_code": 0,
+      "model": {
+        "status": "Hugging Face weights at the pinned revision (loaded by the runner)"
+      },
+      "stats": {
+        "explanation": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 6.6,
+          "tokens_per_second": 17.8
+        },
+        "label": {
+          "n": 5,
+          "format_failed": 0,
+          "retries": 0,
+          "mean_seconds": 0.6,
+          "tokens_per_second": 9.4
+        }
+      },
+      "at": "2026-10-14 18:05"
+    }
+  },
+  "environment": {
+    "site": "colab",
+    "hostname": "24046e853546",
+    "os": "Linux 6.6.122+ (#1 SMP Thu Apr 30 18:17:14 UTC 2026)",
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cpus": 2,
+    "ram_gb": 13.6,
+    "gpu": {
+      "name": "Tesla T4",
+      "memory_total": "15360 MiB",
+      "driver": "580.82.07"
+    },
+    "python": "3.11.17",
+    "llama_cpp_python": "0.3.19",
+    "llama_cpp_system_info": "CUDA : ARCHS = 700,750,800,860,890,900 | FORCE_MMQ = 1 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+    "numpy": "2.4.6",
+    "pyyaml": "6.0.3",
+    "in_colab": true
+  }
+}

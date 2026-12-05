@@ -1,0 +1,15 @@
+{task} Below are the feature values of one {unit} and the classifier's prediction for it. Your job is to explain the prediction to a business analyst.
+
+Feature descriptions:
+{feature_descriptions}
+
+Feature values of this {unit}:
+{feature_values}
+
+Classifier prediction: {predicted_label}
+
+Explain this prediction. Name the {n_drivers} features that most influenced it, in order of importance, most important first. Write each feature on its own line in exactly this format:
+
+<rank>. <feature name>: <direction> because <one short sentence>
+
+where <feature name> is copied exactly from the list above and <direction> is either "increases" or "decreases", stating whether this feature's value increases or decreases {direction_frame}. Give exactly {n_drivers} lines and no other text.

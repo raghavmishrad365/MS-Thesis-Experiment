@@ -1,0 +1,116 @@
+# Parser rules v0.2 (PLAN.md Phase 2 week 4 item 5; proposal 7.5). Frozen at the end of Phase 2.
+# The parser reads a narrative line by line. A line is an item when it matches
+# ranked_item_pattern or unranked_item_pattern; inside the item body the first direction word
+# (direction_words) fixes the direction and the text before it is the feature text. Feature
+# texts are normalised (lower case, letters and digits only) and resolved against the canonical
+# names and then the alias table (exact match, then longest substring). Unrecognised names are
+# kept as named drivers so that an invented feature counts as a hallucinated driver, never as a
+# format failure. v0.2 (19 Sep 2026) changed only the label-matching rule after the FP16 pilot.
+# Dash characters inside patterns are written as \u escapes (repository rule: no literal en or
+# em dashes in any file); Python's re module decodes them.
+
+version: "0.2"
+
+# Format check (retry trigger). A narrative passes when at least format_min_items items carry
+# both a feature text and a direction. DECIDED 1 Oct 2026 (decision 14): 1, because Table 7.1 treats
+# narratives naming three or fewer drivers as valid for every metric except rank agreement, so a
+# short list is not a format failure. Set to 4 or 5 for a strict reading.
+format_min_items: 1
+
+# Item patterns (Python re). A ranked item is a rank number followed by a body; an unranked item
+# is a bullet followed by a body. Inside the body the parser looks for the first direction word
+# within direction_scan_words words; the text before it is the feature text. If no direction
+# word is found, the feature text ends at the first character of feature_end_separator_pattern.
+# Feature texts longer than max_feature_words words are sentences, not labels; the line is ignored.
+ranked_item_pattern: '^\s*\**\s*(?P<rank>\d{1,2})\s*[.):]\s*(?P<body>.+?)\s*$'
+unranked_item_pattern: '^\s*[-*\u2022]\s*(?P<body>.+?)\s*$'
+feature_end_separator_pattern: '[:\-\u2013\u2014(]'
+strip_characters: ':-\u2013\u2014(,;*"'' `'
+direction_scan_words: 10
+max_feature_words: 8
+
+direction_words:
+  increases: [increases, increase, increased, increasing, raises, raise, raised, raising, higher, positive, positively, supports, supporting, boosts, boost, boosted, favours, favors, towards, toward, strengthens, adds]
+  decreases: [decreases, decrease, decreased, decreasing, lowers, lower, lowered, lowering, reduces, reduce, reduced, reducing, negative, negatively, opposes, opposing, weakens, against, away, hurts, discourages, diminishes]
+
+# Aliases: normalised wording a model might use (lower case, letters and digits only) mapped to
+# the canonical column name. Canonical names themselves are matched automatically after the same
+# normalisation, so "Product Related Duration" and "productrelated_duration" both resolve.
+aliases:
+  online_shoppers:
+    pagevalue: PageValues
+    pagevalues: PageValues
+    averagepagevalue: PageValues
+    pagevaluesscore: PageValues
+    exitrate: ExitRates
+    exitrates: ExitRates
+    averageexitrate: ExitRates
+    bouncerate: BounceRates
+    bouncerates: BounceRates
+    averagebouncerate: BounceRates
+    productrelatedpages: ProductRelated
+    productrelatedpagesvisited: ProductRelated
+    productpages: ProductRelated
+    numberofproductrelatedpages: ProductRelated
+    productrelatedpageduration: ProductRelated_Duration
+    productrelatedpagesduration: ProductRelated_Duration
+    timeonproductrelatedpages: ProductRelated_Duration
+    productrelatedtime: ProductRelated_Duration
+    administrativepages: Administrative
+    administrativepagesvisited: Administrative
+    numberofadministrativepages: Administrative
+    administrativepageduration: Administrative_Duration
+    administrativepagesduration: Administrative_Duration
+    timeonadministrativepages: Administrative_Duration
+    informationalpages: Informational
+    informationalpagesvisited: Informational
+    numberofinformationalpages: Informational
+    informationalpageduration: Informational_Duration
+    informationalpagesduration: Informational_Duration
+    timeoninformationalpages: Informational_Duration
+    specialday: SpecialDay
+    specialdayproximity: SpecialDay
+    monthofvisit: Month
+    visitmonth: Month
+    operatingsystem: OperatingSystems
+    operatingsystems: OperatingSystems
+    os: OperatingSystems
+    browsertype: Browser
+    visitorregion: Region
+    geographicregion: Region
+    traffictype: TrafficType
+    trafficsource: TrafficType
+    visitortype: VisitorType
+    returningvisitor: VisitorType
+    newvisitor: VisitorType
+    weekendvisit: Weekend
+    isweekend: Weekend
+  dry_bean:
+    aspectratio: AspectRation
+    aspectration: AspectRation
+    majoraxis: MajorAxisLength
+    majoraxislength: MajorAxisLength
+    minoraxis: MinorAxisLength
+    minoraxislength: MinorAxisLength
+    equivalentdiameter: EquivDiameter
+    equivdiameter: EquivDiameter
+    convexarea: ConvexArea
+    shapefactor1: ShapeFactor1
+    shapefactor2: ShapeFactor2
+    shapefactor3: ShapeFactor3
+    shapefactor4: ShapeFactor4
+    roundness: roundness
+
+# Label matching (v0.2, 19 September 2026, after the FP16 pilot). The pilot showed Phi-3 answering
+# on its first line and then explaining, and the explanation mentions the other label, so a
+# whole-text single-label rule failed five of the first six answers. Rule now: (1) if a line
+# matches answer_line_pattern, the label on that line decides (longest phrase first, so
+# "No purchase" is consumed before "Purchase"); (2) otherwise the first line that contains exactly
+# one allowed label decides; (3) otherwise, if the whole text contains exactly one distinct label,
+# it decides; (4) otherwise a label format failure. The answer line is the model's stated answer;
+# later mentions are reasoning, not a second answer.
+label_matching:
+  case_insensitive: true
+  answer_line_pattern: '^\s*\**\s*prediction\s*\**\s*[:\-\u2013\u2014]\s*\**\s*(?P<answer>.+?)\s*\**\s*$'
+  fallback_first_line_with_single_label: true
+  fallback_whole_text_single_label: true

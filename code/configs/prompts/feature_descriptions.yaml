@@ -1,0 +1,65 @@
+# Dataset-specific text blocks used by the prompt templates (configs/prompts/*.txt).
+# Feature descriptions paraphrase the UCI repository documentation of each dataset
+# (Sakar et al., 2019; Koklu and Ozkan, 2020). Feature names are the exact column names,
+# which is what the parser's alias table maps back to. Frozen with the templates at the
+# end of Phase 2.
+
+online_shoppers:
+  task: "A classifier predicts whether an online shopping session ends with a purchase."
+  unit: session
+  labels:
+    0: "No purchase"
+    1: "Purchase"
+  direction_frame: "the likelihood of a purchase"
+  label_question: "Based on these feature values, predict whether this session ends with a purchase."
+  label_options: ["Purchase", "No purchase"]
+  features:
+    Administrative: "number of administrative (account management) pages visited in the session"
+    Administrative_Duration: "total seconds spent on administrative pages"
+    Informational: "number of informational (site and company information) pages visited"
+    Informational_Duration: "total seconds spent on informational pages"
+    ProductRelated: "number of product-related pages visited"
+    ProductRelated_Duration: "total seconds spent on product-related pages"
+    BounceRates: "average bounce rate of the pages visited (share of visitors who left from that page without another request)"
+    ExitRates: "average exit rate of the pages visited (share of page views that were the last of a session)"
+    PageValues: "average page value of the pages visited (a Google Analytics measure of how much the pages contributed to completed transactions)"
+    SpecialDay: "closeness of the visit to a special day such as Valentine's Day, from 0 (not close) to 1 (the day itself)"
+    Month: "month of the visit"
+    OperatingSystems: "operating system of the visitor, as an integer code"
+    Browser: "browser of the visitor, as an integer code"
+    Region: "geographic region of the visitor, as an integer code"
+    TrafficType: "traffic source that brought the visitor to the site, as an integer code"
+    VisitorType: "whether the visitor is new, returning, or other"
+    Weekend: "whether the visit took place at the weekend"
+
+dry_bean:
+  task: "A classifier predicts the variety of a dry bean from measurements of its image."
+  unit: bean
+  labels:
+    0: "BARBUNYA"
+    1: "BOMBAY"
+    2: "CALI"
+    3: "DERMASON"
+    4: "HOROZ"
+    5: "SEKER"
+    6: "SIRA"
+  direction_frame: "the likelihood of the predicted variety"
+  label_question: "Based on these feature values, predict the variety of this bean."
+  label_options: ["BARBUNYA", "BOMBAY", "CALI", "DERMASON", "HOROZ", "SEKER", "SIRA"]
+  features:
+    Area: "area of the bean region in pixels"
+    Perimeter: "perimeter of the bean region"
+    MajorAxisLength: "length of the longest line that can be drawn through the bean"
+    MinorAxisLength: "length of the longest line perpendicular to the major axis"
+    AspectRation: "ratio of the major axis length to the minor axis length"
+    Eccentricity: "eccentricity of the ellipse with the same moments as the region"
+    ConvexArea: "number of pixels in the smallest convex polygon containing the bean"
+    EquivDiameter: "diameter of a circle with the same area as the bean"
+    Extent: "ratio of the bean area to the area of its bounding box"
+    Solidity: "ratio of the bean area to its convex area"
+    roundness: "roundness computed as 4 pi Area over Perimeter squared"
+    Compactness: "equivalent diameter divided by the major axis length"
+    ShapeFactor1: "shape factor 1 (major axis length relative to area)"
+    ShapeFactor2: "shape factor 2 (minor axis length relative to area)"
+    ShapeFactor3: "shape factor 3 (area relative to the major axis squared)"
+    ShapeFactor4: "shape factor 4 (area relative to the product of the axes)"

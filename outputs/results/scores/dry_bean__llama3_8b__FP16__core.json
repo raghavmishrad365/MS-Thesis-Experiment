@@ -1,0 +1,229 @@
+{
+  "condition": "dry_bean__llama3_8b__FP16__core",
+  "dataset": "dry_bean",
+  "model": "llama3_8b",
+  "precision": "FP16",
+  "instances": "core",
+  "parser_version": "0.2",
+  "thresholds": [
+    "0.05",
+    "0.025",
+    "0.1"
+  ],
+  "explanation": {
+    "log": "dry_bean__llama3_8b__FP16__core__explanation.jsonl",
+    "run_ids": [
+      "42659382e30f",
+      "ca07a2c2676f",
+      "e39aacf4705a",
+      "fbee2ef0aacf"
+    ],
+    "n_resumes": 3,
+    "header_environment": {
+      "site": "colab",
+      "hostname": "24046e853546",
+      "os": "Linux 6.6.122+ (#1 SMP Thu Apr 30 18:17:14 UTC 2026)",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "logical_cpus": 2,
+      "ram_gb": 13.6,
+      "gpu": {
+        "name": "Tesla T4",
+        "memory_total": "15360 MiB",
+        "driver": "580.82.07"
+      },
+      "python": "3.11.17",
+      "llama_cpp_python": "0.3.19",
+      "llama_cpp_system_info": "CUDA : ARCHS = 700,750,800,860,890,900 | FORCE_MMQ = 1 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+      "numpy": "2.4.6",
+      "pyyaml": "6.0.3",
+      "in_colab": true
+    },
+    "model_file_sha256": "1716d233aae1f0277b8717769824a24155a60403e096a5cdd598288d77d46b63",
+    "retries": 0,
+    "by_threshold": {
+      "0.05": {
+        "threshold": "0.05",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 162,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.495,
+            "ci_low": 0.433,
+            "ci_high": 0.5529999999999999
+          },
+          "sign_agreement": {
+            "value": 0.8220338983050848,
+            "ci_low": 0.7861223064821199,
+            "ci_high": 0.856007624633431
+          },
+          "hallucinated_rate": {
+            "value": 0.646,
+            "ci_low": 0.613,
+            "ci_high": 0.676025
+          },
+          "omitted_rate": {
+            "value": 0.7199367088607594,
+            "ci_low": 0.6954720392454555,
+            "ci_high": 0.7408918592012619
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.8024691358024691,
+          "hallucinated_rate": 0.6459999999999999,
+          "omitted_rate": 0.7197083333333333
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.025": {
+        "threshold": "0.025",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 184,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.495,
+            "ci_low": 0.433,
+            "ci_high": 0.5529999999999999
+          },
+          "sign_agreement": {
+            "value": 0.818,
+            "ci_low": 0.7870068308091944,
+            "ci_high": 0.8493471820311423
+          },
+          "hallucinated_rate": {
+            "value": 0.5,
+            "ci_low": 0.467,
+            "ci_high": 0.531025
+          },
+          "omitted_rate": {
+            "value": 0.7208263539921831,
+            "ci_low": 0.7064587479270316,
+            "ci_high": 0.7336977432482428
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.8075181159420289,
+          "hallucinated_rate": 0.5,
+          "omitted_rate": 0.7303272005772006
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.1": {
+        "threshold": "0.1",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 104,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.495,
+            "ci_low": 0.433,
+            "ci_high": 0.5529999999999999
+          },
+          "sign_agreement": {
+            "value": 0.8,
+            "ci_low": 0.7526607766591329,
+            "ci_high": 0.8506538351151611
+          },
+          "hallucinated_rate": {
+            "value": 0.835,
+            "ci_low": 0.808,
+            "ci_high": 0.856
+          },
+          "omitted_rate": {
+            "value": 0.7208121827411168,
+            "ci_low": 0.6767540497725996,
+            "ci_high": 0.7574269760863129
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.8413461538461539,
+          "hallucinated_rate": 0.835,
+          "omitted_rate": 0.70875
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      }
+    },
+    "generation": {
+      "mean_completion_tokens": 144.025,
+      "mean_seconds": 14.8848,
+      "finish_reasons": {
+        "stop": 200
+      }
+    }
+  },
+  "label": {
+    "log": "dry_bean__llama3_8b__FP16__core__label.jsonl",
+    "run_ids": [
+      "42c2da54c5b0",
+      "740af9fd590f",
+      "c0e0e0137d40",
+      "d5a8ab8c8001"
+    ],
+    "n_resumes": 3,
+    "model_file_sha256": "1716d233aae1f0277b8717769824a24155a60403e096a5cdd598288d77d46b63",
+    "retries": 0,
+    "n_total": 200,
+    "n_label_format_failed": 0,
+    "n_scored": 200,
+    "label_format_failure_rate": 0.0,
+    "accuracy": {
+      "value": 0.135,
+      "ci_low": 0.095,
+      "ci_high": 0.185
+    },
+    "accuracy_counting_failures_as_misses": 0.135,
+    "stated_label_counts": {
+      "HOROZ": 200
+    }
+  }
+}

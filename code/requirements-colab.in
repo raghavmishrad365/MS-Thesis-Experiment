@@ -1,0 +1,11 @@
+# Colab-side dependencies (FP16 arms and the bitsandbytes cross-check).
+# torch is provided by the Colab image; record its version in the run log.
+# The versions used are written into every Colab log header.
+transformers
+accelerate
+bitsandbytes
+llama-cpp-python
+pyyaml
+pandas
+pyarrow
+tqdm

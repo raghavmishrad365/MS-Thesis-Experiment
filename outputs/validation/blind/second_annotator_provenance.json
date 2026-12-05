@@ -1,0 +1,15 @@
+{
+  "recorded": "2026-10-31",
+  "source": "Raghav Mishra, Author",
+  "statement": "The second annotator completed the annotation independently, without seeing the author's sheet, and returned the answers by email; the author pasted them into annotation_sheet_blind_second.xlsx so that the sheet layout was kept, which is why both files were last saved under the author's Excel account about two minutes apart.",
+  "thesis_wording": "a second annotator (not named)",
+  "original_email_attachment_in_repository": false,
+  "correction": {
+    "recorded": "2026-11-06",
+    "source": "Raghav Mishra, Author",
+    "statement": "The second annotator is the author's wife. She filled in a copy on the author's tablet and the author copied the answers into annotation_sheet_blind_second.xlsx. There was no email, which replaces that part of the statement of 31 October.",
+    "thesis_wording": "a second annotator, a member of the author's family (not named)",
+    "tablet_file_in_repository": false,
+    "independence": "Raghav Mishra stated on 6 November 2026 that she worked independently. No separate record shows this."
+  }
+}

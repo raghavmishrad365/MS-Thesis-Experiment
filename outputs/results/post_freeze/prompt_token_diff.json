@@ -1,0 +1,81 @@
+{
+  "gguf_model_file": "Phi-3-mini-4k-instruct-fp16.gguf",
+  "hf_repo": "microsoft/Phi-3-mini-4k-instruct",
+  "hf_revision": "f39ac1d28e925b323eae81227eaba4464caced4e",
+  "transformers": "5.19.0",
+  "same_chat_template_text": false,
+  "kinds": {
+    "explanation": {
+      "n": 200,
+      "identical_ids": 0,
+      "identical_text": 0,
+      "mean_tokens_gguf": 649.615,
+      "mean_tokens_hf": 648.615,
+      "difference_patterns": [
+        {
+          "pattern": "GGUF [1] against transformers [] at position 0",
+          "count": 200
+        }
+      ],
+      "examples": [
+        {
+          "row_id": "5",
+          "gguf_tail": "ood of a purchase. Give exactly 5 lines and no other text.<|end|>\n<|assistant|>\n",
+          "hf_tail": "ood of a purchase. Give exactly 5 lines and no other text.<|end|>\n<|assistant|>\n",
+          "gguf_head": "<s><|user|>\nA classifier predicts whethe",
+          "hf_head": "<|user|>\nA classifier predicts whether a"
+        },
+        {
+          "row_id": "54",
+          "gguf_tail": "ood of a purchase. Give exactly 5 lines and no other text.<|end|>\n<|assistant|>\n",
+          "hf_tail": "ood of a purchase. Give exactly 5 lines and no other text.<|end|>\n<|assistant|>\n",
+          "gguf_head": "<s><|user|>\nA classifier predicts whethe",
+          "hf_head": "<|user|>\nA classifier predicts whether a"
+        },
+        {
+          "row_id": "68",
+          "gguf_tail": "ood of a purchase. Give exactly 5 lines and no other text.<|end|>\n<|assistant|>\n",
+          "hf_tail": "ood of a purchase. Give exactly 5 lines and no other text.<|end|>\n<|assistant|>\n",
+          "gguf_head": "<s><|user|>\nA classifier predicts whethe",
+          "hf_head": "<|user|>\nA classifier predicts whether a"
+        }
+      ]
+    },
+    "label": {
+      "n": 200,
+      "identical_ids": 0,
+      "identical_text": 0,
+      "mean_tokens_gguf": 566.615,
+      "mean_tokens_hf": 565.615,
+      "difference_patterns": [
+        {
+          "pattern": "GGUF [1] against transformers [] at position 0",
+          "count": 200
+        }
+      ],
+      "examples": [
+        {
+          "row_id": "5",
+          "gguf_tail": "Do not write anything before or after the prediction line.<|end|>\n<|assistant|>\n",
+          "hf_tail": "Do not write anything before or after the prediction line.<|end|>\n<|assistant|>\n",
+          "gguf_head": "<s><|user|>\nA classifier predicts whethe",
+          "hf_head": "<|user|>\nA classifier predicts whether a"
+        },
+        {
+          "row_id": "54",
+          "gguf_tail": "Do not write anything before or after the prediction line.<|end|>\n<|assistant|>\n",
+          "hf_tail": "Do not write anything before or after the prediction line.<|end|>\n<|assistant|>\n",
+          "gguf_head": "<s><|user|>\nA classifier predicts whethe",
+          "hf_head": "<|user|>\nA classifier predicts whether a"
+        },
+        {
+          "row_id": "68",
+          "gguf_tail": "Do not write anything before or after the prediction line.<|end|>\n<|assistant|>\n",
+          "hf_tail": "Do not write anything before or after the prediction line.<|end|>\n<|assistant|>\n",
+          "gguf_head": "<s><|user|>\nA classifier predicts whethe",
+          "hf_head": "<|user|>\nA classifier predicts whether a"
+        }
+      ]
+    }
+  }
+}

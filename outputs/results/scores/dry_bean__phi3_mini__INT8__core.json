@@ -1,0 +1,229 @@
+{
+  "condition": "dry_bean__phi3_mini__INT8__core",
+  "dataset": "dry_bean",
+  "model": "phi3_mini",
+  "precision": "INT8",
+  "instances": "core",
+  "parser_version": "0.2",
+  "thresholds": [
+    "0.05",
+    "0.025",
+    "0.1"
+  ],
+  "explanation": {
+    "log": "dry_bean__phi3_mini__INT8__core__explanation.jsonl",
+    "run_ids": [
+      "00b2972a19b7",
+      "5d1cd5a464aa",
+      "9da0678b3800",
+      "a5f430b21263"
+    ],
+    "n_resumes": 3,
+    "header_environment": {
+      "site": "colab",
+      "hostname": "24046e853546",
+      "os": "Linux 6.6.122+ (#1 SMP Thu Apr 30 18:17:14 UTC 2026)",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "logical_cpus": 2,
+      "ram_gb": 13.6,
+      "gpu": {
+        "name": "Tesla T4",
+        "memory_total": "15360 MiB",
+        "driver": "580.82.07"
+      },
+      "python": "3.11.17",
+      "llama_cpp_python": "0.3.19",
+      "llama_cpp_system_info": "CUDA : ARCHS = 700,750,800,860,890,900 | FORCE_MMQ = 1 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+      "numpy": "2.4.6",
+      "pyyaml": "6.0.3",
+      "in_colab": true
+    },
+    "model_file_sha256": "902db762343372e4c086f33221227865f6921e122e6787ecbee7d1c8baf4ea4f",
+    "retries": 0,
+    "by_threshold": {
+      "0.05": {
+        "threshold": "0.05",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 180,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": -0.47700000000000004,
+            "ci_low": -0.5209999999999999,
+            "ci_high": -0.433
+          },
+          "sign_agreement": {
+            "value": 0.7553956834532374,
+            "ci_low": 0.7072449526532071,
+            "ci_high": 0.8014256459593182
+          },
+          "hallucinated_rate": {
+            "value": 0.583,
+            "ci_low": 0.549,
+            "ci_high": 0.6140249999999999
+          },
+          "omitted_rate": {
+            "value": 0.6700949367088608,
+            "ci_low": 0.6486030422920512,
+            "ci_high": 0.6907804552853767
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.7472222222222222,
+          "hallucinated_rate": 0.583,
+          "omitted_rate": 0.6752003968253968
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.025": {
+        "threshold": "0.025",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 188,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": -0.47700000000000004,
+            "ci_low": -0.5209999999999999,
+            "ci_high": -0.433
+          },
+          "sign_agreement": {
+            "value": 0.7546125461254612,
+            "ci_low": 0.7134717716410824,
+            "ci_high": 0.795455611461709
+          },
+          "hallucinated_rate": {
+            "value": 0.458,
+            "ci_low": 0.426,
+            "ci_high": 0.489
+          },
+          "omitted_rate": {
+            "value": 0.6973757677275265,
+            "ci_low": 0.6849735148445715,
+            "ci_high": 0.7098244052895696
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.7482269503546098,
+          "hallucinated_rate": 0.45799999999999996,
+          "omitted_rate": 0.7058335137085138
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.1": {
+        "threshold": "0.1",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 126,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": -0.47700000000000004,
+            "ci_low": -0.5209999999999999,
+            "ci_high": -0.433
+          },
+          "sign_agreement": {
+            "value": 0.8587570621468926,
+            "ci_low": 0.804534841954023,
+            "ci_high": 0.9081326781326782
+          },
+          "hallucinated_rate": {
+            "value": 0.823,
+            "ci_low": 0.799975,
+            "ci_high": 0.844
+          },
+          "omitted_rate": {
+            "value": 0.700507614213198,
+            "ci_low": 0.6614736102573109,
+            "ci_high": 0.735658756889161
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.8544973544973544,
+          "hallucinated_rate": 0.823,
+          "omitted_rate": 0.6905
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      }
+    },
+    "generation": {
+      "mean_completion_tokens": 125.04,
+      "mean_seconds": 4.07925,
+      "finish_reasons": {
+        "stop": 200
+      }
+    }
+  },
+  "label": {
+    "log": "dry_bean__phi3_mini__INT8__core__label.jsonl",
+    "run_ids": [
+      "20818ab6e4e7",
+      "75fdace263b4",
+      "7ddcf47db025",
+      "d92f5051b535"
+    ],
+    "n_resumes": 3,
+    "model_file_sha256": "902db762343372e4c086f33221227865f6921e122e6787ecbee7d1c8baf4ea4f",
+    "retries": 0,
+    "n_total": 200,
+    "n_label_format_failed": 0,
+    "n_scored": 200,
+    "label_format_failure_rate": 0.0,
+    "accuracy": {
+      "value": 0.1,
+      "ci_low": 0.06,
+      "ci_high": 0.1401249999999999
+    },
+    "accuracy_counting_failures_as_misses": 0.1,
+    "stated_label_counts": {
+      "BARBUNYA": 200
+    }
+  }
+}

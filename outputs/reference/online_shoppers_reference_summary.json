@@ -1,0 +1,130 @@
+{
+  "dataset": "online_shoppers",
+  "built_at": "2026-09-19 22:35",
+  "n_instances": 1850,
+  "features": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "class_names": [
+    "No purchase",
+    "Purchase"
+  ],
+  "classifier_file": "online_shoppers_lightgbm.txt",
+  "classifier_sha256": "df76d42c027b9385bc2d15efaafb47d50c6b658598b7d1cc5b6d7fc39a725b5c",
+  "explained_output": "positive_class_log_odds",
+  "sign_frame": "positive_class",
+  "top_k_rank": 5,
+  "driver_threshold": 0.05,
+  "sensitivity_thresholds": [
+    0.025,
+    0.1
+  ],
+  "additivity": {
+    "max_abs_residual": 3.9745984281580604e-14,
+    "mean_abs_residual": 5.7392383825885446e-15,
+    "seconds": 0.78
+  },
+  "predicted_label_counts": {
+    "No purchase": 1416,
+    "Purchase": 434
+  },
+  "true_label_counts": {
+    "No purchase": 1564,
+    "Purchase": 286
+  },
+  "genuine_set_size_distribution": {
+    "0.05": {
+      "mean": 3.2913513513513513,
+      "median": 3.0,
+      "min": 1,
+      "max": 8,
+      "counts": {
+        "1": 12,
+        "2": 434,
+        "3": 731,
+        "4": 427,
+        "5": 181,
+        "6": 53,
+        "7": 11,
+        "8": 1
+      }
+    },
+    "0.025": {
+      "mean": 5.757297297297297,
+      "median": 6.0,
+      "min": 2,
+      "max": 11,
+      "counts": {
+        "2": 6,
+        "3": 106,
+        "4": 310,
+        "5": 470,
+        "6": 370,
+        "7": 315,
+        "8": 179,
+        "9": 69,
+        "10": 22,
+        "11": 3
+      }
+    },
+    "0.1": {
+      "mean": 2.1421621621621623,
+      "median": 2.0,
+      "min": 1,
+      "max": 4,
+      "counts": {
+        "1": 130,
+        "2": 1333,
+        "3": 381,
+        "4": 6
+      }
+    }
+  },
+  "largest_single_feature_share": {
+    "mean": 0.45575854001413885,
+    "median": 0.4259001905158426
+  },
+  "mean_abs_shap_per_feature": {
+    "Administrative": 0.08886646596206246,
+    "Administrative_Duration": 0.08617965318507267,
+    "Informational": 0.04137689235676007,
+    "Informational_Duration": 0.025891500200759504,
+    "ProductRelated": 0.09461886436030789,
+    "ProductRelated_Duration": 0.09384137190508046,
+    "BounceRates": 0.08870972925186323,
+    "ExitRates": 0.21343950073567022,
+    "PageValues": 1.5040775388981897,
+    "SpecialDay": 0.003262726036333534,
+    "Month": 1.1582848622898057,
+    "OperatingSystems": 0.015297249810580206,
+    "Browser": 0.021248495189127466,
+    "Region": 0.04433419182956738,
+    "TrafficType": 0.10748411889870635,
+    "VisitorType": 0.06630065480616522,
+    "Weekend": 0.008385910514693224
+  },
+  "records_file": "online_shoppers_reference.jsonl",
+  "records_sha256": "b83c797f87f32024993329550edaeff06236487fcf7f93aa31ff29fa1739db1d",
+  "environment": {
+    "python": "3.11.15",
+    "shap": "0.51.0",
+    "lightgbm": "4.7.0",
+    "numpy": "2.4.6"
+  }
+}

@@ -1,0 +1,746 @@
+{
+  "settings": {
+    "primary": [
+      [
+        "Compactness",
+        "ShapeFactor3"
+      ]
+    ],
+    "all_pairs": [
+      [
+        "Compactness",
+        "ShapeFactor3"
+      ],
+      [
+        "AspectRation",
+        "Eccentricity"
+      ],
+      [
+        "Area",
+        "EquivDiameter"
+      ]
+    ]
+  },
+  "threshold": "0.05",
+  "resamples": 10000,
+  "permutations": 10000,
+  "schemes": {
+    "as_frozen": {
+      "pairs": [],
+      "levels": {
+        "phi3_mini|FP16": {
+          "rank_agreement": -0.49700000000000005,
+          "sign_agreement": 0.7553444180522565,
+          "hallucinated_rate": 0.579,
+          "omitted_rate": 0.6669303797468354
+        },
+        "phi3_mini|INT8": {
+          "rank_agreement": -0.47700000000000004,
+          "sign_agreement": 0.7553956834532374,
+          "hallucinated_rate": 0.583,
+          "omitted_rate": 0.6700949367088608
+        },
+        "phi3_mini|INT4": {
+          "rank_agreement": -0.5399999999999999,
+          "sign_agreement": 0.7424242424242424,
+          "hallucinated_rate": 0.6590909090909091,
+          "omitted_rate": 0.7389240506329114
+        },
+        "llama3_8b|FP16": {
+          "rank_agreement": 0.495,
+          "sign_agreement": 0.8220338983050848,
+          "hallucinated_rate": 0.646,
+          "omitted_rate": 0.7199367088607594
+        },
+        "llama3_8b|INT8": {
+          "rank_agreement": 0.47699999999999987,
+          "sign_agreement": 0.7954545454545454,
+          "hallucinated_rate": 0.648,
+          "omitted_rate": 0.7215189873417721
+        },
+        "llama3_8b|INT4": {
+          "rank_agreement": -0.022000000000000002,
+          "sign_agreement": 0.717032967032967,
+          "hallucinated_rate": 0.636,
+          "omitted_rate": 0.7120253164556962
+        }
+      },
+      "first_driver": {
+        "phi3_mini|FP16": {
+          "feature": "ShapeFactor3",
+          "share": 0.925
+        },
+        "phi3_mini|INT8": {
+          "feature": "ShapeFactor3",
+          "share": 0.87
+        },
+        "phi3_mini|INT4": {
+          "feature": "ShapeFactor3",
+          "share": 1.0
+        },
+        "llama3_8b|FP16": {
+          "feature": "roundness",
+          "share": 0.725
+        },
+        "llama3_8b|INT8": {
+          "feature": "roundness",
+          "share": 0.685
+        },
+        "llama3_8b|INT4": {
+          "feature": "ShapeFactor4",
+          "share": 0.5
+        }
+      },
+      "paired": [
+        {
+          "label": "Phi-3-Mini FP16 to INT8",
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.49700000000000005,
+              "compared": -0.47700000000000004,
+              "difference": 0.020000000000000018,
+              "ci_low": -0.013999999999999957,
+              "ci_high": 0.05499999999999999,
+              "p_permutation": 0.27547245275472454,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.7553444180522565,
+              "compared": 0.7553956834532374,
+              "difference": 5.126540098088217e-05,
+              "ci_low": -0.03760894261806421,
+              "ci_high": 0.0381982527265407,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.579,
+              "compared": 0.583,
+              "difference": 0.0040000000000000036,
+              "ci_low": -0.010000000000000009,
+              "ci_high": 0.018000000000000016,
+              "p_permutation": 0.6691330866913309,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.6669303797468354,
+              "compared": 0.6700949367088608,
+              "difference": 0.0031645569620253333,
+              "ci_low": -0.007751937984496138,
+              "ci_high": 0.014342915419661116,
+              "p_permutation": 0.6691330866913309,
+              "p_holm": 1.0
+            }
+          }
+        },
+        {
+          "label": "Phi-3-Mini FP16 to INT4",
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.49700000000000005,
+              "compared": -0.5399999999999999,
+              "difference": -0.04299999999999987,
+              "ci_low": -0.08948624311480717,
+              "ci_high": 0.004172885484159951,
+              "p_permutation": 0.07879212078792121,
+              "p_holm": 0.8667133286671332
+            },
+            "sign_agreement": {
+              "base": 0.7553444180522565,
+              "compared": 0.7424242424242424,
+              "difference": -0.012920175628014063,
+              "ci_low": -0.0659260688576822,
+              "ci_high": 0.039787075642348235,
+              "p_permutation": 0.6280371962803719,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.579,
+              "compared": 0.6590909090909091,
+              "difference": 0.0800909090909091,
+              "ci_low": 0.05632028830185769,
+              "ci_high": 0.10390918864184759,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            },
+            "omitted_rate": {
+              "base": 0.6669303797468354,
+              "compared": 0.7389240506329114,
+              "difference": 0.071993670886076,
+              "ci_low": 0.05242161053394455,
+              "ci_high": 0.09206400492345565,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT8",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.495,
+              "compared": 0.47699999999999987,
+              "difference": -0.018000000000000127,
+              "ci_low": -0.052000000000000046,
+              "ci_high": 0.018000000000000016,
+              "p_permutation": 0.3464653534646535,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.8220338983050848,
+              "compared": 0.7954545454545454,
+              "difference": -0.02657935285053936,
+              "ci_low": -0.05292392416939568,
+              "ci_high": 0.0005082289715350031,
+              "p_permutation": 0.061693830616938304,
+              "p_holm": 0.7403259674032596
+            },
+            "hallucinated_rate": {
+              "base": 0.646,
+              "compared": 0.648,
+              "difference": 0.0020000000000000018,
+              "ci_low": -0.006000000000000005,
+              "ci_high": 0.010000000000000009,
+              "p_permutation": 0.8034196580341966,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.7199367088607594,
+              "compared": 0.7215189873417721,
+              "difference": 0.0015822784810126667,
+              "ci_low": -0.004739336492890933,
+              "ci_high": 0.007843137254902044,
+              "p_permutation": 0.8034196580341966,
+              "p_holm": 1.0
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT4",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.495,
+              "compared": -0.022000000000000002,
+              "difference": -0.517,
+              "ci_low": -0.606,
+              "ci_high": -0.42899999999999994,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            },
+            "sign_agreement": {
+              "base": 0.8220338983050848,
+              "compared": 0.717032967032967,
+              "difference": -0.10500093127211774,
+              "ci_low": -0.15521294268819624,
+              "ci_high": -0.054722958805744897,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            },
+            "hallucinated_rate": {
+              "base": 0.646,
+              "compared": 0.636,
+              "difference": -0.010000000000000009,
+              "ci_low": -0.027000000000000024,
+              "ci_high": 0.007000000000000006,
+              "p_permutation": 0.2983701629837016,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.7199367088607594,
+              "compared": 0.7120253164556962,
+              "difference": -0.007911392405063222,
+              "ci_low": -0.02156592617279986,
+              "ci_high": 0.005591166044799932,
+              "p_permutation": 0.2983701629837016,
+              "p_holm": 1.0
+            }
+          }
+        }
+      ]
+    },
+    "primary": {
+      "pairs": [
+        [
+          "Compactness",
+          "ShapeFactor3"
+        ]
+      ],
+      "levels": {
+        "phi3_mini|FP16": {
+          "rank_agreement": 0.006333333333333329,
+          "sign_agreement": 0.8850574712643678,
+          "hallucinated_rate": 0.4777911164465786,
+          "omitted_rate": 0.6558544303797469
+        },
+        "phi3_mini|INT8": {
+          "rank_agreement": 0.01166666666666668,
+          "sign_agreement": 0.8957345971563981,
+          "hallucinated_rate": 0.48599269183922045,
+          "omitted_rate": 0.6661392405063291
+        },
+        "phi3_mini|INT4": {
+          "rank_agreement": 0.17228070175438598,
+          "sign_agreement": 0.9460154241645244,
+          "hallucinated_rate": 0.5460910151691949,
+          "omitted_rate": 0.692246835443038
+        },
+        "llama3_8b|FP16": {
+          "rank_agreement": 0.36633333333333334,
+          "sign_agreement": 0.8220338983050848,
+          "hallucinated_rate": 0.5968109339407744,
+          "omitted_rate": 0.7199367088607594
+        },
+        "llama3_8b|INT8": {
+          "rank_agreement": 0.3053333333333333,
+          "sign_agreement": 0.8011363636363636,
+          "hallucinated_rate": 0.5868544600938967,
+          "omitted_rate": 0.7215189873417721
+        },
+        "llama3_8b|INT4": {
+          "rank_agreement": 0.163,
+          "sign_agreement": 0.7445054945054945,
+          "hallucinated_rate": 0.5951056729699666,
+          "omitted_rate": 0.7120253164556962
+        }
+      },
+      "first_driver": {
+        "phi3_mini|FP16": {
+          "feature": "Compactness",
+          "share": 0.925
+        },
+        "phi3_mini|INT8": {
+          "feature": "Compactness",
+          "share": 0.87
+        },
+        "phi3_mini|INT4": {
+          "feature": "Compactness",
+          "share": 1.0
+        },
+        "llama3_8b|FP16": {
+          "feature": "roundness",
+          "share": 0.725
+        },
+        "llama3_8b|INT8": {
+          "feature": "roundness",
+          "share": 0.685
+        },
+        "llama3_8b|INT4": {
+          "feature": "ShapeFactor4",
+          "share": 0.5
+        }
+      },
+      "paired": [
+        {
+          "label": "Phi-3-Mini FP16 to INT8",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.006333333333333329,
+              "compared": 0.01166666666666668,
+              "difference": 0.0053333333333333505,
+              "ci_low": -0.03966666666666666,
+              "ci_high": 0.050666666666666686,
+              "p_permutation": 0.8254174582541746,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.8850574712643678,
+              "compared": 0.8957345971563981,
+              "difference": 0.010677125892030292,
+              "ci_low": -0.018558452536551254,
+              "ci_high": 0.040049976256022315,
+              "p_permutation": 0.45865413458654136,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.4777911164465786,
+              "compared": 0.48599269183922045,
+              "difference": 0.008201575392641824,
+              "ci_low": -0.008135267514387168,
+              "ci_high": 0.02481385219053886,
+              "p_permutation": 0.3394660533946605,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.6558544303797469,
+              "compared": 0.6661392405063291,
+              "difference": 0.010284810126582222,
+              "ci_low": -0.000805169198908473,
+              "ci_high": 0.02193364214429228,
+              "p_permutation": 0.10368963103689631,
+              "p_holm": 0.8295170482951705
+            }
+          }
+        },
+        {
+          "label": "Phi-3-Mini FP16 to INT4",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.006333333333333329,
+              "compared": 0.17228070175438598,
+              "difference": 0.16594736842105265,
+              "ci_low": 0.10074766839378241,
+              "ci_high": 0.2319238489101779,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            },
+            "sign_agreement": {
+              "base": 0.8850574712643678,
+              "compared": 0.9460154241645244,
+              "difference": 0.0609579529001566,
+              "ci_low": 0.026436266492203268,
+              "ci_high": 0.09574468565880676,
+              "p_permutation": 0.0011998800119988001,
+              "p_holm": 0.014398560143985602
+            },
+            "hallucinated_rate": {
+              "base": 0.4777911164465786,
+              "compared": 0.5460910151691949,
+              "difference": 0.06829989872261627,
+              "ci_low": 0.04232094217822641,
+              "ci_high": 0.0940263473571921,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            },
+            "omitted_rate": {
+              "base": 0.6558544303797469,
+              "compared": 0.692246835443038,
+              "difference": 0.03639240506329111,
+              "ci_low": 0.017404375887375752,
+              "ci_high": 0.05546626979071646,
+              "p_permutation": 0.0006999300069993001,
+              "p_holm": 0.009099090090990901
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT8",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.36633333333333334,
+              "compared": 0.3053333333333333,
+              "difference": -0.061000000000000054,
+              "ci_low": -0.10367500000000006,
+              "ci_high": -0.018000000000000016,
+              "p_permutation": 0.005699430056994301,
+              "p_holm": 0.05699430056994301
+            },
+            "sign_agreement": {
+              "base": 0.8220338983050848,
+              "compared": 0.8011363636363636,
+              "difference": -0.02089753466872113,
+              "ci_low": -0.04867488996194528,
+              "ci_high": 0.007570567778236266,
+              "p_permutation": 0.15898410158984103,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.5968109339407744,
+              "compared": 0.5868544600938967,
+              "difference": -0.0099564738468777,
+              "ci_low": -0.01938903691163803,
+              "ci_high": -0.0005727353545636193,
+              "p_permutation": 0.0354964503549645,
+              "p_holm": 0.3194680531946805
+            },
+            "omitted_rate": {
+              "base": 0.7199367088607594,
+              "compared": 0.7215189873417721,
+              "difference": 0.0015822784810126667,
+              "ci_low": -0.004739336492890933,
+              "ci_high": 0.007843137254902044,
+              "p_permutation": 0.8034196580341966,
+              "p_holm": 1.0
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT4",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.36633333333333334,
+              "compared": 0.163,
+              "difference": -0.20333333333333334,
+              "ci_low": -0.30566666666666664,
+              "ci_high": -0.10265833333333337,
+              "p_permutation": 0.00019998000199980003,
+              "p_holm": 0.0027997200279972004
+            },
+            "sign_agreement": {
+              "base": 0.8220338983050848,
+              "compared": 0.7445054945054945,
+              "difference": -0.07752840379959025,
+              "ci_low": -0.12690384233270424,
+              "ci_high": -0.028716695345318906,
+              "p_permutation": 0.0024997500249975004,
+              "p_holm": 0.027497250274972504
+            },
+            "hallucinated_rate": {
+              "base": 0.5968109339407744,
+              "compared": 0.5951056729699666,
+              "difference": -0.0017052609708078093,
+              "ci_low": -0.020038268238816544,
+              "ci_high": 0.016604697108696963,
+              "p_permutation": 0.8667133286671332,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.7199367088607594,
+              "compared": 0.7120253164556962,
+              "difference": -0.007911392405063222,
+              "ci_low": -0.02156592617279986,
+              "ci_high": 0.005591166044799932,
+              "p_permutation": 0.2983701629837016,
+              "p_holm": 1.0
+            }
+          }
+        }
+      ]
+    },
+    "all_pairs": {
+      "pairs": [
+        [
+          "Compactness",
+          "ShapeFactor3"
+        ],
+        [
+          "AspectRation",
+          "Eccentricity"
+        ],
+        [
+          "Area",
+          "EquivDiameter"
+        ]
+      ],
+      "levels": {
+        "phi3_mini|FP16": {
+          "rank_agreement": -0.01725888324873096,
+          "sign_agreement": 0.8850574712643678,
+          "hallucinated_rate": 0.4740024183796856,
+          "omitted_rate": 0.6558544303797469
+        },
+        "phi3_mini|INT8": {
+          "rank_agreement": -0.03039723661485318,
+          "sign_agreement": 0.8957345971563981,
+          "hallucinated_rate": 0.4802955665024631,
+          "omitted_rate": 0.6661392405063291
+        },
+        "phi3_mini|INT4": {
+          "rank_agreement": 0.1707317073170732,
+          "sign_agreement": 0.9461538461538461,
+          "hallucinated_rate": 0.5191122071516646,
+          "omitted_rate": 0.6914556962025317
+        },
+        "llama3_8b|FP16": {
+          "rank_agreement": 0.3035353535353536,
+          "sign_agreement": 0.8220338983050848,
+          "hallucinated_rate": 0.5177111716621253,
+          "omitted_rate": 0.7199367088607594
+        },
+        "llama3_8b|INT8": {
+          "rank_agreement": 0.33129770992366414,
+          "sign_agreement": 0.8011363636363636,
+          "hallucinated_rate": 0.5210884353741496,
+          "omitted_rate": 0.7215189873417721
+        },
+        "llama3_8b|INT4": {
+          "rank_agreement": -0.048940269749518296,
+          "sign_agreement": 0.7377049180327869,
+          "hallucinated_rate": 0.5569007263922519,
+          "omitted_rate": 0.7104430379746836
+        }
+      },
+      "first_driver": {
+        "phi3_mini|FP16": {
+          "feature": "Compactness",
+          "share": 0.925
+        },
+        "phi3_mini|INT8": {
+          "feature": "Compactness",
+          "share": 0.87
+        },
+        "phi3_mini|INT4": {
+          "feature": "Compactness",
+          "share": 1.0
+        },
+        "llama3_8b|FP16": {
+          "feature": "roundness",
+          "share": 0.725
+        },
+        "llama3_8b|INT8": {
+          "feature": "roundness",
+          "share": 0.685
+        },
+        "llama3_8b|INT4": {
+          "feature": "ShapeFactor4",
+          "share": 0.5
+        }
+      },
+      "paired": [
+        {
+          "label": "Phi-3-Mini FP16 to INT8",
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.01725888324873096,
+              "compared": -0.03039723661485318,
+              "difference": -0.013138353366122221,
+              "ci_low": -0.05389336069023569,
+              "ci_high": 0.028465139202160747,
+              "p_permutation": 0.5281471852814719,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.8850574712643678,
+              "compared": 0.8957345971563981,
+              "difference": 0.010677125892030292,
+              "ci_low": -0.018558452536551254,
+              "ci_high": 0.040049976256022315,
+              "p_permutation": 0.45865413458654136,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.4740024183796856,
+              "compared": 0.4802955665024631,
+              "difference": 0.006293148122777481,
+              "ci_low": -0.008778480655588713,
+              "ci_high": 0.0214809811881407,
+              "p_permutation": 0.42555744425557446,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.6558544303797469,
+              "compared": 0.6661392405063291,
+              "difference": 0.010284810126582222,
+              "ci_low": -0.000805169198908473,
+              "ci_high": 0.02193364214429228,
+              "p_permutation": 0.10368963103689631,
+              "p_holm": 0.9332066793320668
+            }
+          }
+        },
+        {
+          "label": "Phi-3-Mini FP16 to INT4",
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.01725888324873096,
+              "compared": 0.1707317073170732,
+              "difference": 0.18799059056580417,
+              "ci_low": 0.12120160514670057,
+              "ci_high": 0.25531236069069757,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            },
+            "sign_agreement": {
+              "base": 0.8850574712643678,
+              "compared": 0.9461538461538461,
+              "difference": 0.06109637488947828,
+              "ci_low": 0.026669735444659406,
+              "ci_high": 0.09584347701330523,
+              "p_permutation": 0.0011998800119988001,
+              "p_holm": 0.0131986801319868
+            },
+            "hallucinated_rate": {
+              "base": 0.4740024183796856,
+              "compared": 0.5191122071516646,
+              "difference": 0.04510978877197902,
+              "ci_low": 0.020873425865717606,
+              "ci_high": 0.0695503653586223,
+              "p_permutation": 0.00039996000399960006,
+              "p_holm": 0.005199480051994801
+            },
+            "omitted_rate": {
+              "base": 0.6558544303797469,
+              "compared": 0.6914556962025317,
+              "difference": 0.03560126582278478,
+              "ci_low": 0.016548137599821214,
+              "ci_high": 0.054980982219987394,
+              "p_permutation": 0.0007999200079992001,
+              "p_holm": 0.009599040095990401
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT8",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.3035353535353536,
+              "compared": 0.33129770992366414,
+              "difference": 0.02776235638831054,
+              "ci_low": -0.024530722264574964,
+              "ci_high": 0.08145484500984312,
+              "p_permutation": 0.3026697330266973,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.8220338983050848,
+              "compared": 0.8011363636363636,
+              "difference": -0.02089753466872113,
+              "ci_low": -0.04867488996194528,
+              "ci_high": 0.007570567778236266,
+              "p_permutation": 0.15898410158984103,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.5177111716621253,
+              "compared": 0.5210884353741496,
+              "difference": 0.003377263712024292,
+              "ci_low": -0.005535266518710546,
+              "ci_high": 0.012133285488103525,
+              "p_permutation": 0.49025097490250974,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.7199367088607594,
+              "compared": 0.7215189873417721,
+              "difference": 0.0015822784810126667,
+              "ci_low": -0.004739336492890933,
+              "ci_high": 0.007843137254902044,
+              "p_permutation": 0.8034196580341966,
+              "p_holm": 1.0
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT4",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.3035353535353536,
+              "compared": -0.048940269749518296,
+              "difference": -0.3524756232848719,
+              "ci_low": -0.4718688539116714,
+              "ci_high": -0.2341119053948002,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            },
+            "sign_agreement": {
+              "base": 0.8220338983050848,
+              "compared": 0.7377049180327869,
+              "difference": -0.08432898027229785,
+              "ci_low": -0.13506082588745943,
+              "ci_high": -0.03352666017692346,
+              "p_permutation": 0.0017998200179982,
+              "p_holm": 0.017998200179982
+            },
+            "hallucinated_rate": {
+              "base": 0.5177111716621253,
+              "compared": 0.5569007263922519,
+              "difference": 0.03918955473012653,
+              "ci_low": 0.021264141304320017,
+              "ci_high": 0.05742403052744631,
+              "p_permutation": 9.999000099990002e-05,
+              "p_holm": 0.0015998400159984002
+            },
+            "omitted_rate": {
+              "base": 0.7199367088607594,
+              "compared": 0.7104430379746836,
+              "difference": -0.009493670886075889,
+              "ci_low": -0.02269046930602165,
+              "ci_high": 0.0032441858627990307,
+              "p_permutation": 0.18748125187481252,
+              "p_holm": 1.0
+            }
+          }
+        }
+      ]
+    }
+  }
+}

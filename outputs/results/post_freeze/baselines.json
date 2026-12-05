@@ -1,0 +1,190 @@
+{
+  "config": {
+    "instances": "core",
+    "random": {
+      "n_named": 5,
+      "direction": "coin_toss",
+      "simulations": 1000,
+      "seed": 42
+    },
+    "constant_top5": {
+      "rank_split": "train",
+      "direction_rule": "majority_sign"
+    }
+  },
+  "threshold": "0.05",
+  "datasets": {
+    "online_shoppers": {
+      "n_instances": 300,
+      "n_features": 17,
+      "mean_genuine_set_size": 3.2333333333333334,
+      "random": {
+        "simulations": 1000,
+        "metrics": {
+          "rank_agreement": {
+            "mean": -0.00030599999999999996,
+            "p2_5": -0.04801666666666666,
+            "p97_5": 0.04733333333333333
+          },
+          "sign_agreement": {
+            "mean": 0.5009292184255861,
+            "p2_5": 0.44838552329655534,
+            "p97_5": 0.556822808705952
+          },
+          "hallucinated_rate": {
+            "mean": 0.809424,
+            "p2_5": 0.7919833333333334,
+            "p97_5": 0.826
+          },
+          "omitted_rate": {
+            "mean": 0.7052948453608247,
+            "p2_5": 0.6783247422680413,
+            "p97_5": 0.7309278350515463
+          }
+        },
+        "exact_expectation": {
+          "hallucinated_rate": 0.8098039215686273,
+          "omitted_rate": 0.7058823529411764
+        }
+      },
+      "constant_top5": {
+        "split": "train",
+        "features": [
+          "PageValues",
+          "Month",
+          "ExitRates",
+          "TrafficType",
+          "ProductRelated"
+        ],
+        "signs": {
+          "PageValues": -1,
+          "Month": 1,
+          "ExitRates": 1,
+          "TrafficType": 1,
+          "ProductRelated": -1
+        },
+        "mean_abs_shap": {
+          "PageValues": 1.5246841472254071,
+          "Month": 1.154646108723582,
+          "ExitRates": 0.2112485637821306,
+          "TrafficType": 0.10319710026422403,
+          "ProductRelated": 0.09337254776588247
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.6553333333333334,
+            "ci_low": 0.6306666666666666,
+            "ci_high": 0.6806833333333333
+          },
+          "sign_agreement": {
+            "value": 0.6295369211514393,
+            "ci_low": 0.596760499087036,
+            "ci_high": 0.6574231616271112
+          },
+          "hallucinated_rate": {
+            "value": 0.4673333333333333,
+            "ci_low": 0.45,
+            "ci_high": 0.48333333333333334
+          },
+          "omitted_rate": {
+            "value": 0.17628865979381445,
+            "ci_low": 0.152417970896944,
+            "ci_high": 0.19957809253329697
+          }
+        },
+        "effective_n": {
+          "rank_agreement": 300,
+          "sign_agreement": 300,
+          "hallucinated_rate": 300,
+          "omitted_rate": 300
+        }
+      }
+    },
+    "dry_bean": {
+      "n_instances": 200,
+      "n_features": 16,
+      "mean_genuine_set_size": 6.32,
+      "random": {
+        "simulations": 1000,
+        "metrics": {
+          "rank_agreement": {
+            "mean": -0.00036300000000000015,
+            "p2_5": -0.05799999999999999,
+            "p97_5": 0.055
+          },
+          "sign_agreement": {
+            "mean": 0.5010298338922503,
+            "p2_5": 0.45087259262174645,
+            "p97_5": 0.552356644228372
+          },
+          "hallucinated_rate": {
+            "mean": 0.6052569999999999,
+            "p2_5": 0.579,
+            "p97_5": 0.63
+          },
+          "omitted_rate": {
+            "mean": 0.6877033227848101,
+            "p2_5": 0.6669303797468354,
+            "p97_5": 0.7072784810126582
+          }
+        },
+        "exact_expectation": {
+          "hallucinated_rate": 0.605,
+          "omitted_rate": 0.6875
+        }
+      },
+      "constant_top5": {
+        "split": "train",
+        "features": [
+          "Compactness",
+          "ConvexArea",
+          "Perimeter",
+          "AspectRation",
+          "ShapeFactor1"
+        ],
+        "signs": {
+          "Compactness": 1,
+          "ConvexArea": 1,
+          "Perimeter": 1,
+          "AspectRation": 1,
+          "ShapeFactor1": 1
+        },
+        "mean_abs_shap": {
+          "Compactness": 1.8011144729396809,
+          "ConvexArea": 1.5844357243721157,
+          "Perimeter": 1.3964495184825336,
+          "AspectRation": 1.097434529144183,
+          "ShapeFactor1": 1.065706469205724
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.07899999999999999,
+            "ci_low": 0.05399999999999999,
+            "ci_high": 0.106
+          },
+          "sign_agreement": {
+            "value": 0.9983193277310924,
+            "ci_low": 0.9948803272950031,
+            "ci_high": 1.0
+          },
+          "hallucinated_rate": {
+            "value": 0.405,
+            "ci_low": 0.388,
+            "ci_high": 0.421
+          },
+          "omitted_rate": {
+            "value": 0.5292721518987342,
+            "ci_low": 0.5160481481481481,
+            "ci_high": 0.5422432547644771
+          }
+        },
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 200,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        }
+      }
+    }
+  }
+}

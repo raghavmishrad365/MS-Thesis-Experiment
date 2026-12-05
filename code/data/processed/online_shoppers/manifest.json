@@ -1,0 +1,83 @@
+{
+  "dataset": "online_shoppers",
+  "uci_id": 468,
+  "source_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+  "doi": "10.24432/C5F88Q",
+  "raw_zip": {
+    "file": "online_shoppers_purchasing_intention_dataset.zip",
+    "sha256": "2972e6184d3ad7beaaa831d9fc2b059dc3ee29df69d1ec593c466a5cd8485d14",
+    "bytes": 1072219
+  },
+  "raw_data_file": {
+    "file": "online_shoppers_intention.csv",
+    "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+    "bytes": 1072063
+  },
+  "rows": 12330,
+  "features": 17,
+  "columns": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend",
+    "Revenue"
+  ],
+  "target": "Revenue",
+  "class_distribution": {
+    "False": 10422,
+    "True": 1908
+  },
+  "seed": 42,
+  "split_fractions": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15,
+    "stratified": true
+  },
+  "splits": {
+    "train": {
+      "file": "train.parquet",
+      "rows": 8630,
+      "class_distribution": {
+        "False": 7295,
+        "True": 1335
+      },
+      "sha256": "a763079ec70a86df6588317d25352979213d76235a86290d040a64b7e65abaf8"
+    },
+    "validation": {
+      "file": "validation.parquet",
+      "rows": 1850,
+      "class_distribution": {
+        "False": 1563,
+        "True": 287
+      },
+      "sha256": "b38866a66b53d2373c704f127a0a456b856f9919330cef1b5d7c226cc52de1bd"
+    },
+    "test": {
+      "file": "test.parquet",
+      "rows": 1850,
+      "class_distribution": {
+        "False": 1564,
+        "True": 286
+      },
+      "sha256": "434bf2b8628e096917b22ee34369abffae31fa4fd020a19ce54861a2866a9124"
+    }
+  },
+  "environment": {
+    "python": "3.11.15",
+    "pandas": "3.0.5"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "dataset": "dry_bean",
+  "built_at": "2026-09-19 22:35",
+  "n_instances": 2042,
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRation",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "class_names": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "classifier_file": "dry_bean_lightgbm.txt",
+  "classifier_sha256": "50ae10937c11fc7a62a667c26c40c2d0baa69de4046d44cd77f17a94f2fee880",
+  "explained_output": "predicted_class_log_odds",
+  "sign_frame": "predicted_class",
+  "top_k_rank": 5,
+  "driver_threshold": 0.05,
+  "sensitivity_thresholds": [
+    0.025,
+    0.1
+  ],
+  "additivity": {
+    "max_abs_residual": 5.684341886080802e-14,
+    "mean_abs_residual": 1.092312748067254e-14,
+    "seconds": 5.08
+  },
+  "predicted_label_counts": {
+    "BARBUNYA": 191,
+    "BOMBAY": 78,
+    "CALI": 245,
+    "DERMASON": 527,
+    "HOROZ": 292,
+    "SEKER": 305,
+    "SIRA": 404
+  },
+  "true_label_counts": {
+    "BARBUNYA": 199,
+    "BOMBAY": 78,
+    "CALI": 245,
+    "DERMASON": 532,
+    "HOROZ": 289,
+    "SEKER": 304,
+    "SIRA": 395
+  },
+  "genuine_set_size_distribution": {
+    "0.05": {
+      "mean": 6.2399608227228205,
+      "median": 6.0,
+      "min": 3,
+      "max": 10,
+      "counts": {
+        "3": 50,
+        "4": 199,
+        "5": 426,
+        "6": 460,
+        "7": 494,
+        "8": 290,
+        "9": 102,
+        "10": 21
+      }
+    },
+    "0.025": {
+      "mean": 8.926052889324191,
+      "median": 9.0,
+      "min": 5,
+      "max": 13,
+      "counts": {
+        "5": 125,
+        "6": 198,
+        "7": 189,
+        "8": 273,
+        "9": 333,
+        "10": 431,
+        "11": 340,
+        "12": 129,
+        "13": 24
+      }
+    },
+    "0.1": {
+      "mean": 3.007345739471107,
+      "median": 3.0,
+      "min": 1,
+      "max": 6,
+      "counts": {
+        "1": 22,
+        "2": 506,
+        "3": 1008,
+        "4": 448,
+        "5": 57,
+        "6": 1
+      }
+    }
+  },
+  "largest_single_feature_share": {
+    "mean": 0.3123401416129762,
+    "median": 0.30831214549956176
+  },
+  "mean_abs_shap_per_feature": {
+    "Area": 1.0028695578392495,
+    "Perimeter": 1.368991051441407,
+    "MajorAxisLength": 0.7068780818544849,
+    "MinorAxisLength": 0.9741039215551738,
+    "AspectRation": 1.1169163461589056,
+    "Eccentricity": 0.0,
+    "ConvexArea": 1.5674135348490021,
+    "EquivDiameter": 0.0,
+    "Extent": 0.3372882975854083,
+    "Solidity": 0.4190338708439897,
+    "roundness": 0.8433603132498017,
+    "Compactness": 1.835043927514583,
+    "ShapeFactor1": 1.0391434936913977,
+    "ShapeFactor2": 0.695487583044939,
+    "ShapeFactor3": 0.0,
+    "ShapeFactor4": 0.6666331440571291
+  },
+  "records_file": "dry_bean_reference.jsonl",
+  "records_sha256": "bb3cbf8951549d0e6fd07c39177028605bf3be1d3762818ecfaff319611d7958",
+  "environment": {
+    "python": "3.11.15",
+    "shap": "0.51.0",
+    "lightgbm": "4.7.0",
+    "numpy": "2.4.6"
+  }
+}

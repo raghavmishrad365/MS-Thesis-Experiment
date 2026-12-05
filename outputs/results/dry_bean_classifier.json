@@ -1,0 +1,63 @@
+{
+  "run_at": "2026-09-19 22:35",
+  "dataset": "dry_bean",
+  "algorithm": "lightgbm",
+  "params": {
+    "objective": "multiclass",
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "class_weight": "balanced"
+  },
+  "seed": 42,
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRation",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "classes": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "n_train": 9527,
+  "n_validation": 2042,
+  "n_test": 2042,
+  "validation": {
+    "accuracy": 0.9231145935357493,
+    "macro_f1": 0.935675535235223,
+    "macro_auc_ovr": 0.994973290755947
+  },
+  "test": {
+    "accuracy": 0.9226248775710089,
+    "macro_f1": 0.9353200123095516,
+    "macro_auc_ovr": 0.9948840986785287
+  },
+  "model_file": "dry_bean_lightgbm.txt",
+  "environment": {
+    "python": "3.11.15",
+    "sklearn": "1.9.0",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.7.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "os": "Windows 10"
+  }
+}

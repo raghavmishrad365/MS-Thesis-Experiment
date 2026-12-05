@@ -1,0 +1,199 @@
+{
+  "n": 3600,
+  "untidy": 105,
+  "untidy_share": 0.029166666666666667,
+  "in_blind_sample": [
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 2280,
+      "marks": [
+        "stray_text"
+      ]
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 9232,
+      "marks": [
+        "missing_direction"
+      ]
+    }
+  ],
+  "outside_blind_sample": 103,
+  "conditions": [
+    {
+      "instances": "core",
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "n": 200,
+      "untidy": 0,
+      "untidy_share": 0.0,
+      "kinds": {}
+    },
+    {
+      "instances": "core",
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "n": 200,
+      "untidy": 0,
+      "untidy_share": 0.0,
+      "kinds": {}
+    },
+    {
+      "instances": "core",
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "INT8",
+      "n": 200,
+      "untidy": 0,
+      "untidy_share": 0.0,
+      "kinds": {}
+    },
+    {
+      "instances": "core",
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "n": 200,
+      "untidy": 0,
+      "untidy_share": 0.0,
+      "kinds": {}
+    },
+    {
+      "instances": "core",
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "n": 200,
+      "untidy": 28,
+      "untidy_share": 0.14,
+      "kinds": {
+        "stray_text": 26,
+        "not_five_named": 12,
+        "cut_off": 5,
+        "unrecognised_name": 2
+      }
+    },
+    {
+      "instances": "core",
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "INT8",
+      "n": 200,
+      "untidy": 0,
+      "untidy_share": 0.0,
+      "kinds": {}
+    },
+    {
+      "instances": "core",
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "n": 300,
+      "untidy": 17,
+      "untidy_share": 0.056666666666666664,
+      "kinds": {
+        "not_five_named": 17
+      }
+    },
+    {
+      "instances": "core",
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "n": 300,
+      "untidy": 24,
+      "untidy_share": 0.08,
+      "kinds": {
+        "not_five_named": 24
+      }
+    },
+    {
+      "instances": "core",
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT8",
+      "n": 300,
+      "untidy": 15,
+      "untidy_share": 0.05,
+      "kinds": {
+        "not_five_named": 15
+      }
+    },
+    {
+      "instances": "core",
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "n": 300,
+      "untidy": 3,
+      "untidy_share": 0.01,
+      "kinds": {
+        "missing_direction": 3
+      }
+    },
+    {
+      "instances": "core",
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "n": 300,
+      "untidy": 14,
+      "untidy_share": 0.04666666666666667,
+      "kinds": {
+        "stray_text": 7,
+        "not_five_named": 2,
+        "missing_direction": 7
+      }
+    },
+    {
+      "instances": "core",
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT8",
+      "n": 300,
+      "untidy": 3,
+      "untidy_share": 0.01,
+      "kinds": {
+        "missing_direction": 3
+      }
+    },
+    {
+      "instances": "crosscheck",
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "BNB4",
+      "n": 200,
+      "untidy": 1,
+      "untidy_share": 0.005,
+      "kinds": {
+        "missing_direction": 1
+      }
+    },
+    {
+      "instances": "crosscheck",
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "BNB8",
+      "n": 200,
+      "untidy": 0,
+      "untidy_share": 0.0,
+      "kinds": {}
+    },
+    {
+      "instances": "crosscheck",
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "HF16",
+      "n": 200,
+      "untidy": 0,
+      "untidy_share": 0.0,
+      "kinds": {}
+    }
+  ]
+}

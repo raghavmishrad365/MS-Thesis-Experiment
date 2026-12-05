@@ -1,0 +1,14 @@
+# Model weights (sources and hashes in code/models/README.md)
+*.gguf
+*.safetensors
+
+# Python and notebook caches, environments
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# Colab run notebooks
+colab_*_run.ipynb

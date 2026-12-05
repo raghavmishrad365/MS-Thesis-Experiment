@@ -1,0 +1,101 @@
+# Post-freeze additions (from 30 October 2026).
+# Kept apart from experiment.yaml so the frozen configuration stays byte-identical to the freeze-phase2 tag.
+# Nothing here changes a prompt template, parser rule, alias table, threshold, decoding setting or instance id;
+# every entry adds an analysis or a validation step on the existing logs and is reported as post-freeze.
+
+blind_validation:
+  # Set on 30 October 2026: a fresh blind sample annotated by the author, including INT4 narratives (annotated 31 October 2026).
+  instances: core                 # study narratives; disjoint from the pilot-pool sample of the first validation
+  precisions: [FP16, INT4]
+  per_cell:                       # narratives per model and precision, by dataset
+    online_shoppers: 10           # 2 models x 2 precisions x 10 = 40
+    dry_bean: 5                   # 2 models x 2 precisions x 5 = 20 (the first validation had no Dry Bean narrative)
+  distinct_rows_within_dataset: true   # no instance appears twice in a dataset's sample
+  stratify_on: predicted_label_name
+  seed: 20261030                  # new seed, so the draw is not tied to any earlier sample
+  item_prefix: B
+  sheet: outputs/validation/blind/annotation_sheet_blind.xlsx
+  second_sheet: outputs/validation/blind/annotation_sheet_blind_second.xlsx   # optional second annotator, for kappa between people
+  subset_file: outputs/validation/blind/blind_subset.json
+  report_file: outputs/validation/blind/parser_agreement_blind.json
+
+baselines:
+  # A random and a constant global top-five baseline (settings of 31 October 2026).
+  instances: core
+  random:
+    n_named: 5                    # five distinct features drawn uniformly, as many as the prompt asks for
+    direction: coin_toss          # each drawn feature gets increases or decreases with equal chance
+    simulations: 1000
+    seed: 42
+  constant_top5:
+    rank_split: train             # mean |SHAP| over the training split, so no test information enters the baseline
+    direction_rule: majority_sign # each listed feature gets the SHAP sign it takes in most training rows (same frame as the reference)
+
+paired:
+  # Paired statistics (settings of 31 October 2026).
+  resamples: 10000                # paired bootstrap: the same resampled instances at both precisions
+  permutations: 10000             # paired permutation test: swap the two precisions within an instance
+  seed: 42
+  interval: [2.5, 97.5]
+  correction: holm                # Holm step-down within each table (family = one comparison table)
+  alpha: 0.05
+  power: 0.80                     # minimum detectable change = (z 0.975 + z 0.80) x paired bootstrap standard error
+  rank_basis_sensitivity: top_five_only   # the original top-five-only rule, reported beside the frozen full-rank basis
+  min_effective_n: 10             # a metric defined on fewer instances than this at either precision is reported with its n only
+
+models_licences:
+  # Checked on the Hugging Face API and the licence pages on 31 October 2026.
+  phi3_mini: MIT
+  llama3_8b: Meta Llama 3 Community License
+
+placement_check:
+  # Added on 5 November 2026.
+  # Llama-3-8B FP16 ran with 32 GPU layers and the rest on the CPU, every other build fully on the GPU. This run gives Llama-3-8B
+  # INT8 the same placement as FP16 and compares the narratives with its full-GPU study log. The control repeats a sample at the
+  # study placement, so a text difference can be told apart from variation between Colab sessions. Explanation prompt only.
+  frozen_config_sha256: 8372b5c45ee9468cba65923d27bdda2d291bec7c7726c0fbb1c03185639d4e92   # configs/experiment.yaml at the freeze-phase2 tag
+  model: llama3_8b
+  precision: INT8
+  control_instances_per_dataset: 50
+  seed: 20261105
+  datasets: [online_shoppers, dry_bean]
+
+drybean_rescore:
+  # Added on 5 November 2026 (no generation). Primary: ShapeFactor3 and Compactness scored as one feature.
+  # Sensitivity: all three perfectly monotonic pairs found by scripts/eda.py merged. SHAP values of a pair are added, a narrative that
+  # names either member names the merged feature, and the first mention keeps its position and direction.
+  primary: [[Compactness, ShapeFactor3]]
+  all_pairs: [[Compactness, ShapeFactor3], [AspectRation, Eccentricity], [Area, EquivDiameter]]
+
+untidy_validation:
+  # Added on 5 November 2026: a stratified sample of 40 untidy narratives for annotation. Rare kinds are taken whole. A narrative can carry several kinds.
+  logs: [core, crosscheck]
+  quotas: {unrecognised_name: 2, cut_off: 5, missing_direction: 8, stray_text: 10, not_five_named: 15}
+  total: 40
+  seed: 20261105
+  item_prefix: U
+  sheet: outputs/validation/untidy/annotation_sheet_untidy.xlsx
+  second_sheet: outputs/validation/untidy/annotation_sheet_untidy_second.xlsx
+  subset_file: outputs/validation/untidy/untidy_subset.json
+  report_file: outputs/validation/untidy/parser_agreement_untidy.json
+
+untidy_validation_fresh:
+  # Added on 6 November 2026: the sheets of the first sample are not used, so a new sample is drawn from the untidy
+  # narratives it did not touch, for annotation by the author alone. Every cut-off and unrecognised-name narrative was in
+  # the first sample, so this one cannot hold those kinds.
+  logs: [core, crosscheck]
+  exclude_subset: outputs/validation/untidy/untidy_subset.json
+  quotas: {missing_direction: 5, stray_text: 15, not_five_named: 20}
+  total: 40
+  seed: 20261106
+  item_prefix: F
+  added: 6 November 2026
+  sheet: outputs/validation/untidy_fresh/annotation_sheet_untidy_fresh.xlsx
+  subset_file: outputs/validation/untidy_fresh/untidy_fresh_subset.json
+  report_file: outputs/validation/untidy_fresh/parser_agreement_untidy_fresh.json
+
+untidy_exclusion:
+  # Added on 6 November 2026: repeat the core paired comparisons without the untidy narratives, as a sensitivity
+  # check. Uses the paired settings above and the marks of scripts/build_untidy_validation.py. Holm within each dataset.
+  rule: an instance leaves a comparison when its narrative is untidy at FP16 or at the compared level
+  compared: [INT8, INT4]

@@ -1,0 +1,202 @@
+{
+  "model": "llama3_8b",
+  "precision": "INT8",
+  "datasets": {
+    "online_shoppers": {
+      "placement": {
+        "n": 300,
+        "identical": 124,
+        "identical_share": 0.41333333333333333,
+        "gpu_layers_study": -1,
+        "gpu_layers_repeat": 32,
+        "run": {
+          "label": "Online Shoppers, placement",
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.0677777777777778,
+              "compared": -0.0668888888888889,
+              "difference": 0.0008888888888888974,
+              "ci_low": -0.014000000000000005,
+              "ci_high": 0.016444444444444435,
+              "p_permutation": 0.9323067693230677,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.6636568848758465,
+              "compared": 0.6532438478747203,
+              "difference": -0.010413037001126169,
+              "ci_low": -0.028222547824737335,
+              "ci_high": 0.007190136208096122,
+              "p_permutation": 0.2800719928007199,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.7016835016835017,
+              "compared": 0.699394754539341,
+              "difference": -0.0022887471441607188,
+              "ci_low": -0.008135380814122881,
+              "ci_high": 0.0036853474976074243,
+              "p_permutation": 0.48505149485051496,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.5432989690721649,
+              "compared": 0.5391752577319587,
+              "difference": -0.004123711340206171,
+              "ci_low": -0.013238626572909766,
+              "ci_high": 0.005144032921810648,
+              "p_permutation": 0.5037496250374962,
+              "p_holm": 1.0
+            }
+          }
+        }
+      },
+      "control": {
+        "n": 50,
+        "identical": 41,
+        "identical_share": 0.82,
+        "gpu_layers_study": -1,
+        "gpu_layers_repeat": -1,
+        "run": {
+          "label": "Online Shoppers, control",
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.036000000000000004,
+              "compared": -0.044,
+              "difference": -0.007999999999999993,
+              "ci_low": -0.020000000000000004,
+              "ci_high": 0.0,
+              "p_permutation": 0.5005499450054994,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.6388888888888888,
+              "compared": 0.6301369863013698,
+              "difference": -0.008751902587519012,
+              "ci_low": -0.052425765162157925,
+              "ci_high": 0.03276617342696393,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.708502024291498,
+              "compared": 0.7044534412955465,
+              "difference": -0.004048582995951455,
+              "ci_low": -0.01224489795918371,
+              "ci_high": 0.0,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.55,
+              "compared": 0.54375,
+              "difference": -0.006250000000000089,
+              "ci_low": -0.019999999999999907,
+              "ci_high": 0.0,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            }
+          }
+        }
+      }
+    },
+    "dry_bean": {
+      "placement": {
+        "n": 200,
+        "identical": 76,
+        "identical_share": 0.38,
+        "gpu_layers_study": -1,
+        "gpu_layers_repeat": 32,
+        "run": {
+          "label": "Dry Bean, placement",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.47699999999999987,
+              "compared": 0.4799999999999999,
+              "difference": 0.003000000000000058,
+              "ci_low": -0.024000000000000132,
+              "ci_high": 0.030999999999999972,
+              "p_permutation": 0.8907109289071092,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.7954545454545454,
+              "compared": 0.7948717948717948,
+              "difference": -0.0005827505827505908,
+              "ci_low": -0.025046749626003045,
+              "ci_high": 0.02386933823287205,
+              "p_permutation": 0.9962003799620038,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.648,
+              "compared": 0.649,
+              "difference": 0.0010000000000000009,
+              "ci_low": -0.007000000000000006,
+              "ci_high": 0.009000000000000008,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.7215189873417721,
+              "compared": 0.7223101265822784,
+              "difference": 0.0007911392405063333,
+              "ci_low": -0.005356084626902818,
+              "ci_high": 0.006896816365416687,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            }
+          }
+        }
+      },
+      "control": {
+        "n": 50,
+        "identical": 48,
+        "identical_share": 0.96,
+        "gpu_layers_study": -1,
+        "gpu_layers_repeat": -1,
+        "run": {
+          "label": "Dry Bean, control",
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.504,
+              "compared": 0.49599999999999994,
+              "difference": -0.008000000000000063,
+              "ci_low": -0.024000000000000077,
+              "ci_high": 0.0,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.7558139534883721,
+              "compared": 0.7558139534883721,
+              "difference": 0.0,
+              "ci_low": -0.03296703296703296,
+              "ci_high": 0.0337078651685393,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.656,
+              "compared": 0.656,
+              "difference": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.7295597484276729,
+              "compared": 0.7295597484276729,
+              "difference": 0.0,
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "p_permutation": 1.0,
+              "p_holm": 1.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

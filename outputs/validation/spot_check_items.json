@@ -1,0 +1,18 @@
+{
+ "decision": "17 revised, 14 October 2026",
+ "n_per_model": 5,
+ "seed": 42,
+ "item_ids": [
+  "V02",
+  "V06",
+  "V11",
+  "V12",
+  "V16",
+  "V17",
+  "V40",
+  "V43",
+  "V46",
+  "V49"
+ ],
+ "author_review": "Raghav read the 10 spot-check rows on 14 October 2026 and confirmed every pre-filled cell as correct; at his instruction entered yes in checked_by_author on those rows"
+}

@@ -1,0 +1,32 @@
+{
+ "annotator": "Author, read from the narrative text only; the parser was not run on these items",
+ "date": "2026-10-01",
+ "convention": "drivers in the order written; direction = the direction word the narrative states (I = increases, D = decreases), even where the reason clause contradicts it",
+ "items": {
+  "V01": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["ExitRates", "I"], ["BounceRates", "I"], ["PageValues", "D"], ["Weekend", "D"]]},
+  "V05": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["ProductRelated", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["Weekend", "D"]]},
+  "V10": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["ProductRelated", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["Weekend", "D"]]},
+  "V11": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["ProductRelated", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["Weekend", "D"]]},
+  "V12": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["PageValues", "I"], ["SpecialDay", "I"], ["VisitorType", "I"], ["Month", "I"]]},
+  "V14": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["VisitorType", "D"], ["Weekend", "I"], ["TrafficType", "I"], ["Month", "I"]]},
+  "V15": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["VisitorType", "D"], ["Weekend", "I"], ["TrafficType", "I"], ["PageValues", "D"]]},
+  "V16": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["VisitorType", "D"], ["Weekend", "I"], ["SpecialDay", "I"], ["PageValues", "D"]]},
+  "V20": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["ExitRates", "I"], ["BounceRates", "I"], ["PageValues", "D"], ["Weekend", "I"]]},
+  "V21": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["ProductRelated", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["Weekend", "I"]]},
+  "V22": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["VisitorType", "D"], ["Weekend", "I"], ["PageValues", "D"], ["ExitRates", "I"]]},
+  "V23": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["Weekend", "I"], ["Month", "I"]]},
+  "V26": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["TrafficType", "I"], ["Month", "I"]]},
+  "V30": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["PageValues", "D"], ["VisitorType", "D"], ["Weekend", "I"], ["BounceRates", "I"]]},
+  "V32": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["VisitorType", "I"], ["Weekend", "I"], ["PageValues", "D"]]},
+  "V34": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["PageValues", "D"], ["ExitRates", "D"], ["BounceRates", "D"], ["Weekend", "I"]]},
+  "V35": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["TrafficType", "I"], ["Month", "I"]]},
+  "V36": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["VisitorType", "D"], ["Weekend", "I"], ["PageValues", "D"], ["ExitRates", "I"]]},
+  "V39": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["BounceRates", "D"], ["PageValues", "D"], ["Weekend", "I"]]},
+  "V41": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["ProductRelated", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["Weekend", "D"]]},
+  "V42": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "D"], ["VisitorType", "D"], ["Weekend", "I"], ["BounceRates", "I"], ["ExitRates", "I"]]},
+  "V43": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["PageValues", "I"], ["ExitRates", "D"], ["VisitorType", "I"], ["Weekend", "D"]]},
+  "V45": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["ProductRelated", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["Weekend", "I"]]},
+  "V46": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["PageValues", "I"], ["VisitorType", "I"], ["TrafficType", "I"], ["ProductRelated", "I"]]},
+  "V48": {"format_ok": "yes", "drivers": [["ProductRelated_Duration", "I"], ["ExitRates", "I"], ["BounceRates", "D"], ["PageValues", "D"], ["Weekend", "D"]]}
+ }
+}

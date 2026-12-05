@@ -1,0 +1,618 @@
+{
+  "built_by": "scripts/build_blind_validation.py",
+  "config": "configs/post_freeze.yaml blind_validation",
+  "seed": 20261030,
+  "instances": "core",
+  "precisions": [
+    "FP16",
+    "INT4"
+  ],
+  "per_cell": {
+    "online_shoppers": 10,
+    "dry_bean": 5
+  },
+  "prefilled": false,
+  "n": 60,
+  "items": [
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 4798,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B01"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 10130,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B02"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 422,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B03"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 11859,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B04"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 1133,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B05"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 2737,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B06"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 9914,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B07"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 7121,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B08"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 9471,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B09"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 3459,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B10"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 4283,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B11"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 2095,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B12"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 9880,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B13"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 7437,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B14"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 4189,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B15"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 774,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B16"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 9744,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B17"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 6194,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B18"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 3160,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B19"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 5681,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B20"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 11583,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B21"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 10497,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B22"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 1756,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B23"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 9688,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B24"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 3914,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B25"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 5067,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B26"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 2611,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B27"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 11045,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B28"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 6290,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B29"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 7427,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B30"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 9232,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B31"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 8412,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B32"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 447,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B33"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 11465,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B34"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 4735,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B35"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 8935,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B36"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 6768,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B37"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 5499,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B38"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 3231,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B39"
+    },
+    {
+      "dataset": "online_shoppers",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 4741,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B40"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 5169,
+      "predicted_label_name": "CALI",
+      "log": "dry_bean__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B41"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 2639,
+      "predicted_label_name": "BARBUNYA",
+      "log": "dry_bean__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B42"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 873,
+      "predicted_label_name": "SEKER",
+      "log": "dry_bean__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B43"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 7339,
+      "predicted_label_name": "HOROZ",
+      "log": "dry_bean__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B44"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 5682,
+      "predicted_label_name": "HOROZ",
+      "log": "dry_bean__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B45"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 2280,
+      "predicted_label_name": "BARBUNYA",
+      "log": "dry_bean__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B46"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 1940,
+      "predicted_label_name": "SEKER",
+      "log": "dry_bean__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B47"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 9161,
+      "predicted_label_name": "SIRA",
+      "log": "dry_bean__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B48"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 5376,
+      "predicted_label_name": "CALI",
+      "log": "dry_bean__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B49"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 10755,
+      "predicted_label_name": "DERMASON",
+      "log": "dry_bean__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B50"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 6188,
+      "predicted_label_name": "HOROZ",
+      "log": "dry_bean__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B51"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 13466,
+      "predicted_label_name": "DERMASON",
+      "log": "dry_bean__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B52"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "INT4",
+      "row_id": 5916,
+      "predicted_label_name": "HOROZ",
+      "log": "dry_bean__llama3_8b__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B53"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 5027,
+      "predicted_label_name": "CALI",
+      "log": "dry_bean__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B54"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 10272,
+      "predicted_label_name": "DERMASON",
+      "log": "dry_bean__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B55"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 8168,
+      "predicted_label_name": "SIRA",
+      "log": "dry_bean__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B56"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 965,
+      "predicted_label_name": "SEKER",
+      "log": "dry_bean__llama3_8b__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B57"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 10933,
+      "predicted_label_name": "DERMASON",
+      "log": "dry_bean__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B58"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "INT4",
+      "row_id": 7408,
+      "predicted_label_name": "CALI",
+      "log": "dry_bean__phi3_mini__INT4__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B59"
+    },
+    {
+      "dataset": "dry_bean",
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 1366,
+      "predicted_label_name": "SEKER",
+      "log": "dry_bean__phi3_mini__FP16__core__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "B60"
+    }
+  ]
+}

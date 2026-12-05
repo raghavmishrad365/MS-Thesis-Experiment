@@ -1,0 +1,459 @@
+{
+  "dataset": "online_shoppers",
+  "instances": "pilot",
+  "precision": "FP16",
+  "seed": 42,
+  "n": 50,
+  "items": [
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 7457,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V01"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 5208,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V02"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 2342,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V03"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 6406,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V04"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 10409,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V05"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 6504,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V06"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 611,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V07"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 320,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V08"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 2942,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V09"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 10992,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V10"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 6534,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V11"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 3037,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V12"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 4922,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V13"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 5815,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V14"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 2342,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V15"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 4402,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V16"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 5598,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V17"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 6471,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V18"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 6477,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V19"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 10095,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V20"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 6203,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V21"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 10120,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V22"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 12022,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V23"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 3037,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V24"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 2687,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V25"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 320,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V26"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 6346,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V27"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 738,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V28"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 3035,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V29"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 4356,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V30"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 2297,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V31"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 6504,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V32"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 4402,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V33"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 611,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V34"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 11611,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V35"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 2297,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V36"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 6203,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V37"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 4356,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V38"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 11914,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V39"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 5571,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V40"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 6477,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V41"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 11785,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V42"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 10684,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V43"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 6534,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V44"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 11486,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V45"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 5208,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V46"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 5750,
+      "predicted_label_name": "Purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V47"
+    },
+    {
+      "model": "phi3_mini",
+      "precision": "FP16",
+      "row_id": 7957,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__phi3_mini__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V48"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 1601,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V49"
+    },
+    {
+      "model": "llama3_8b",
+      "precision": "FP16",
+      "row_id": 5155,
+      "predicted_label_name": "No purchase",
+      "log": "online_shoppers__llama3_8b__FP16__pilot__explanation.jsonl",
+      "n_attempts": 1,
+      "item_id": "V50"
+    }
+  ]
+}

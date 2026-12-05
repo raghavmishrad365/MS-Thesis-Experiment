@@ -1,0 +1,8 @@
+Comparison,Rank agreement,Sign agreement,Hallucinated-driver rate,Omitted-driver rate,Label accuracy
+Toolchain at 16-bit,separate,overlap,separate,separate,separate
+Toolchain at 8-bit,separate,overlap,separate,separate,overlap
+Toolchain at 4-bit,separate,overlap,separate,separate,separate
+"Quantization within llama.cpp, 8-bit",overlap,overlap,overlap,overlap,overlap
+"Quantization within llama.cpp, 4-bit",overlap,overlap,overlap,overlap,overlap
+"Quantization within transformers, 8-bit",overlap,overlap,overlap,overlap,overlap
+"Quantization within transformers, 4-bit",separate,overlap,separate,separate,separate

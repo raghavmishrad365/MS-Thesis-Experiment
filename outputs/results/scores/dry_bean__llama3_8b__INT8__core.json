@@ -1,0 +1,229 @@
+{
+  "condition": "dry_bean__llama3_8b__INT8__core",
+  "dataset": "dry_bean",
+  "model": "llama3_8b",
+  "precision": "INT8",
+  "instances": "core",
+  "parser_version": "0.2",
+  "thresholds": [
+    "0.05",
+    "0.025",
+    "0.1"
+  ],
+  "explanation": {
+    "log": "dry_bean__llama3_8b__INT8__core__explanation.jsonl",
+    "run_ids": [
+      "1cfa97fa9ad7",
+      "504dfdba487e",
+      "d4a3be2b3175",
+      "fe7b064fb2a4"
+    ],
+    "n_resumes": 3,
+    "header_environment": {
+      "site": "colab",
+      "hostname": "24046e853546",
+      "os": "Linux 6.6.122+ (#1 SMP Thu Apr 30 18:17:14 UTC 2026)",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "logical_cpus": 2,
+      "ram_gb": 13.6,
+      "gpu": {
+        "name": "Tesla T4",
+        "memory_total": "15360 MiB",
+        "driver": "580.82.07"
+      },
+      "python": "3.11.17",
+      "llama_cpp_python": "0.3.19",
+      "llama_cpp_system_info": "CUDA : ARCHS = 700,750,800,860,890,900 | FORCE_MMQ = 1 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+      "numpy": "2.4.6",
+      "pyyaml": "6.0.3",
+      "in_colab": true
+    },
+    "model_file_sha256": "246eec0b2e0c189803e41bbc362a07882c29fdf1e3a31da12ba277fae2f5d52d",
+    "retries": 0,
+    "by_threshold": {
+      "0.05": {
+        "threshold": "0.05",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 162,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.47699999999999987,
+            "ci_low": 0.42097499999999993,
+            "ci_high": 0.5319999999999999
+          },
+          "sign_agreement": {
+            "value": 0.7954545454545454,
+            "ci_low": 0.7608140660404338,
+            "ci_high": 0.8301437955619643
+          },
+          "hallucinated_rate": {
+            "value": 0.648,
+            "ci_low": 0.615,
+            "ci_high": 0.678025
+          },
+          "omitted_rate": {
+            "value": 0.7215189873417721,
+            "ci_low": 0.6972543594512904,
+            "ci_high": 0.7432484487569233
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.7788065843621399,
+          "hallucinated_rate": 0.648,
+          "omitted_rate": 0.7210079365079365
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.025": {
+        "threshold": "0.025",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 183,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.47699999999999987,
+            "ci_low": 0.42097499999999993,
+            "ci_high": 0.5319999999999999
+          },
+          "sign_agreement": {
+            "value": 0.7971887550200804,
+            "ci_low": 0.766206270993092,
+            "ci_high": 0.8272390885750963
+          },
+          "hallucinated_rate": {
+            "value": 0.502,
+            "ci_low": 0.469,
+            "ci_high": 0.535
+          },
+          "omitted_rate": {
+            "value": 0.7219430485762144,
+            "ci_low": 0.7068775004664388,
+            "ci_high": 0.7361417259211377
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.7939890710382514,
+          "hallucinated_rate": 0.502,
+          "omitted_rate": 0.7310501443001443
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.1": {
+        "threshold": "0.1",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 103,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.47699999999999987,
+            "ci_low": 0.42097499999999993,
+            "ci_high": 0.5319999999999999
+          },
+          "sign_agreement": {
+            "value": 0.7818181818181819,
+            "ci_low": 0.7309941520467836,
+            "ci_high": 0.8355263157894737
+          },
+          "hallucinated_rate": {
+            "value": 0.835,
+            "ci_low": 0.808,
+            "ci_high": 0.856
+          },
+          "omitted_rate": {
+            "value": 0.7208121827411168,
+            "ci_low": 0.6751216682581964,
+            "ci_high": 0.7571213452662293
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.8220064724919093,
+          "hallucinated_rate": 0.835,
+          "omitted_rate": 0.7105
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      }
+    },
+    "generation": {
+      "mean_completion_tokens": 143.465,
+      "mean_seconds": 7.8795,
+      "finish_reasons": {
+        "stop": 200
+      }
+    }
+  },
+  "label": {
+    "log": "dry_bean__llama3_8b__INT8__core__label.jsonl",
+    "run_ids": [
+      "180de49af43c",
+      "530b74e6e468",
+      "758afb734821",
+      "86a1f8f67c34"
+    ],
+    "n_resumes": 3,
+    "model_file_sha256": "246eec0b2e0c189803e41bbc362a07882c29fdf1e3a31da12ba277fae2f5d52d",
+    "retries": 0,
+    "n_total": 200,
+    "n_label_format_failed": 0,
+    "n_scored": 200,
+    "label_format_failure_rate": 0.0,
+    "accuracy": {
+      "value": 0.135,
+      "ci_low": 0.095,
+      "ci_high": 0.185
+    },
+    "accuracy_counting_failures_as_misses": 0.135,
+    "stated_label_counts": {
+      "HOROZ": 200
+    }
+  }
+}

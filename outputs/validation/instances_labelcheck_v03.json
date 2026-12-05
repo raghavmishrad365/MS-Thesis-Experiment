@@ -1,0 +1,30 @@
+{
+ "name": "labelcheck_v03",
+ "dataset": "online_shoppers",
+ "selected_at": "2026-10-01",
+ "n": 10,
+ "rule": {
+  "source": "first 5 predicted Purchase and first 5 predicted No purchase of the pilot pool, in pilot-file order",
+  "purpose": "format and speed check of label template v0.3 before the freeze; never scored in the study"
+ },
+ "true_label_counts": {
+  "No purchase": 5,
+  "Purchase": 5
+ },
+ "predicted_label_counts": {
+  "No purchase": 5,
+  "Purchase": 5
+ },
+ "row_ids": [
+  320,
+  611,
+  738,
+  1601,
+  1904,
+  1993,
+  2297,
+  2687,
+  2942,
+  2993
+ ]
+}

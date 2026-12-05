@@ -1,0 +1,23 @@
+# Top-level dependencies for the local (CPU) environment, Python 3.11.
+# Compile to the pinned requirements.txt with (run from code/):
+#   uv pip compile requirements.in -o requirements.txt --python-version 3.11 --emit-index-url --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+# llama-cpp-python is pinned to the newest version with a prebuilt CPU wheel for
+# cp311 on Windows (abetlen wheel index), so no local C++ build is needed.
+numpy
+pandas
+pyarrow
+openpyxl
+scipy
+scikit-learn
+xgboost
+lightgbm
+shap
+llama-cpp-python==0.3.19
+ucimlrepo
+pyyaml
+matplotlib
+tqdm
+pytest
+jupyter
+python-docx
+pypdf

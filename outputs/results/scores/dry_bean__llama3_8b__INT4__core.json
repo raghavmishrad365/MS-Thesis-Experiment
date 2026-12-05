@@ -1,0 +1,231 @@
+{
+  "condition": "dry_bean__llama3_8b__INT4__core",
+  "dataset": "dry_bean",
+  "model": "llama3_8b",
+  "precision": "INT4",
+  "instances": "core",
+  "parser_version": "0.2",
+  "thresholds": [
+    "0.05",
+    "0.025",
+    "0.1"
+  ],
+  "explanation": {
+    "log": "dry_bean__llama3_8b__INT4__core__explanation.jsonl",
+    "run_ids": [
+      "50be2ec74ca5",
+      "5a4c7a650ed8",
+      "ebfefa61ab5b",
+      "f377e08527e2"
+    ],
+    "n_resumes": 3,
+    "header_environment": {
+      "site": "colab",
+      "hostname": "24046e853546",
+      "os": "Linux 6.6.122+ (#1 SMP Thu Apr 30 18:17:14 UTC 2026)",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "logical_cpus": 2,
+      "ram_gb": 13.6,
+      "gpu": {
+        "name": "Tesla T4",
+        "memory_total": "15360 MiB",
+        "driver": "580.82.07"
+      },
+      "python": "3.11.17",
+      "llama_cpp_python": "0.3.19",
+      "llama_cpp_system_info": "CUDA : ARCHS = 700,750,800,860,890,900 | FORCE_MMQ = 1 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+      "numpy": "2.4.6",
+      "pyyaml": "6.0.3",
+      "in_colab": true
+    },
+    "model_file_sha256": "588bf4e0bbf6cc48078436e55bff84152f04c5476733803a90764f2cdeebb373",
+    "retries": 0,
+    "by_threshold": {
+      "0.05": {
+        "threshold": "0.05",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 164,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": -0.022000000000000002,
+            "ci_low": -0.07799999999999999,
+            "ci_high": 0.03
+          },
+          "sign_agreement": {
+            "value": 0.717032967032967,
+            "ci_low": 0.6734650394248608,
+            "ci_high": 0.7577588608574524
+          },
+          "hallucinated_rate": {
+            "value": 0.636,
+            "ci_low": 0.5999749999999999,
+            "ci_high": 0.668
+          },
+          "omitted_rate": {
+            "value": 0.7120253164556962,
+            "ci_low": 0.686116915641369,
+            "ci_high": 0.7357168904839083
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.6699186991869919,
+          "hallucinated_rate": 0.6359999999999999,
+          "omitted_rate": 0.7131587301587302
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.025": {
+        "threshold": "0.025",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 181,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": -0.022000000000000002,
+            "ci_low": -0.07799999999999999,
+            "ci_high": 0.03
+          },
+          "sign_agreement": {
+            "value": 0.6878612716763006,
+            "ci_low": 0.6560146616541354,
+            "ci_high": 0.7186236742045227
+          },
+          "hallucinated_rate": {
+            "value": 0.481,
+            "ci_low": 0.443,
+            "ci_high": 0.516
+          },
+          "omitted_rate": {
+            "value": 0.7102177554438861,
+            "ci_low": 0.6933181634613619,
+            "ci_high": 0.7268071299160179
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.6619705340699815,
+          "hallucinated_rate": 0.48100000000000004,
+          "omitted_rate": 0.7220966810966811
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.1": {
+        "threshold": "0.1",
+        "n_total": 200,
+        "n_format_failed": 0,
+        "n_scored": 200,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 200,
+          "sign_agreement": 106,
+          "hallucinated_rate": 200,
+          "omitted_rate": 200
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": -0.022000000000000002,
+            "ci_low": -0.07799999999999999,
+            "ci_high": 0.03
+          },
+          "sign_agreement": {
+            "value": 0.718562874251497,
+            "ci_low": 0.6524323966065748,
+            "ci_high": 0.7771084337349398
+          },
+          "hallucinated_rate": {
+            "value": 0.833,
+            "ci_low": 0.807,
+            "ci_high": 0.855
+          },
+          "omitted_rate": {
+            "value": 0.7174280879864636,
+            "ci_low": 0.6723252592575598,
+            "ci_high": 0.7537820114317291
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.7452830188679245,
+          "hallucinated_rate": 0.833,
+          "omitted_rate": 0.7081666666666666
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      }
+    },
+    "generation": {
+      "mean_completion_tokens": 125.165,
+      "mean_seconds": 6.0329,
+      "finish_reasons": {
+        "stop": 200
+      }
+    }
+  },
+  "label": {
+    "log": "dry_bean__llama3_8b__INT4__core__label.jsonl",
+    "run_ids": [
+      "28df6096f34c",
+      "45673fd35101",
+      "b84569b1c863",
+      "d69cd581625c"
+    ],
+    "n_resumes": 3,
+    "model_file_sha256": "588bf4e0bbf6cc48078436e55bff84152f04c5476733803a90764f2cdeebb373",
+    "retries": 0,
+    "n_total": 200,
+    "n_label_format_failed": 0,
+    "n_scored": 200,
+    "label_format_failure_rate": 0.0,
+    "accuracy": {
+      "value": 0.19,
+      "ci_low": 0.135,
+      "ci_high": 0.245
+    },
+    "accuracy_counting_failures_as_misses": 0.19,
+    "stated_label_counts": {
+      "DERMASON": 1,
+      "HOROZ": 3,
+      "SIRA": 196
+    }
+  }
+}

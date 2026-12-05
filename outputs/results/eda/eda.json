@@ -1,0 +1,282 @@
+{
+  "online_shoppers": {
+    "rows": 12330,
+    "columns": 18,
+    "features": 17,
+    "numerical": [
+      "Administrative",
+      "Administrative_Duration",
+      "Informational",
+      "Informational_Duration",
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "BounceRates",
+      "ExitRates",
+      "PageValues",
+      "SpecialDay"
+    ],
+    "categorical": [
+      "Month",
+      "OperatingSystems",
+      "Browser",
+      "Region",
+      "TrafficType",
+      "VisitorType",
+      "Weekend"
+    ],
+    "missing_values": 0,
+    "duplicate_rows": 125,
+    "class_counts": {
+      "No purchase": 10422,
+      "Purchase": 1908
+    },
+    "class_shares": {
+      "No purchase": 0.8452554744525548,
+      "Purchase": 0.15474452554744525
+    },
+    "imbalance_ratio_largest_to_smallest": 5.462264150943396,
+    "most_skewed": [
+      {
+        "feature": "Informational_Duration",
+        "skewness": 7.579184715734216
+      },
+      {
+        "feature": "ProductRelated_Duration",
+        "skewness": 7.263227682561318
+      },
+      {
+        "feature": "PageValues",
+        "skewness": 6.3829642489981335
+      }
+    ],
+    "features_mostly_zero": [
+      {
+        "feature": "Informational",
+        "share_zero": 0.78661800486618
+      },
+      {
+        "feature": "Informational_Duration",
+        "share_zero": 0.8049472830494728
+      },
+      {
+        "feature": "PageValues",
+        "share_zero": 0.7785888077858881
+      },
+      {
+        "feature": "SpecialDay",
+        "share_zero": 0.8985401459854014
+      }
+    ],
+    "categorical_levels": {
+      "Month": 10,
+      "OperatingSystems": 8,
+      "Browser": 13,
+      "Region": 9,
+      "TrafficType": 20,
+      "VisitorType": 3,
+      "Weekend": 2
+    },
+    "by_class": {
+      "PageValues": {
+        "No purchase": {
+          "median": 0.0,
+          "mean": 1.9759977673701787
+        },
+        "Purchase": {
+          "median": 16.758133555,
+          "mean": 27.264518194696016
+        }
+      },
+      "ExitRates": {
+        "No purchase": {
+          "median": 0.028571429,
+          "mean": 0.04737827052648244
+        },
+        "Purchase": {
+          "median": 0.016,
+          "mean": 0.019555168256813416
+        }
+      },
+      "Month": {
+        "Feb": {
+          "purchase_rate": 0.016304347826086956,
+          "sessions": 184
+        },
+        "Mar": {
+          "purchase_rate": 0.10068169900367069,
+          "sessions": 1907
+        },
+        "May": {
+          "purchase_rate": 0.10850178359096314,
+          "sessions": 3364
+        },
+        "June": {
+          "purchase_rate": 0.10069444444444445,
+          "sessions": 288
+        },
+        "Jul": {
+          "purchase_rate": 0.1527777777777778,
+          "sessions": 432
+        },
+        "Aug": {
+          "purchase_rate": 0.17551963048498845,
+          "sessions": 433
+        },
+        "Sep": {
+          "purchase_rate": 0.19196428571428573,
+          "sessions": 448
+        },
+        "Oct": {
+          "purchase_rate": 0.20947176684881602,
+          "sessions": 549
+        },
+        "Nov": {
+          "purchase_rate": 0.25350233488992663,
+          "sessions": 2998
+        },
+        "Dec": {
+          "purchase_rate": 0.1250723798494499,
+          "sessions": 1727
+        }
+      },
+      "VisitorType": {
+        "Returning_Visitor": {
+          "purchase_rate": 0.1393232868922377,
+          "sessions": 10551
+        },
+        "Other": {
+          "purchase_rate": 0.18823529411764706,
+          "sessions": 85
+        },
+        "New_Visitor": {
+          "purchase_rate": 0.24911452184179456,
+          "sessions": 1694
+        }
+      }
+    }
+  },
+  "dry_bean": {
+    "rows": 13611,
+    "columns": 17,
+    "features": 16,
+    "numerical": [
+      "Area",
+      "Perimeter",
+      "MajorAxisLength",
+      "MinorAxisLength",
+      "AspectRation",
+      "Eccentricity",
+      "ConvexArea",
+      "EquivDiameter",
+      "Extent",
+      "Solidity",
+      "roundness",
+      "Compactness",
+      "ShapeFactor1",
+      "ShapeFactor2",
+      "ShapeFactor3",
+      "ShapeFactor4"
+    ],
+    "categorical": [],
+    "missing_values": 0,
+    "duplicate_rows": 68,
+    "class_counts": {
+      "DERMASON": 3546,
+      "SIRA": 2636,
+      "SEKER": 2027,
+      "HOROZ": 1928,
+      "CALI": 1630,
+      "BARBUNYA": 1322,
+      "BOMBAY": 522
+    },
+    "class_shares": {
+      "DERMASON": 0.2605245757108221,
+      "SIRA": 0.19366688707662919,
+      "SEKER": 0.148923664682977,
+      "HOROZ": 0.1416501359194769,
+      "CALI": 0.11975607964146646,
+      "BARBUNYA": 0.09712732348835501,
+      "BOMBAY": 0.03835133348027331
+    },
+    "imbalance_ratio_largest_to_smallest": 6.793103448275862,
+    "most_skewed": [
+      {
+        "feature": "Area",
+        "skewness": 2.9529309714284606
+      },
+      {
+        "feature": "ConvexArea",
+        "skewness": 2.94182111101655
+      },
+      {
+        "feature": "MinorAxisLength",
+        "skewness": 2.238210539609461
+      }
+    ],
+    "features_mostly_zero": []
+  },
+  "correlation": {
+    "Online Shoppers": {
+      "n_pairs": 45,
+      "pairs_abs_ge_0_8": 3,
+      "top_pairs": [
+        {
+          "a": "Informational",
+          "b": "Informational_Duration",
+          "rho": 0.9509578407923649
+        },
+        {
+          "a": "Administrative",
+          "b": "Administrative_Duration",
+          "rho": 0.9407254697608095
+        },
+        {
+          "a": "ProductRelated",
+          "b": "ProductRelated_Duration",
+          "rho": 0.8826717951893844
+        },
+        {
+          "a": "BounceRates",
+          "b": "ExitRates",
+          "rho": 0.6022763357682258
+        },
+        {
+          "a": "ProductRelated",
+          "b": "ExitRates",
+          "rho": -0.5189200521932623
+        }
+      ]
+    },
+    "Dry Bean": {
+      "n_pairs": 120,
+      "pairs_abs_ge_0_8": 38,
+      "top_pairs": [
+        {
+          "a": "Compactness",
+          "b": "ShapeFactor3",
+          "rho": 1.0
+        },
+        {
+          "a": "AspectRation",
+          "b": "Eccentricity",
+          "rho": 1.0
+        },
+        {
+          "a": "Area",
+          "b": "EquivDiameter",
+          "rho": 1.0
+        },
+        {
+          "a": "ConvexArea",
+          "b": "EquivDiameter",
+          "rho": 0.9999307371115936
+        },
+        {
+          "a": "Area",
+          "b": "ConvexArea",
+          "rho": 0.9999307371115936
+        }
+      ]
+    }
+  }
+}

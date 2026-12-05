@@ -1,0 +1,102 @@
+{
+  "dataset": "dry_bean",
+  "uci_id": 602,
+  "source_url": "https://archive.ics.uci.edu/dataset/602/dry+bean+dataset",
+  "doi": "10.24432/C50S4B",
+  "raw_zip": {
+    "file": "dry_bean_dataset.zip",
+    "sha256": "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f",
+    "bytes": 4738776
+  },
+  "raw_data_file": {
+    "file": "Dry_Bean_Dataset.xlsx",
+    "sha256": "a9efa69741c6c5d95167c962a13da23a456f7e940402a5add12639790e01f714",
+    "bytes": 3043341
+  },
+  "rows": 13611,
+  "features": 16,
+  "columns": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRation",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4",
+    "Class"
+  ],
+  "target": "Class",
+  "class_distribution": {
+    "BARBUNYA": 1322,
+    "BOMBAY": 522,
+    "CALI": 1630,
+    "DERMASON": 3546,
+    "HOROZ": 1928,
+    "SEKER": 2027,
+    "SIRA": 2636
+  },
+  "seed": 42,
+  "split_fractions": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15,
+    "stratified": true
+  },
+  "splits": {
+    "train": {
+      "file": "train.parquet",
+      "rows": 9527,
+      "class_distribution": {
+        "BARBUNYA": 925,
+        "BOMBAY": 365,
+        "CALI": 1141,
+        "DERMASON": 2482,
+        "HOROZ": 1350,
+        "SEKER": 1419,
+        "SIRA": 1845
+      },
+      "sha256": "439bf4d77bd66f15c6c67f23c2bed7f6893614d72905b885f79166ae224fe1cd"
+    },
+    "validation": {
+      "file": "validation.parquet",
+      "rows": 2042,
+      "class_distribution": {
+        "BARBUNYA": 198,
+        "BOMBAY": 79,
+        "CALI": 244,
+        "DERMASON": 532,
+        "HOROZ": 289,
+        "SEKER": 304,
+        "SIRA": 396
+      },
+      "sha256": "77f44a094b1dcd6ad217bed6af8f05017f6cd0d39280448502f4454a58260916"
+    },
+    "test": {
+      "file": "test.parquet",
+      "rows": 2042,
+      "class_distribution": {
+        "BARBUNYA": 199,
+        "BOMBAY": 78,
+        "CALI": 245,
+        "DERMASON": 532,
+        "HOROZ": 289,
+        "SEKER": 304,
+        "SIRA": 395
+      },
+      "sha256": "c583817dd0cf63a017ce64cb60834ee12ed5fa16816a2094ba96a8102eea0119"
+    }
+  },
+  "environment": {
+    "python": "3.11.15",
+    "pandas": "3.0.5"
+  }
+}

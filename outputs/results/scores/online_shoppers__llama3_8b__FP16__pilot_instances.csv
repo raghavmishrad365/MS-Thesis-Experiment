@@ -1,0 +1,31 @@
+row_id,kind,format_failed,n_attempts,predicted_label,n_named,n_recognised,tau,tau_excluded,n_genuine,hallucinated,omitted,sign_n,sign_matches,drivers,completion_tokens,seconds
+320,explanation,False,1,Purchase,5,5,-0.19999999999999998,,3,3,1,2,2,ProductRelated > PageValues > ProductRelated_Duration > BounceRates > Administrative,134,100.81
+611,explanation,False,1,No purchase,5,5,-0.39999999999999997,,2,4,1,1,1,ProductRelated > ProductRelated_Duration > Administrative > ExitRates > PageValues,181,91.79
+738,explanation,False,1,No purchase,5,5,-0.19999999999999998,,3,4,2,1,1,ProductRelated > ProductRelated_Duration > ExitRates > Administrative > PageValues,152,76.53
+1601,explanation,False,1,No purchase,5,5,0.0,,3,3,1,2,1,ProductRelated > ExitRates > ProductRelated_Duration > Month > VisitorType,143,73.2
+1904,explanation,False,1,Purchase,5,5,0.19999999999999998,,3,3,1,2,1,ProductRelated > ProductRelated_Duration > PageValues > ExitRates > Weekend,136,71.62
+1993,explanation,False,1,No purchase,5,5,-0.6,,3,4,2,1,1,ProductRelated > Weekend > BounceRates > ExitRates > VisitorType,143,73.36
+2297,explanation,False,1,No purchase,5,5,-0.39999999999999997,,3,3,1,2,2,ProductRelated > ProductRelated_Duration > ExitRates > SpecialDay > PageValues,150,76.49
+2342,explanation,False,1,No purchase,5,5,-0.6,,2,5,2,0,0,ProductRelated > ProductRelated_Duration > ExitRates > Administrative > BounceRates,164,81.77
+2570,explanation,False,1,No purchase,5,5,-0.39999999999999997,,2,5,2,0,0,ProductRelated > ExitRates > Weekend > BounceRates > ProductRelated_Duration,161,81.73
+2687,explanation,False,1,Purchase,5,5,0.39999999999999997,,2,4,1,1,1,ProductRelated > PageValues > ProductRelated_Duration > BounceRates > Administrative,136,72.92
+2942,explanation,False,1,Purchase,5,5,0.39999999999999997,,2,4,1,1,1,ProductRelated > PageValues > ProductRelated_Duration > ExitRates > Weekend,118,66.9
+2993,explanation,False,1,Purchase,5,5,0.39999999999999997,,2,4,1,1,1,ProductRelated > PageValues > ProductRelated_Duration > BounceRates > Weekend,124,68.33
+3035,explanation,False,1,No purchase,5,5,-0.39999999999999997,,4,4,3,1,1,ProductRelated > ProductRelated_Duration > ExitRates > Administrative > PageValues,152,78.84
+3037,explanation,False,1,Purchase,5,5,0.0,,2,4,1,1,1,ProductRelated > SpecialDay > PageValues > ProductRelated_Duration > Administrative,131,71.22
+4356,explanation,False,1,No purchase,5,5,-0.19999999999999998,,3,3,1,2,1,ProductRelated > ExitRates > BounceRates > PageValues > VisitorType,154,79.21
+4402,explanation,False,1,No purchase,5,5,0.0,,3,5,3,0,0,ProductRelated > SpecialDay > ProductRelated_Duration > ExitRates > BounceRates,173,84.78
+4922,explanation,False,1,Purchase,5,5,0.39999999999999997,,2,4,1,1,1,ProductRelated > PageValues > ProductRelated_Duration > BounceRates > Weekend,124,69.03
+5155,explanation,False,1,No purchase,5,5,-0.39999999999999997,,3,4,2,1,1,ProductRelated > Weekend > BounceRates > ExitRates > VisitorType,148,77.04
+5208,explanation,False,1,Purchase,5,5,0.6,,2,4,1,1,1,ProductRelated > PageValues > ProductRelated_Duration > Administrative > Weekend,139,74.85
+5571,explanation,False,1,Purchase,5,5,0.19999999999999998,,2,4,1,1,1,ProductRelated > PageValues > ProductRelated_Duration > Administrative > BounceRates,140,74.93
+5598,explanation,False,1,No purchase,5,5,0.19999999999999998,,4,4,3,1,0,ProductRelated > ExitRates > Administrative > Weekend > BounceRates,137,73.52
+5750,explanation,False,1,Purchase,5,5,0.39999999999999997,,6,3,4,2,2,ProductRelated > ExitRates > Administrative_Duration > OperatingSystems > VisitorType,143,76.06
+5815,explanation,False,1,No purchase,5,5,-0.19999999999999998,,4,4,3,1,1,ProductRelated > ExitRates > Administrative > ProductRelated_Duration > PageValues,151,80.43
+6203,explanation,False,1,Purchase,4,4,0.3333333333333334,,3,3,2,1,1,ProductRelated > ProductRelated_Duration > PageValues > ExitRates,133,73.7
+6346,explanation,False,1,No purchase,5,5,0.0,,4,3,2,2,2,ProductRelated > ProductRelated_Duration > ExitRates > BounceRates > VisitorType,163,83.19
+6406,explanation,False,1,Purchase,5,5,0.19999999999999998,,2,4,1,1,1,ProductRelated > PageValues > ProductRelated_Duration > ExitRates > Weekend,118,67.33
+6471,explanation,False,1,No purchase,5,5,-0.7999999999999999,,3,4,2,1,1,ProductRelated > ProductRelated_Duration > ExitRates > PageValues > Administrative,145,76.13
+6477,explanation,False,1,Purchase,4,4,-0.3333333333333334,,2,3,1,1,1,ProductRelated > ProductRelated_Duration > PageValues > ExitRates,127,69.13
+6504,explanation,False,1,No purchase,5,5,-0.39999999999999997,,4,4,3,1,1,ProductRelated > ProductRelated_Duration > ExitRates > Administrative > PageValues,146,76.34
+6534,explanation,False,1,Purchase,5,5,-0.39999999999999997,,2,4,1,1,1,ProductRelated > ProductRelated_Duration > PageValues > ExitRates > Administrative,152,79.34

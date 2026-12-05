@@ -1,0 +1,33 @@
+{
+ "annotator": "Author, read from the narrative text only; the parser was not run on these items",
+ "date": "2026-10-01",
+ "narratives": "Llama-3-8B FP16 pilot narratives regenerated on 1 October 2026 with the pre-tokenizer fix",
+ "convention": "drivers in the order written; direction = the direction word the narrative states (I = increases, D = decreases), even where the reason clause contradicts it; a feature named twice is entered once, at its first position, and n_named counts distinct drivers",
+ "items": {
+  "V02": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["PageValues", "I"], ["ProductRelated_Duration", "I"], ["Administrative", "D"], ["Weekend", "I"]]},
+  "V03": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["Administrative", "I"], ["BounceRates", "I"]]},
+  "V04": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["PageValues", "I"], ["ProductRelated_Duration", "I"], ["ExitRates", "D"], ["Weekend", "I"]]},
+  "V06": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["Administrative", "D"], ["PageValues", "D"]]},
+  "V07": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ProductRelated_Duration", "D"], ["Administrative", "D"], ["ExitRates", "D"], ["PageValues", "D"]]},
+  "V08": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["PageValues", "I"], ["ProductRelated_Duration", "I"], ["BounceRates", "D"], ["Administrative", "D"]]},
+  "V09": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["PageValues", "I"], ["ProductRelated_Duration", "I"], ["ExitRates", "D"], ["Weekend", "I"]]},
+  "V13": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["PageValues", "I"], ["ProductRelated_Duration", "I"], ["BounceRates", "D"], ["Weekend", "I"]]},
+  "V17": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ExitRates", "I"], ["Administrative", "D"], ["Weekend", "D"], ["BounceRates", "I"]]},
+  "V18": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["PageValues", "D"], ["Administrative", "D"]]},
+  "V19": {"format_ok": "yes", "n_named": 4, "note": "line 5 repeats ProductRelated; entered once", "drivers": [["ProductRelated", "I"], ["ProductRelated_Duration", "I"], ["PageValues", "I"], ["ExitRates", "D"]]},
+  "V24": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["SpecialDay", "I"], ["PageValues", "I"], ["ProductRelated_Duration", "I"], ["Administrative", "D"]]},
+  "V25": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["PageValues", "I"], ["ProductRelated_Duration", "I"], ["BounceRates", "D"], ["Administrative", "I"]]},
+  "V27": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["BounceRates", "D"], ["VisitorType", "D"]]},
+  "V28": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["Administrative", "D"], ["PageValues", "D"]]},
+  "V29": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["Administrative", "I"], ["PageValues", "D"]]},
+  "V31": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["SpecialDay", "D"], ["PageValues", "D"]]},
+  "V33": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["SpecialDay", "D"], ["ProductRelated_Duration", "D"], ["ExitRates", "D"], ["BounceRates", "D"]]},
+  "V37": {"format_ok": "yes", "n_named": 4, "note": "line 5 repeats ProductRelated; entered once", "drivers": [["ProductRelated", "I"], ["ProductRelated_Duration", "I"], ["PageValues", "I"], ["ExitRates", "I"]]},
+  "V38": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ExitRates", "I"], ["BounceRates", "I"], ["PageValues", "D"], ["VisitorType", "D"]]},
+  "V40": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["PageValues", "I"], ["ProductRelated_Duration", "I"], ["Administrative", "D"], ["BounceRates", "D"]]},
+  "V44": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["ProductRelated_Duration", "I"], ["PageValues", "I"], ["ExitRates", "D"], ["Administrative", "I"]]},
+  "V47": {"format_ok": "yes", "drivers": [["ProductRelated", "I"], ["ExitRates", "D"], ["Administrative_Duration", "I"], ["OperatingSystems", "I"], ["VisitorType", "I"]]},
+  "V49": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["ExitRates", "I"], ["ProductRelated_Duration", "D"], ["Month", "D"], ["VisitorType", "D"]]},
+  "V50": {"format_ok": "yes", "drivers": [["ProductRelated", "D"], ["Weekend", "D"], ["BounceRates", "D"], ["ExitRates", "D"], ["VisitorType", "D"]]}
+ }
+}

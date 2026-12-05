@@ -1,0 +1,401 @@
+row_id,kind,format_failed,n_attempts,predicted_label,n_named,n_recognised,tau,tau_excluded,n_genuine,hallucinated,omitted,sign_n,sign_matches,drivers,completion_tokens,seconds,stated_label,label_match
+5,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > PageValues,121,6.12,,
+54,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > SpecialDay > VisitorType > Weekend > OperatingSystems,135,5.84,,
+68,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > ExitRates > VisitorType > OperatingSystems > Browser,137,5.93,,
+133,explanation,False,1,No purchase,5.0,5.0,0.0,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > SpecialDay > VisitorType > Weekend > Month,130,5.76,,
+237,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,142,6.3,,
+350,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,123,5.5,,
+417,explanation,False,1,No purchase,5.0,5.0,0.6,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > ExitRates > VisitorType > Weekend > OperatingSystems,126,5.48,,
+422,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > Weekend,120,5.24,,
+447,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,128,5.5,,
+554,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,3.0,2.0,2.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > VisitorType,133,5.68,,
+616,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > ExitRates > VisitorType > OperatingSystems > Browser,119,5.15,,
+860,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > ExitRates > OperatingSystems > Browser,136,5.76,,
+894,explanation,False,1,Purchase,5.0,5.0,0.6,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,118,5.12,,
+1133,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,3.0,3.0,1.0,2.0,2.0,ProductRelated > BounceRates > ExitRates > PageValues > VisitorType,137,5.78,,
+1152,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,5.0,4.0,0.0,0.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > Weekend,117,5.05,,
+1153,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,4.0,4.0,3.0,1.0,1.0,ProductRelated_Duration > ExitRates > VisitorType > Weekend > OperatingSystems,130,5.51,,
+1174,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,1.0,ProductRelated_Duration > VisitorType > ExitRates > PageValues > Weekend,141,6.04,,
+1205,explanation,False,1,No purchase,5.0,5.0,0.6,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,116,5.02,,
+1226,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > ProductRelated > VisitorType > Weekend > PageValues,110,4.8,,
+1228,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,122,5.24,,
+1348,explanation,False,1,No purchase,5.0,5.0,-0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > ExitRates > VisitorType > TrafficType > Month,121,5.25,,
+1379,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,110,4.78,,
+1405,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,3.0,2.0,2.0,1.0,ProductRelated_Duration > VisitorType > PageValues > BounceRates > ExitRates,115,5.02,,
+1456,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > VisitorType > ExitRates > PageValues > Weekend,140,6.02,,
+1528,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > ProductRelated,107,4.7,,
+1756,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > VisitorType > ExitRates > PageValues > Weekend,124,5.34,,
+1799,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,1.0,ProductRelated_Duration > VisitorType > ExitRates > PageValues > TrafficType,108,4.71,,
+1810,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > PageValues > BounceRates > ExitRates,114,4.91,,
+1882,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > PageValues,113,4.93,,
+2052,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,3.0,3.0,1.0,2.0,2.0,ProductRelated > BounceRates > ExitRates > PageValues > VisitorType,137,5.88,,
+2061,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > VisitorType,122,5.28,,
+2095,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > SpecialDay > VisitorType,124,5.33,,
+2209,explanation,False,1,Purchase,5.0,5.0,0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > SpecialDay > VisitorType > Weekend,112,4.83,,
+2221,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,VisitorType > Weekend > PageValues > OperatingSystems > Browser,102,4.42,,
+2263,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > VisitorType,133,5.7,,
+2268,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > SpecialDay,103,4.47,,
+2605,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > SpecialDay > VisitorType,148,6.36,,
+2753,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > ExitRates > BounceRates > PageValues > VisitorType,125,5.4,,
+2784,explanation,False,1,Purchase,5.0,5.0,-0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > SpecialDay > VisitorType > Informational_Duration,127,5.44,,
+2888,explanation,False,1,No purchase,5.0,5.0,0.0,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > SpecialDay > VisitorType,116,5.03,,
+3160,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,4.0,4.0,3.0,1.0,1.0,VisitorType > Weekend > ExitRates > BounceRates > ProductRelated_Duration,112,4.82,,
+3231,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > VisitorType,122,5.32,,
+3322,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > VisitorType > Weekend > TrafficType > OperatingSystems,125,5.37,,
+3459,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > ExitRates > BounceRates > PageValues > Weekend,145,6.26,,
+3467,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > Browser,115,4.97,,
+3669,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > PageValues > BounceRates > ExitRates > Weekend,118,5.13,,
+3677,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > VisitorType,133,5.68,,
+3754,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > ExitRates > Weekend > OperatingSystems,129,5.74,,
+3833,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > VisitorType > ExitRates > PageValues > Weekend,115,4.94,,
+3890,explanation,False,1,No purchase,5.0,5.0,0.6,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > SpecialDay > VisitorType > Weekend > OperatingSystems,121,5.24,,
+4017,explanation,False,1,No purchase,5.0,5.0,-0.7999999999999999,,3.0,2.0,0.0,3.0,2.0,SpecialDay > ExitRates > PageValues > VisitorType > Month,113,5.83,,
+4100,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > SpecialDay,150,6.39,,
+4115,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > BounceRates > ExitRates,112,4.95,,
+4142,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,4.0,3.0,2.0,2.0,2.0,ProductRelated > BounceRates > ExitRates > PageValues > VisitorType,137,5.99,,
+4189,explanation,False,1,Purchase,5.0,5.0,0.7999999999999999,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > SpecialDay > VisitorType > Weekend,120,5.42,,
+4283,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > ProductRelated > SpecialDay > VisitorType > Weekend,126,5.7,,
+4381,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > Weekend,92,4.13,,
+4386,explanation,False,1,No purchase,5.0,5.0,0.0,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > SpecialDay > VisitorType,112,4.89,,
+4396,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,133,5.79,,
+4474,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > VisitorType > ExitRates > PageValues > Weekend,141,6.04,,
+4547,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,4.0,2.0,1.0,1.0,SpecialDay > ProductRelated_Duration > VisitorType > PageValues > Weekend,140,5.96,,
+4645,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,133,5.75,,
+4659,explanation,False,1,Purchase,5.0,5.0,0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,105,4.51,,
+4700,explanation,False,1,Purchase,5.0,5.0,-0.19999999999999998,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,115,4.99,,
+4743,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > ExitRates > BounceRates > PageValues > SpecialDay,126,5.36,,
+4790,explanation,False,1,Purchase,5.0,5.0,-0.19999999999999998,,2.0,3.0,0.0,2.0,1.0,ProductRelated_Duration > PageValues > SpecialDay > VisitorType > Month,107,4.64,,
+4798,explanation,False,1,No purchase,5.0,5.0,-0.9999999999999999,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > PageValues,112,4.78,,
+4881,explanation,False,1,No purchase,5.0,5.0,0.6,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > ExitRates > VisitorType > OperatingSystems > Browser,129,5.58,,
+4932,explanation,False,1,Purchase,5.0,5.0,0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > TrafficType,111,4.77,,
+4936,explanation,False,1,Purchase,5.0,5.0,-0.19999999999999998,,2.0,3.0,0.0,2.0,1.0,ProductRelated_Duration > PageValues > VisitorType > SpecialDay > Month,124,5.39,,
+5058,explanation,False,1,Purchase,5.0,5.0,0.6,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > SpecialDay > VisitorType > OperatingSystems,118,5.07,,
+5067,explanation,False,1,No purchase,5.0,5.0,0.0,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > SpecialDay,145,6.26,,
+5094,explanation,False,1,Purchase,5.0,5.0,0.7999999999999999,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > SpecialDay > VisitorType > Weekend,110,4.78,,
+5179,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > SpecialDay > VisitorType > Weekend > OperatingSystems,130,5.68,,
+5264,explanation,False,1,No purchase,5.0,5.0,-0.9999999999999999,,3.0,3.0,1.0,2.0,2.0,SpecialDay > ProductRelated > BounceRates > ExitRates > PageValues,138,5.89,,
+5455,explanation,False,1,No purchase,5.0,5.0,0.6,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > ExitRates > VisitorType > OperatingSystems > Browser,126,5.46,,
+5681,explanation,False,1,No purchase,5.0,5.0,0.0,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > VisitorType > PageValues > BounceRates > ExitRates,123,5.3,,
+5797,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > ProductRelated > PageValues > VisitorType > Weekend,108,4.68,,
+5802,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,6.0,2.0,3.0,3.0,2.0,ProductRelated_Duration > PageValues > BounceRates > ExitRates > VisitorType,137,5.96,,
+5857,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > ExitRates,118,5.08,,
+5935,explanation,False,1,No purchase,5.0,5.0,0.0,,4.0,2.0,1.0,3.0,2.0,ProductRelated_Duration > VisitorType > PageValues > BounceRates > ExitRates,114,4.97,,
+5967,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > BounceRates > ExitRates > VisitorType > Weekend,142,6.05,,
+5977,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,124,5.35,,
+6090,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > TrafficType,123,5.3,,
+6145,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,5.0,4.0,4.0,1.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > PageValues > Weekend,108,4.72,,
+6194,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,3.0,1.0,2.0,1.0,ProductRelated_Duration > PageValues > VisitorType > BounceRates > ExitRates,112,4.83,,
+6219,explanation,False,1,No purchase,5.0,5.0,-0.6,,5.0,5.0,5.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,113,4.92,,
+6290,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,4.0,5.0,4.0,0.0,0.0,VisitorType > ExitRates > OperatingSystems > Browser > Region,99,4.3,,
+6341,explanation,False,1,Purchase,5.0,5.0,0.7999999999999999,,4.0,4.0,3.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,110,4.78,,
+6385,explanation,False,1,No purchase,5.0,5.0,0.6,,5.0,4.0,4.0,1.0,1.0,ProductRelated_Duration > VisitorType > OperatingSystems > Browser > Region,117,5.02,,
+6441,explanation,False,1,Purchase,5.0,5.0,0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,101,4.41,,
+6542,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,5.0,2.0,2.0,3.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > PageValues,117,5.09,,
+6654,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > Weekend,116,5.05,,
+6696,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,4.0,5.0,4.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,142,6.13,,
+6713,explanation,False,1,Purchase,5.0,5.0,0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > TrafficType,105,4.56,,
+6746,explanation,False,1,No purchase,5.0,5.0,-0.7999999999999999,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,141,6.02,,
+6751,explanation,False,1,Purchase,5.0,5.0,0.7999999999999999,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,114,4.97,,
+6768,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,2.0,3.0,0.0,2.0,2.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > Month,119,5.13,,
+6817,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > BounceRates,121,5.29,,
+6913,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,122,5.26,,
+6945,explanation,False,1,Purchase,5.0,5.0,0.6,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,111,5.71,,
+6981,explanation,False,1,No purchase,5.0,5.0,0.0,,4.0,3.0,2.0,2.0,1.0,VisitorType > Weekend > BounceRates > ExitRates > ProductRelated_Duration,123,5.29,,
+7077,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > VisitorType > ExitRates > BounceRates > PageValues,138,6.01,,
+7121,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > ProductRelated > VisitorType > Weekend,120,5.35,,
+7141,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,3.0,2.0,2.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > VisitorType,133,5.95,,
+7237,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > ExitRates > VisitorType > OperatingSystems > Browser,130,5.75,,
+7243,explanation,False,1,No purchase,5.0,5.0,0.6,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,108,4.79,,
+7315,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > ProductRelated > PageValues > VisitorType > Weekend,119,5.19,,
+7332,explanation,False,1,No purchase,5.0,5.0,0.0,,5.0,3.0,3.0,2.0,0.0,ProductRelated_Duration > VisitorType > ExitRates > Weekend > Month,126,5.44,,
+7334,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > PageValues > Weekend,112,4.85,,
+7392,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,4.0,4.0,3.0,1.0,1.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > BounceRates,123,5.3,,
+7412,explanation,False,1,No purchase,5.0,5.0,0.6,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,136,5.78,,
+7427,explanation,False,1,No purchase,5.0,5.0,0.9999999999999999,,5.0,4.0,4.0,1.0,1.0,ProductRelated_Duration > ExitRates > BounceRates > VisitorType > Weekend,131,5.56,,
+7437,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,138,5.88,,
+7438,explanation,False,1,Purchase,5.0,5.0,0.0,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > ProductRelated > PageValues > VisitorType > Informational_Duration,118,5.05,,
+7440,explanation,False,1,Purchase,5.0,5.0,0.0,,6.0,4.0,5.0,1.0,1.0,VisitorType > ExitRates > OperatingSystems > Browser > TrafficType,119,5.11,,
+7655,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,124,5.29,,
+7754,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,5.0,1.0,1.0,4.0,1.0,ProductRelated_Duration > ExitRates > BounceRates > PageValues > VisitorType,130,5.58,,
+7965,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,4.0,3.0,2.0,2.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > VisitorType,137,5.85,,
+8018,explanation,False,1,No purchase,5.0,5.0,0.6,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > VisitorType > ExitRates > Weekend > OperatingSystems,121,5.27,,
+8107,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,5.0,4.0,4.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,114,4.91,,
+8150,explanation,False,1,No purchase,5.0,5.0,0.0,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > Weekend,142,6.11,,
+8183,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > ExitRates > VisitorType > OperatingSystems > Browser,130,5.57,,
+8336,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > PageValues,117,5.1,,
+8402,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > Weekend,119,5.14,,
+8412,explanation,False,1,Purchase,5.0,5.0,0.6,,4.0,4.0,3.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > TrafficType,111,4.85,,
+8539,explanation,False,1,No purchase,5.0,5.0,0.0,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > VisitorType,136,5.86,,
+8608,explanation,False,1,Purchase,5.0,5.0,0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,111,4.82,,
+8611,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,4.0,5.0,4.0,0.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,112,4.85,,
+8635,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > ProductRelated > OperatingSystems > Browser,112,4.89,,
+8665,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,2.0,3.0,0.0,2.0,2.0,ProductRelated_Duration > PageValues > VisitorType > BounceRates > Weekend,125,5.37,,
+8771,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > ExitRates > VisitorType > OperatingSystems > Browser,127,5.43,,
+8904,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,5.0,3.0,3.0,2.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > Weekend,142,6.1,,
+8935,explanation,False,1,Purchase,5.0,5.0,0.0,,4.0,4.0,3.0,1.0,1.0,ProductRelated_Duration > ProductRelated > VisitorType > Weekend > Informational_Duration,124,5.29,,
+9106,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,110,4.83,,
+9191,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,109,4.69,,
+9232,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > VisitorType > ExitRates > Weekend > Month,128,5.48,,
+9431,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,149,6.34,,
+9450,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,5.0,2.0,2.0,3.0,2.0,ProductRelated_Duration > VisitorType > ExitRates > Weekend > Month,135,5.8,,
+9471,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > Weekend,129,5.51,,
+9504,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,4.0,2.0,1.0,3.0,3.0,ProductRelated > BounceRates > ExitRates > PageValues > Weekend,92,4.09,,
+9550,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,4.0,4.0,3.0,1.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,108,4.68,,
+9569,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,4.0,3.0,2.0,2.0,1.0,ProductRelated_Duration > ExitRates > BounceRates > PageValues > VisitorType,150,6.42,,
+9576,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,4.0,3.0,2.0,2.0,1.0,ProductRelated_Duration > ProductRelated > PageValues > VisitorType > Weekend,112,4.85,,
+9599,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > TrafficType,111,4.85,,
+9626,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > VisitorType > BounceRates > PageValues > Weekend,108,4.67,,
+9674,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,4.0,5.0,4.0,0.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > TrafficType,109,4.82,,
+9744,explanation,False,1,No purchase,5.0,5.0,0.6,,7.0,3.0,5.0,2.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,121,5.21,,
+9749,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > Weekend,144,6.21,,
+9778,explanation,False,1,No purchase,5.0,5.0,0.6,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > VisitorType > Weekend,147,6.31,,
+9781,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,3.0,2.0,2.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > Weekend,120,5.73,,
+9844,explanation,False,1,No purchase,5.0,5.0,0.6,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > VisitorType > ExitRates > Weekend > OperatingSystems,123,5.31,,
+9880,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > ProductRelated > PageValues > VisitorType > Weekend,108,4.76,,
+9914,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,118,5.23,,
+10048,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > PageValues > VisitorType > Month > OperatingSystems,112,5.06,,
+10133,explanation,False,1,Purchase,5.0,5.0,0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,111,5.01,,
+10134,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,4.0,4.0,3.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > Weekend > OperatingSystems,114,5.12,,
+10147,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > ExitRates > OperatingSystems > Browser,149,6.44,,
+10245,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,4.0,3.0,2.0,2.0,1.0,ProductRelated_Duration > PageValues > VisitorType > BounceRates > ExitRates,111,4.87,,
+10279,explanation,False,1,No purchase,5.0,5.0,0.0,,5.0,3.0,3.0,2.0,2.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > VisitorType,146,6.21,,
+10365,explanation,False,1,Purchase,5.0,5.0,0.6,,4.0,4.0,3.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,111,4.79,,
+10387,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,133,5.77,,
+10453,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > PageValues > VisitorType > BounceRates > Weekend,131,5.57,,
+10456,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,4.0,5.0,4.0,0.0,0.0,ProductRelated_Duration > VisitorType > Weekend > BounceRates > ExitRates,131,5.6,,
+10643,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > TrafficType,111,4.74,,
+10779,explanation,False,1,No purchase,5.0,5.0,0.0,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > VisitorType > PageValues > BounceRates > ExitRates,124,5.33,,
+10793,explanation,False,1,Purchase,5.0,5.0,0.0,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > BounceRates > ExitRates,115,4.92,,
+10815,explanation,False,1,Purchase,5.0,5.0,0.39999999999999997,,4.0,3.0,2.0,2.0,2.0,ProductRelated_Duration > ProductRelated > PageValues > VisitorType > Weekend,121,5.25,,
+10903,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,140,5.96,,
+11004,explanation,False,1,No purchase,5.0,5.0,0.0,,6.0,3.0,4.0,2.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > Weekend,133,5.71,,
+11007,explanation,False,1,No purchase,5.0,5.0,-0.7999999999999999,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > PageValues,120,5.16,,
+11010,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,5.0,3.0,3.0,2.0,0.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > Weekend,122,5.27,,
+11015,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,5.0,3.0,3.0,2.0,1.0,ProductRelated_Duration > VisitorType > ExitRates > Weekend > OperatingSystems,113,4.87,,
+11087,explanation,False,1,Purchase,5.0,5.0,0.6,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,133,5.79,,
+11094,explanation,False,1,Purchase,5.0,5.0,0.0,,5.0,1.0,1.0,4.0,4.0,ProductRelated_Duration > ProductRelated > VisitorType > Weekend > Month,108,4.67,,
+11121,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,3.0,1.0,2.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > VisitorType,133,5.73,,
+11263,explanation,False,1,Purchase,5.0,5.0,-0.19999999999999998,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > ProductRelated > Month,113,4.93,,
+11300,explanation,False,1,Purchase,5.0,5.0,0.0,,4.0,2.0,1.0,3.0,2.0,ProductRelated_Duration > ProductRelated > VisitorType > Weekend > PageValues,105,4.59,,
+11376,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > VisitorType > Weekend > TrafficType > OperatingSystems,129,5.51,,
+11454,explanation,False,1,No purchase,5.0,5.0,0.0,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > VisitorType,148,6.33,,
+11463,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > ExitRates > VisitorType > Weekend > OperatingSystems,131,5.63,,
+11465,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > VisitorType > BounceRates > ExitRates > Weekend,128,5.47,,
+11531,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,2.0,1.0,3.0,1.0,ProductRelated_Duration > VisitorType > PageValues > OperatingSystems > Browser,120,5.19,,
+11587,explanation,False,1,No purchase,5.0,5.0,0.6,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > VisitorType > Weekend > Informational_Duration > ExitRates,119,5.09,,
+11639,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > VisitorType,130,5.6,,
+11656,explanation,False,1,No purchase,5.0,5.0,-0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > VisitorType,137,5.84,,
+11669,explanation,False,1,No purchase,5.0,5.0,0.6,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > VisitorType > PageValues > BounceRates > Weekend,109,4.75,,
+11718,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,2.0,5.0,2.0,0.0,0.0,ProductRelated_Duration > VisitorType > ExitRates > Weekend > OperatingSystems,133,5.69,,
+11787,explanation,False,1,No purchase,5.0,5.0,0.0,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > BounceRates > ExitRates > PageValues > VisitorType,142,6.09,,
+11796,explanation,False,1,No purchase,5.0,5.0,0.7999999999999999,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > VisitorType > Weekend,143,6.12,,
+11859,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,3.0,4.0,2.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > ExitRates > OperatingSystems,137,5.84,,
+11918,explanation,False,1,No purchase,5.0,5.0,-0.39999999999999997,,4.0,2.0,1.0,3.0,2.0,ProductRelated > PageValues > BounceRates > ExitRates > VisitorType,124,5.35,,
+12009,explanation,False,1,Purchase,5.0,5.0,0.6,,2.0,4.0,1.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > Browser,111,4.83,,
+12054,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,4.0,4.0,3.0,1.0,0.0,ProductRelated_Duration > VisitorType > Weekend > OperatingSystems > Browser,123,5.34,,
+12092,explanation,False,1,No purchase,5.0,5.0,0.19999999999999998,,3.0,3.0,1.0,2.0,2.0,ProductRelated_Duration > ExitRates > BounceRates > PageValues > VisitorType,142,6.07,,
+12098,explanation,False,1,No purchase,5.0,5.0,-0.6,,5.0,3.0,3.0,2.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > OperatingSystems > VisitorType,168,7.16,,
+12108,explanation,False,1,Purchase,5.0,5.0,0.0,,5.0,4.0,4.0,1.0,1.0,ProductRelated_Duration > PageValues > ProductRelated > OperatingSystems > Browser,130,5.55,,
+12127,explanation,False,1,Purchase,5.0,5.0,0.19999999999999998,,3.0,4.0,2.0,1.0,1.0,ProductRelated_Duration > PageValues > VisitorType > OperatingSystems > TrafficType,111,4.81,,
+12160,explanation,False,1,No purchase,5.0,5.0,0.39999999999999997,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > BounceRates > ExitRates > VisitorType > Weekend,147,6.28,,
+12253,explanation,False,1,No purchase,5.0,5.0,0.9999999999999999,,3.0,5.0,3.0,0.0,0.0,ProductRelated_Duration > ExitRates > VisitorType > OperatingSystems > Browser,116,4.97,,
+5,label,False,1,No purchase,,,,,,,,,,,6,0.53,Purchase,False
+54,label,False,1,No purchase,,,,,,,,,,,6,0.49,Purchase,False
+68,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+133,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+237,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+350,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+417,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+422,label,False,1,No purchase,,,,,,,,,,,6,0.49,No purchase,True
+447,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+554,label,False,1,No purchase,,,,,,,,,,,6,0.49,No purchase,True
+616,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+860,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+894,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+1133,label,False,1,No purchase,,,,,,,,,,,6,0.5,No purchase,True
+1152,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+1153,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+1174,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+1205,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+1226,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+1228,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+1348,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+1379,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+1405,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+1456,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+1528,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+1756,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+1799,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+1810,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+1882,label,False,1,No purchase,,,,,,,,,,,6,0.56,No purchase,True
+2052,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+2061,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+2095,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+2209,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+2221,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+2263,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+2268,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+2605,label,False,1,No purchase,,,,,,,,,,,6,0.54,Purchase,False
+2753,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+2784,label,False,1,Purchase,,,,,,,,,,,6,0.53,Purchase,True
+2888,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+3160,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+3231,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+3322,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+3459,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+3467,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+3669,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+3677,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+3754,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+3833,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+3890,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+4017,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+4100,label,False,1,No purchase,,,,,,,,,,,6,0.49,Purchase,False
+4115,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+4142,label,False,1,No purchase,,,,,,,,,,,6,0.49,No purchase,True
+4189,label,False,1,Purchase,,,,,,,,,,,6,0.5,Purchase,True
+4283,label,False,1,No purchase,,,,,,,,,,,6,0.5,No purchase,True
+4381,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+4386,label,False,1,No purchase,,,,,,,,,,,6,0.49,Purchase,False
+4396,label,False,1,Purchase,,,,,,,,,,,6,0.5,Purchase,True
+4474,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+4547,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+4645,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+4659,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+4700,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+4743,label,False,1,No purchase,,,,,,,,,,,6,0.5,No purchase,True
+4790,label,False,1,Purchase,,,,,,,,,,,6,0.54,Purchase,True
+4798,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+4881,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+4932,label,False,1,Purchase,,,,,,,,,,,6,0.5,Purchase,True
+4936,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+5058,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+5067,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+5094,label,False,1,Purchase,,,,,,,,,,,6,0.56,Purchase,True
+5179,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+5264,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+5455,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+5681,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+5797,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+5802,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+5857,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+5935,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+5967,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+5977,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+6090,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+6145,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+6194,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+6219,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+6290,label,False,1,Purchase,,,,,,,,,,,6,0.52,No purchase,False
+6341,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+6385,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+6441,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+6542,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+6654,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+6696,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+6713,label,False,1,Purchase,,,,,,,,,,,6,0.53,Purchase,True
+6746,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+6751,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+6768,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+6817,label,False,1,No purchase,,,,,,,,,,,6,0.53,Purchase,False
+6913,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+6945,label,False,1,Purchase,,,,,,,,,,,6,0.54,Purchase,True
+6981,label,False,1,No purchase,,,,,,,,,,,6,0.49,No purchase,True
+7077,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+7121,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+7141,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+7237,label,False,1,No purchase,,,,,,,,,,,6,0.49,Purchase,False
+7243,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+7315,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+7332,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+7334,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+7392,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+7412,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+7427,label,False,1,No purchase,,,,,,,,,,,6,0.53,Purchase,False
+7437,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+7438,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+7440,label,False,1,Purchase,,,,,,,,,,,6,0.5,No purchase,False
+7655,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+7754,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+7965,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+8018,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+8107,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+8150,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+8183,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+8336,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+8402,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+8412,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+8539,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+8608,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+8611,label,False,1,No purchase,,,,,,,,,,,6,0.53,Purchase,False
+8635,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+8665,label,False,1,Purchase,,,,,,,,,,,6,0.53,Purchase,True
+8771,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+8904,label,False,1,No purchase,,,,,,,,,,,6,0.54,No purchase,True
+8935,label,False,1,Purchase,,,,,,,,,,,6,0.53,No purchase,False
+9106,label,False,1,Purchase,,,,,,,,,,,6,0.53,Purchase,True
+9191,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+9232,label,False,1,No purchase,,,,,,,,,,,6,0.53,Purchase,False
+9431,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+9450,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+9471,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+9504,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+9550,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+9569,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+9576,label,False,1,Purchase,,,,,,,,,,,6,0.53,No purchase,False
+9599,label,False,1,Purchase,,,,,,,,,,,6,0.53,Purchase,True
+9626,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+9674,label,False,1,No purchase,,,,,,,,,,,6,0.53,Purchase,False
+9744,label,False,1,No purchase,,,,,,,,,,,6,0.54,No purchase,True
+9749,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+9778,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+9781,label,False,1,No purchase,,,,,,,,,,,6,0.54,No purchase,True
+9844,label,False,1,No purchase,,,,,,,,,,,6,0.49,Purchase,False
+9880,label,False,1,Purchase,,,,,,,,,,,6,0.5,Purchase,True
+9914,label,False,1,Purchase,,,,,,,,,,,6,0.5,Purchase,True
+10048,label,False,1,Purchase,,,,,,,,,,,6,0.49,Purchase,True
+10133,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+10134,label,False,1,Purchase,,,,,,,,,,,6,0.5,Purchase,True
+10147,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+10245,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+10279,label,False,1,No purchase,,,,,,,,,,,6,0.52,Purchase,False
+10365,label,False,1,Purchase,,,,,,,,,,,6,0.5,Purchase,True
+10387,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+10453,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+10456,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+10643,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+10779,label,False,1,No purchase,,,,,,,,,,,6,0.51,Purchase,False
+10793,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+10815,label,False,1,Purchase,,,,,,,,,,,6,0.47,Purchase,True
+10903,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+11004,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+11007,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+11010,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+11015,label,False,1,No purchase,,,,,,,,,,,6,0.5,Purchase,False
+11087,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+11094,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+11121,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+11263,label,False,1,Purchase,,,,,,,,,,,6,0.51,Purchase,True
+11300,label,False,1,Purchase,,,,,,,,,,,6,0.52,Purchase,True
+11376,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+11454,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+11463,label,False,1,No purchase,,,,,,,,,,,6,0.51,No purchase,True
+11465,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+11531,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+11587,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+11639,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+11656,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+11669,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+11718,label,False,1,No purchase,,,,,,,,,,,6,0.53,Purchase,False
+11787,label,False,1,No purchase,,,,,,,,,,,6,0.54,No purchase,True
+11796,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+11859,label,False,1,No purchase,,,,,,,,,,,6,0.52,No purchase,True
+11918,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+12009,label,False,1,Purchase,,,,,,,,,,,6,0.55,Purchase,True
+12054,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+12092,label,False,1,No purchase,,,,,,,,,,,6,0.53,No purchase,True
+12098,label,False,1,No purchase,,,,,,,,,,,6,0.54,No purchase,True
+12108,label,False,1,Purchase,,,,,,,,,,,6,0.54,Purchase,True
+12127,label,False,1,Purchase,,,,,,,,,,,6,0.54,Purchase,True
+12160,label,False,1,No purchase,,,,,,,,,,,6,0.54,No purchase,True
+12253,label,False,1,No purchase,,,,,,,,,,,6,0.54,No purchase,True

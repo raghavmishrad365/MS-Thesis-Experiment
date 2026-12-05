@@ -1,0 +1,213 @@
+# Experiment configuration for Topic 3.
+# Values set to null are open decisions (PLAN.md section 6). They must be set,
+# reviewed by Raghav, and frozen before the end of Phase 2 (git tag freeze-phase2).
+# Values marked DECIDED were set provisionally on 19 September 2026 so that the Phase 2 pilot
+# could run, and were confirmed by Raghav on 1 October 2026 (PLAN.md section 6).
+
+project: topic3-quantization-faithfulness
+seed: 42
+
+datasets:
+  online_shoppers:
+    uci_id: 468
+    url: https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset
+    doi: 10.24432/C5F88Q
+    target: Revenue
+    expected_rows: 12330
+    expected_features: 17
+    expected_positive_rate: 0.1547
+    split:
+      train: 0.70
+      validation: 0.15
+      test: 0.15
+      stratified: true
+    n_explained: 300
+  dry_bean:
+    uci_id: 602
+    url: https://archive.ics.uci.edu/dataset/602/dry+bean+dataset
+    doi: 10.24432/C50S4B
+    target: Class
+    expected_rows: 13611
+    expected_features: 16
+    expected_classes: 7
+    split:
+      train: 0.70
+      validation: 0.15
+      test: 0.15
+      stratified: true
+    n_explained: 200
+
+classifier_pilot:
+  candidates: [xgboost, lightgbm, random_forest]
+  selection_metric: validation_auc
+  class_weighting: true
+  search_budget: 20              # decision 8 (27 Aug 2026): identical budget for the three candidates
+
+dry_bean_classifier:              # Phase 4 robustness check: sensible defaults, no search (proposal section 6)
+  algorithm: lightgbm
+  params:
+    objective: multiclass
+    n_estimators: 300
+    learning_rate: 0.05
+    num_leaves: 31
+    class_weight: balanced
+  model_file: outputs/classifier/dry_bean_lightgbm.txt
+
+reference_attribution:
+  method: treeshap
+  check_additivity: true
+  top_k_rank: 5
+  driver_threshold: 0.05         # share of the instance's total absolute SHAP mass
+  sensitivity_thresholds: [0.025, 0.10]
+  explained_output: log_odds     # TreeSHAP explains the booster's raw (log-odds) output
+  # Direction frame for the SHAP sign (DECIDED 1 Oct 2026, decision 11): binary task uses the
+  # positive class (a purchase), so a positive SHAP value means the feature pushes toward
+  # a purchase; multi-class task uses the predicted class, so the reference is the SHAP
+  # vector of the class the classifier predicted.
+  sign_frame:
+    online_shoppers: positive_class
+    dry_bean: predicted_class
+  output_dir: outputs/reference
+
+instance_selection:              # PLAN.md Phase 2 week 3 item 2; ids committed under data/processed/<dataset>/instances_*.json
+  stratify_by: true_label        # DECIDED 1 Oct 2026 (decision 12): the split is stratified on the true class, so the same key keeps both outcomes represented
+  allocation: proportional       # DECIDED 1 Oct 2026 (decision 12): proportional | balanced
+  pilot_pool_size: 60            # FP16 pilot narratives for template and parser tuning, drawn OUTSIDE the core set
+  pilot_pool_allocation: balanced   # the pilot is for seeing both classes, not a study result
+
+models:
+  phi3_mini:
+    parameters_b: 3.8
+    dir: phi3-mini
+    file_stem: Phi-3-mini-4k-instruct
+    fp16_source:
+      hf_repo: microsoft/Phi-3-mini-4k-instruct-gguf
+      file: Phi-3-mini-4k-instruct-fp16.gguf
+      hf_lfs_sha256: 5d99003e395775659b0dde3f941d88ff378b2837a8dc3a2ea94222ab1420fad3
+    builds:
+      FP16: Phi-3-mini-4k-instruct-fp16.gguf
+      INT8: Phi-3-mini-4k-instruct-Q8_0.gguf      # quantized locally, see outputs/results/model_builds.json
+      INT4: Phi-3-mini-4k-instruct-Q4_K_M.gguf    # quantized locally
+  llama3_8b:
+    parameters_b: 8
+    variant: Meta-Llama-3-8B-Instruct               # decision 2 (27 Aug 2026): Instruct
+    # Pre-tokenizer fix (1 Oct 2026). The FP16 GGUF (and so the Q8_0 and Q4_K_M builds made from it) carries no
+    # tokenizer.ggml.pre key, so llama.cpp falls back to its default pre-tokenizer instead of the Llama 3 one and
+    # splits text differently from training. Found through the capability anchor (WikiText-2 perplexity about 20
+    # at every precision); with the override, the Llama 3 pre-tokenizer is used and the second-half perplexity of
+    # four windows fell from 18.7 to 7.6 (INT4). The override is applied at load time, so the model files and their
+    # SHA-256 hashes are unchanged; every Llama run before this date is superseded.
+    kv_overrides:
+      tokenizer.ggml.pre: llama-bpe
+    dir: llama3-8b-instruct
+    file_stem: Meta-Llama-3-8B-Instruct
+    fp16_source:
+      hf_repo: bartowski/Meta-Llama-3-8B-Instruct-GGUF
+      file: Meta-Llama-3-8B-Instruct-fp16.gguf
+      hf_lfs_sha256: 1716d233aae1f0277b8717769824a24155a60403e096a5cdd598288d77d46b63
+    builds:
+      FP16: Meta-Llama-3-8B-Instruct-fp16.gguf
+      INT8: Meta-Llama-3-8B-Instruct-Q8_0.gguf     # quantized locally
+      INT4: Meta-Llama-3-8B-Instruct-Q4_K_M.gguf   # quantized locally
+
+quantization:
+  method: llama_model_quantize from llama-cpp-python 0.3.19 (vendored llama.cpp commit c0159f9c1f874da15e94f371d136f5920b4b5335)
+  imatrix: false
+  parameters: default
+  record: outputs/results/model_builds.json
+
+precision_map:
+  FP16: fp16
+  INT8: Q8_0
+  INT4: Q4_K_M
+  BNB8: bitsandbytes_8bit         # cross-check arm (transformers on Colab), not a GGUF type
+  BNB4: bitsandbytes_4bit
+
+generation:
+  prompt_template: configs/prompts/explanation_v0.1.txt
+  label_prompt_template: configs/prompts/label_matching_v0.3.txt   # v0.1 superseded 19 Sep 2026 after the pilot; v0.3 (1 Oct 2026, Raghav) adds "or after" so answers stop at the prediction line (compute only; the metric is unchanged)
+  retry_template: configs/prompts/retry_v0.1.txt
+  label_retry_template: configs/prompts/label_retry_v0.2.txt
+  feature_descriptions: configs/prompts/feature_descriptions.yaml
+  # Label answers are capped (DECIDED 1 Oct 2026, approved by Raghav): the v0.3 template's instruction to stop
+  # after the prediction line was ignored by Phi-3-Mini (4 of 4 answers ran on for 120 to 185 tokens), so generation of
+  # a label answer stops after label_max_tokens new tokens. Under greedy decoding a cap only truncates the end of the
+  # text and never changes the tokens before it, so the prediction line is identical; compute only, metric unchanged.
+  label_max_tokens: 32
+  n_drivers_requested: 5         # matches the top-five rank agreement rule in Table 7.1
+  decoding:                      # decision 1: pinned across Colab and local runs (set 19 Sep 2026, DECIDED 1 Oct 2026)
+    temperature: 0.0             # greedy: removes sampling noise so a difference between precisions is a precision effect
+    top_p: 1.0                   # inactive at temperature 0, pinned anyway
+    top_k: 0                     # inactive at temperature 0, pinned anyway
+    repeat_penalty: 1.0          # llama.cpp default is 1.1; pinned to 1.0 so greedy decoding is pure argmax
+    max_tokens: 400              # generous: five lines with one reason each is about 100 to 200 tokens
+    context_window: 4096         # fits the longest prompt (about 900 tokens) plus max_tokens on both models
+    seed: 42
+  runtime:
+    n_threads_local: 12          # physical cores of the local machine
+    n_gpu_layers_local: 0        # CPU only for every precision (decision 7 of 1 Oct 2026); since 14 Oct 2026 the laptop runs pilots and smoke tests only
+    n_batch: 512
+    colab:                       # DECIDED 14 Oct 2026 (decision 7 revised, Raghav): every study condition (core and Dry Bean) and the capability anchor run on a Colab T4 through the llama.cpp CUDA build, so all precisions share one GPU type
+      gpu: T4
+      llama_cpp_cuda_index: cu124   # prebuilt llama-cpp-python CUDA wheel index, used for any CUDA 12.x runtime from 12.4 up (12.1 to 12.3 use their own index)
+      python: '3.11'             # run environment made with uv: the local Python minor version; the Colab image runs 3.13, beyond the prebuilt CUDA wheels
+      cuda_runtime_libs: [nvidia-cuda-runtime-cu12==12.6.77, nvidia-cublas-cu12==12.6.4.1]   # CUDA 12 runtime for the cu124 wheel, the same versions torch cu126 uses
+      torch_cuda_index: cu126    # torch for the bitsandbytes arms from download.pytorch.org/whl/cu126 (CUDA 12; the PyPI default build needs a CUDA 13 driver)
+      n_gpu_layers: -1           # all layers on the GPU
+      n_gpu_layers_override:
+        llama3_8b: {FP16: 32}    # 16.07 GB does not fit the T4: set 14 Oct 2026 from the Colab smoke test (outputs/results/colab_smoke.json), the largest value in the probe list that loaded and generated (-1, all layers, did not)
+      n_gpu_layers_probe: [-1, 32, 30, 28, 26, 24, 22, 20]   # tried in this order by the smoke test for a null override
+      chunk_instances: 50        # logs are pushed to the repository after every chunk, so a disconnect loses at most one chunk
+      precision_order: [INT4, INT8, FP16]   # run order within each model (fastest first); datasets run back to back on each build
+      smoke_instances: {n: 5, seed: 42, source: pilot}   # Colab smoke set drawn from the Online Shoppers pilot pool, outside the core set
+  retry:
+    max_retries: 1
+    mode: format_reminder_turn     # DECIDED 1 Oct 2026 (decision 15): second turn with the failed answer and a fixed format reminder (greedy regeneration would repeat the failure); was the code default, now explicit
+    on_second_failure: exclude_from_metrics_and_log
+  logs_dir: outputs/logs
+
+parser:
+  version: "0.1"
+  rules: configs/parser_rules.yaml          # regex, direction words, alias table
+  validation_subset_size: 50
+  validation_precision: FP16
+  validation_split: {phi3_mini: 25, llama3_8b: 25}   # 50 FP16 narratives sampled across both models
+  agreement_statistic: [percentage_agreement, cohen_kappa]   # DECIDED 1 Oct 2026 (decision 4): report both
+  annotation_spot_check:          # DECIDED 14 Oct 2026 (decision 17 revised, Raghav): the author checks a random spot check of the pre-fill instead of every row
+    n_per_model: 5                # 10 of the 50 rows, 5 per model
+    seed: 42
+
+analysis:
+  bootstrap_resamples: 1000
+  bootstrap_seed: 42
+  ratio_floor_accuracy_points: 1.0
+  failure_review_cap_per_condition: 30
+  failure_categories: [format_error_only, structural_hallucination, truncated_incomplete]
+  rank_agreement:
+    min_named_drivers: 4         # Table 7.1: computed over four drivers when exactly four are named; three or fewer excluded
+    max_named_drivers: 5         # only the first five named drivers enter the comparison
+    # DECIDED 1 Oct 2026 (decision 13): how a named driver gets its reference rank.
+    #   full_shap_rank: its position in the |SHAP| ordering of all features (always defined)
+    #   top_five_only: its position among the SHAP top five; drivers outside it are dropped
+    reference_rank_basis: full_shap_rank
+    statistic: kendall_tau_b
+
+cross_check:
+  toolchain: bitsandbytes
+  model: phi3_mini               # DECIDED 1 Oct 2026 (decision 5): the only model that fits the T4 at every precision
+  hf_repo: microsoft/Phi-3-mini-4k-instruct   # safetensors weights for the bitsandbytes arm
+  hf_revision: f39ac1d28e925b323eae81227eaba4464caced4e   # pinned 2 Oct 2026 (Hugging Face API sha, last modified 2025-12-10), so both bitsandbytes runs load identical weights
+  bnb_4bit_quant_type: nf4       # DECIDED 14 Oct 2026 (Raghav; proposed 2 Oct): NormalFloat4, the usual bitsandbytes 4-bit type (the transformers default is fp4)
+  bnb_compute_dtype: float16     # the T4 has no bfloat16 support
+  bnb_double_quant: false
+  precisions: [8bit, 4bit]
+  n_instances: 200
+  instances_subset_of_core: true # DECIDED 1 Oct 2026 (decision 6): stratified 200-subset of the core 300, so the GGUF and bitsandbytes arms are compared on identical instances
+
+capability_anchor:
+  benchmark: wikitext2_perplexity   # DECIDED 1 Oct 2026 (decision 3): the anchor used by GPTQ, AWQ and SLMQuant
+  dataset_url: https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/wikitext-2-raw-v1/test-00000-of-00001.parquet
+  dataset_file: data/raw/wikitext-2-raw-v1_test.parquet
+  window_tokens: 512
+  n_windows: 32                  # 16,384 scored tokens per condition; identical text at every precision
+  stride: 512

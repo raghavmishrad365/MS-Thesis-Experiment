@@ -1,0 +1,234 @@
+{
+  "condition": "online_shoppers__phi3_mini__INT8__core",
+  "dataset": "online_shoppers",
+  "model": "phi3_mini",
+  "precision": "INT8",
+  "instances": "core",
+  "parser_version": "0.2",
+  "thresholds": [
+    "0.05",
+    "0.025",
+    "0.1"
+  ],
+  "explanation": {
+    "log": "online_shoppers__phi3_mini__INT8__core__explanation.jsonl",
+    "run_ids": [
+      "05cdf4b7142d",
+      "4758873ca96d",
+      "58f4f3c1ccdf",
+      "5ca403d8e49c",
+      "8f8685bc49c1",
+      "95b33e23fc62"
+    ],
+    "n_resumes": 5,
+    "header_environment": {
+      "site": "colab",
+      "hostname": "24046e853546",
+      "os": "Linux 6.6.122+ (#1 SMP Thu Apr 30 18:17:14 UTC 2026)",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "logical_cpus": 2,
+      "ram_gb": 13.6,
+      "gpu": {
+        "name": "Tesla T4",
+        "memory_total": "15360 MiB",
+        "driver": "580.82.07"
+      },
+      "python": "3.11.17",
+      "llama_cpp_python": "0.3.19",
+      "llama_cpp_system_info": "CUDA : ARCHS = 700,750,800,860,890,900 | FORCE_MMQ = 1 | USE_GRAPHS = 1 | PEER_MAX_BATCH_SIZE = 128 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+      "numpy": "2.4.6",
+      "pyyaml": "6.0.3",
+      "in_colab": true
+    },
+    "model_file_sha256": "902db762343372e4c086f33221227865f6921e122e6787ecbee7d1c8baf4ea4f",
+    "retries": 0,
+    "by_threshold": {
+      "0.05": {
+        "threshold": "0.05",
+        "n_total": 300,
+        "n_format_failed": 0,
+        "n_scored": 300,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 300,
+          "sign_agreement": 290,
+          "hallucinated_rate": 300,
+          "omitted_rate": 300
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.051333333333333335,
+            "ci_low": 0.010666666666666661,
+            "ci_high": 0.09133333333333332
+          },
+          "sign_agreement": {
+            "value": 0.7775280898876404,
+            "ci_low": 0.7431737012987013,
+            "ci_high": 0.8148188937836515
+          },
+          "hallucinated_rate": {
+            "value": 0.7026666666666667,
+            "ci_low": 0.6866666666666666,
+            "ci_high": 0.7180166666666666
+          },
+          "omitted_rate": {
+            "value": 0.5402061855670103,
+            "ci_low": 0.520586761631791,
+            "ci_high": 0.5611362775155879
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.8155172413793104,
+          "hallucinated_rate": 0.7026666666666667,
+          "omitted_rate": 0.5299126984126984
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.025": {
+        "threshold": "0.025",
+        "n_total": 300,
+        "n_format_failed": 0,
+        "n_scored": 300,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 300,
+          "sign_agreement": 298,
+          "hallucinated_rate": 300,
+          "omitted_rate": 300
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.051333333333333335,
+            "ci_low": 0.010666666666666661,
+            "ci_high": 0.09133333333333332
+          },
+          "sign_agreement": {
+            "value": 0.7142857142857143,
+            "ci_low": 0.6802659898786659,
+            "ci_high": 0.7463431106638623
+          },
+          "hallucinated_rate": {
+            "value": 0.5373333333333333,
+            "ci_low": 0.5173333333333333,
+            "ci_high": 0.5586666666666666
+          },
+          "omitted_rate": {
+            "value": 0.5960419091967404,
+            "ci_low": 0.5816073348217977,
+            "ci_high": 0.6102814230708198
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.7395413870246085,
+          "hallucinated_rate": 0.5373333333333334,
+          "omitted_rate": 0.5924034391534391
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      },
+      "0.1": {
+        "threshold": "0.1",
+        "n_total": 300,
+        "n_format_failed": 0,
+        "n_scored": 300,
+        "format_failure_rate": 0.0,
+        "effective_n": {
+          "rank_agreement": 300,
+          "sign_agreement": 271,
+          "hallucinated_rate": 300,
+          "omitted_rate": 300
+        },
+        "metrics": {
+          "rank_agreement": {
+            "value": 0.051333333333333335,
+            "ci_low": 0.010666666666666661,
+            "ci_high": 0.09133333333333332
+          },
+          "sign_agreement": {
+            "value": 0.9009584664536742,
+            "ci_low": 0.8682413422264708,
+            "ci_high": 0.9311475409836065
+          },
+          "hallucinated_rate": {
+            "value": 0.7906666666666666,
+            "ci_low": 0.78,
+            "ci_high": 0.8013333333333333
+          },
+          "omitted_rate": {
+            "value": 0.5101404056162246,
+            "ci_low": 0.4848354231974922,
+            "ci_high": 0.5341961062799321
+          }
+        },
+        "macro": {
+          "sign_agreement": 0.9206642066420664,
+          "hallucinated_rate": 0.7906666666666665,
+          "omitted_rate": 0.4869444444444444
+        },
+        "named_drivers": {
+          "mean": 5.0,
+          "recognised_mean": 5.0,
+          "unrecognised_total": 0
+        },
+        "bootstrap": {
+          "resamples": 1000,
+          "seed": 42,
+          "interval": "percentile 2.5 to 97.5"
+        }
+      }
+    },
+    "generation": {
+      "mean_completion_tokens": 123.47,
+      "mean_seconds": 3.9445999999999994,
+      "finish_reasons": {
+        "stop": 300
+      }
+    }
+  },
+  "label": {
+    "log": "online_shoppers__phi3_mini__INT8__core__label.jsonl",
+    "run_ids": [
+      "02bfe5503db1",
+      "0bbfc9afa0df",
+      "2d163f2701a6",
+      "3944d9aa4e7d",
+      "3c61bc7185e9",
+      "eb1214b16ee0"
+    ],
+    "n_resumes": 5,
+    "model_file_sha256": "902db762343372e4c086f33221227865f6921e122e6787ecbee7d1c8baf4ea4f",
+    "retries": 0,
+    "n_total": 300,
+    "n_label_format_failed": 0,
+    "n_scored": 300,
+    "label_format_failure_rate": 0.0,
+    "accuracy": {
+      "value": 0.7733333333333333,
+      "ci_low": 0.7233333333333334,
+      "ci_high": 0.82
+    },
+    "accuracy_counting_failures_as_misses": 0.7733333333333333,
+    "stated_label_counts": {
+      "No purchase": 289,
+      "Purchase": 11
+    }
+  }
+}

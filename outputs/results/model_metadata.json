@@ -1,0 +1,42 @@
+{
+  "phi3_mini": {
+    "file_fp16": "Phi-3-mini-4k-instruct-fp16.gguf",
+    "architecture": "phi3",
+    "name": "Phi3",
+    "layers": 32,
+    "hidden_size": 3072,
+    "attention_heads": 32,
+    "kv_heads": 32,
+    "feed_forward_size": 8192,
+    "training_context": 4096,
+    "vocabulary": 32064,
+    "tokenizer_model": "llama",
+    "parameters_b": 3.8,
+    "bytes": {
+      "FP16": 7643295904,
+      "INT8": 4061221088,
+      "INT4": 2396770016
+    },
+    "licence": "MIT"
+  },
+  "llama3_8b": {
+    "file_fp16": "Meta-Llama-3-8B-Instruct-fp16.gguf",
+    "architecture": "llama",
+    "name": "Meta-Llama-3-8B-Instruct",
+    "layers": 32,
+    "hidden_size": 4096,
+    "attention_heads": 32,
+    "kv_heads": 8,
+    "feed_forward_size": 14336,
+    "training_context": 8192,
+    "vocabulary": 128256,
+    "tokenizer_model": "gpt2",
+    "parameters_b": 8,
+    "bytes": {
+      "FP16": 16068890816,
+      "INT8": 8540770528,
+      "INT4": 4920733920
+    },
+    "licence": "Meta Llama 3 Community License"
+  }
+}

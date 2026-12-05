@@ -1,0 +1,24 @@
+{
+ "name": "colab_smoke",
+ "dataset": "online_shoppers",
+ "n": 5,
+ "rule": {
+  "source": "Online Shoppers pilot pool (outside the core set); random.Random(42).sample of 5",
+  "purpose": "Colab T4 smoke test of the llama.cpp CUDA build and of the bitsandbytes path before the freeze; never scored in the study"
+ },
+ "true_label_counts": {
+  "No purchase": 3,
+  "Purchase": 2
+ },
+ "predicted_label_counts": {
+  "No purchase": 3,
+  "Purchase": 2
+ },
+ "row_ids": [
+  611,
+  2342,
+  5155,
+  9303,
+  10684
+ ]
+}

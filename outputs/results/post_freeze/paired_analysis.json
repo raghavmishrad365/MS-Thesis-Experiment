@@ -1,0 +1,2978 @@
+{
+  "config": {
+    "resamples": 10000,
+    "permutations": 10000,
+    "seed": 42,
+    "interval": [
+      2.5,
+      97.5
+    ],
+    "correction": "holm",
+    "alpha": 0.05,
+    "power": 0.8,
+    "rank_basis_sensitivity": "top_five_only",
+    "min_effective_n": 10
+  },
+  "tables": {
+    "online_shoppers_core": {
+      "rows": [
+        {
+          "n": 300,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.04399999999999999,
+              "compared": 0.05133333333333333,
+              "difference": 0.0073333333333333375,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.017333333333333322,
+              "ci_high": 0.03199999999999999,
+              "se": 0.012534433280881843,
+              "mdc": 0.035116282997141805,
+              "p_permutation": 0.6044395560443956,
+              "d_z": 0.034056093834394854,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.767337807606264,
+              "compared": 0.7775280898876404,
+              "difference": 0.010190282281376417,
+              "effective_n": [
+                290,
+                290
+              ],
+              "ci_low": -0.017500204824880308,
+              "ci_high": 0.03751659206783906,
+              "se": 0.014050644752533571,
+              "mdc": 0.0393640786436546,
+              "p_permutation": 0.47205279472052797,
+              "d_z": 0.022365980061242442,
+              "n_paired_per_instance": 286,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.7013333333333334,
+              "compared": 0.7026666666666667,
+              "difference": 0.0013333333333332975,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.008000000000000007,
+              "ci_high": 0.010666666666666713,
+              "se": 0.004807178513070393,
+              "mdc": 0.013467720263048292,
+              "p_permutation": 0.8867113288671132,
+              "d_z": 0.015988154972579053,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.5381443298969072,
+              "compared": 0.5402061855670103,
+              "difference": 0.0020618556701030855,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.012513034410844615,
+              "ci_high": 0.016718913270637348,
+              "se": 0.007435944971231729,
+              "mdc": 0.020832433514104274,
+              "p_permutation": 0.8867113288671132,
+              "d_z": 0.010202220132748116,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "label_accuracy": {
+              "base": 0.7833333333333333,
+              "compared": 0.7733333333333333,
+              "difference": -0.010000000000000009,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.023333333333333317,
+              "ci_high": 0.0,
+              "se": 0.005763922849413821,
+              "mdc": 0.01614812105326134,
+              "p_permutation": 0.2526747325267473,
+              "d_z": -0.10033613540165909,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "rank_agreement_top5": {
+              "base": -0.28571428571428575,
+              "compared": -0.05555555555555557,
+              "difference": 0.23015873015873017,
+              "effective_n": [
+                7,
+                6
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.5755555555555556,
+              "compared": 0.5555555555555556,
+              "difference": -0.020000000000000018,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.04487179487179482,
+              "ci_high": 0.0,
+              "se": 0.01143098821860782,
+              "mdc": 0.032024887621675165,
+              "p_permutation": 0.2526747325267473,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.2073170731707313,
+              "compared": 0.15527950310558994,
+              "difference": -0.05203757006514137,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.11591097256688955,
+              "ci_high": 0.0,
+              "se": 0.02936624781340486,
+              "mdc": 0.08227204578547734,
+              "p_permutation": 0.2526747325267473,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "Phi-3-Mini FP16 to INT8"
+        },
+        {
+          "n": 300,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.04399999999999999,
+              "compared": 0.06442953020134227,
+              "difference": 0.020429530201342284,
+              "effective_n": [
+                300,
+                298
+              ],
+              "ci_low": -0.021999999999999992,
+              "ci_high": 0.06294559643255294,
+              "se": 0.02172022015883354,
+              "mdc": 0.06085104773114735,
+              "p_permutation": 0.35596440355964404,
+              "d_z": 0.06027613687306909,
+              "n_paired_per_instance": 298,
+              "p_holm_table": 0.35596440355964404,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.767337807606264,
+              "compared": 0.6777493606138107,
+              "difference": -0.08958844699245327,
+              "effective_n": [
+                290,
+                267
+              ],
+              "ci_low": -0.14418726979525154,
+              "ci_high": -0.03553076393113067,
+              "se": 0.02766863400486136,
+              "mdc": 0.0775160360333974,
+              "p_permutation": 0.0012998700129987,
+              "d_z": -0.25000912960708793,
+              "n_paired_per_instance": 264,
+              "p_holm_table": 0.0038996100389961,
+              "p_holm": 0.022097790220977902
+            },
+            "hallucinated_rate": {
+              "base": 0.7013333333333334,
+              "compared": 0.7379679144385026,
+              "difference": 0.03663458110516926,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": 0.023196189353973835,
+              "ci_high": 0.05031243746682322,
+              "se": 0.006924145776734091,
+              "mdc": 0.019398584456157567,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.3083917723157794,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.001999800019998
+            },
+            "omitted_rate": {
+              "base": 0.5381443298969072,
+              "compared": 0.5958762886597938,
+              "difference": 0.057731958762886615,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": 0.0368844294951342,
+              "ci_high": 0.07847394459391943,
+              "se": 0.010689275766061537,
+              "mdc": 0.029946916978531177,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.28265038394219677,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.001999800019998
+            },
+            "label_accuracy": {
+              "base": 0.7833333333333333,
+              "compared": 0.7466666666666667,
+              "difference": -0.036666666666666625,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.06000000000000005,
+              "ci_high": -0.01333333333333342,
+              "se": 0.011825358341715952,
+              "mdc": 0.03312974912904029,
+              "p_permutation": 0.0024997500249975004,
+              "d_z": -0.17864020399647518,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.004999500049995001,
+              "p_holm": 0.039996000399960006
+            },
+            "rank_agreement_top5": {
+              "base": -0.28571428571428575,
+              "compared": -0.3333333333333334,
+              "difference": -0.04761904761904767,
+              "effective_n": [
+                7,
+                3
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.5755555555555556,
+              "compared": 0.49777777777777776,
+              "difference": -0.07777777777777783,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.12206151236866057,
+              "ci_high": -0.037632557881294756,
+              "se": 0.021484098504505937,
+              "mdc": 0.06018953279470676,
+              "p_permutation": 0.00039996000399960006,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.2073170731707313,
+              "compared": -0.006622516556291546,
+              "difference": -0.21393958972702284,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.32532413204068766,
+              "ci_high": -0.10714285714285714,
+              "se": 0.05517850071748069,
+              "mdc": 0.15458727196772973,
+              "p_permutation": 0.00039996000399960006,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "Phi-3-Mini FP16 to INT4"
+        },
+        {
+          "n": 300,
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.06377777777777778,
+              "compared": -0.06777777777777778,
+              "difference": -0.0040000000000000036,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.024,
+              "ci_high": 0.015333333333333317,
+              "se": 0.010113767272958242,
+              "mdc": 0.028334580891354516,
+              "p_permutation": 0.6992300769923008,
+              "d_z": -0.022842606128925233,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.6992300769923008,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.6367816091954023,
+              "compared": 0.6636568848758465,
+              "difference": 0.026875275680444233,
+              "effective_n": [
+                269,
+                270
+              ],
+              "ci_low": 0.00709073668158591,
+              "ci_high": 0.04714205468502938,
+              "se": 0.010356967459028126,
+              "mdc": 0.02901592693769023,
+              "p_permutation": 0.008799120087991202,
+              "d_z": 0.09382274974432465,
+              "n_paired_per_instance": 268,
+              "p_holm_table": 0.04399560043995601,
+              "p_holm": 0.13198680131986804
+            },
+            "hallucinated_rate": {
+              "base": 0.7066756574511126,
+              "compared": 0.7016835016835017,
+              "difference": -0.004992155767610917,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.01191051472564835,
+              "ci_high": 0.0017507841933566103,
+              "se": 0.0034652194409468392,
+              "mdc": 0.00970810756327435,
+              "p_permutation": 0.1630836916308369,
+              "d_z": -0.08805106634090264,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.48925107489251074,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.5515463917525774,
+              "compared": 0.5432989690721649,
+              "difference": -0.008247422680412453,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.018770041427112857,
+              "ci_high": 0.002057666145376454,
+              "se": 0.005340451878140347,
+              "mdc": 0.014961731039841636,
+              "p_permutation": 0.1705829417058294,
+              "d_z": -0.09770604977764813,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.48925107489251074,
+              "p_holm": 1.0
+            },
+            "label_accuracy": {
+              "base": 0.38333333333333336,
+              "compared": 0.36333333333333334,
+              "difference": -0.020000000000000018,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.03666666666666668,
+              "ci_high": -0.006666666666666654,
+              "se": 0.008077898538607398,
+              "mdc": 0.022630921139178837,
+              "p_permutation": 0.0326967303269673,
+              "d_z": -0.14261884887497084,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.1307869213078692,
+              "p_holm": 0.39236076392360764
+            },
+            "rank_agreement_top5": {
+              "base": -0.41333333333333344,
+              "compared": -0.3733333333333334,
+              "difference": 0.040000000000000036,
+              "effective_n": [
+                25,
+                25
+              ],
+              "ci_low": -0.06502148617731701,
+              "ci_high": 0.13506645114942517,
+              "se": 0.05057167069661513,
+              "mdc": 0.1416808450789137,
+              "p_permutation": 0.49465053494650535,
+              "d_z": 0.473381068331151,
+              "n_paired_per_instance": 21
+            },
+            "balanced_accuracy": {
+              "base": 0.5800000000000001,
+              "compared": 0.5666666666666667,
+              "difference": -0.01333333333333342,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.024774774774774744,
+              "ci_high": -0.004347826086956497,
+              "se": 0.005380452550585617,
+              "mdc": 0.015073796332478883,
+              "p_permutation": 0.0326967303269673,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.08866995073891626,
+              "compared": 0.0728155339805825,
+              "difference": -0.015854416758333753,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.030654606218287233,
+              "ci_high": -0.004763744863597501,
+              "se": 0.00667459009853793,
+              "mdc": 0.018699432957027046,
+              "p_permutation": 0.0326967303269673,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "Llama-3-8B FP16 to INT8"
+        },
+        {
+          "n": 300,
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.06377777777777778,
+              "compared": -0.023777777777777787,
+              "difference": 0.039999999999999994,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": 0.0040000000000000036,
+              "ci_high": 0.07600555555555548,
+              "se": 0.01833607633713246,
+              "mdc": 0.05137008042430128,
+              "p_permutation": 0.0268973102689731,
+              "d_z": 0.12688306425687343,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.0927907209279072,
+              "p_holm": 0.34966503349665035
+            },
+            "sign_agreement": {
+              "base": 0.6367816091954023,
+              "compared": 0.6792452830188679,
+              "difference": 0.04246367382346561,
+              "effective_n": [
+                269,
+                268
+              ],
+              "ci_low": 0.00630731410251102,
+              "ci_high": 0.07857622128958923,
+              "se": 0.01855166675008372,
+              "mdc": 0.0519740753383924,
+              "p_permutation": 0.0231976802319768,
+              "d_z": 0.21392390352104598,
+              "n_paired_per_instance": 260,
+              "p_holm_table": 0.0927907209279072,
+              "p_holm": 0.3247675232476752
+            },
+            "hallucinated_rate": {
+              "base": 0.7066756574511126,
+              "compared": 0.7127371273712737,
+              "difference": 0.0060614699201611,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.00535059199168329,
+              "ci_high": 0.01758387715633014,
+              "se": 0.005841198873132325,
+              "mdc": 0.01636461641902565,
+              "p_permutation": 0.30356964303569645,
+              "d_z": 0.05656868651740793,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.49255074492550743,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.5515463917525774,
+              "compared": 0.5628865979381443,
+              "difference": 0.01134020618556697,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": -0.006211180124223614,
+              "ci_high": 0.02889651510887089,
+              "se": 0.009003937255862734,
+              "mdc": 0.02522529752084168,
+              "p_permutation": 0.24627537246275372,
+              "d_z": 0.08758323328175201,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.49255074492550743,
+              "p_holm": 1.0
+            },
+            "label_accuracy": {
+              "base": 0.38333333333333336,
+              "compared": 0.43666666666666665,
+              "difference": 0.05333333333333329,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": 0.02999999999999997,
+              "ci_high": 0.08000000000000002,
+              "se": 0.013298261771915652,
+              "mdc": 0.03725621360679566,
+              "p_permutation": 0.00019998000199980003,
+              "d_z": 0.23696040754055106,
+              "n_paired_per_instance": 300,
+              "p_holm_table": 0.000999900009999,
+              "p_holm": 0.0035996400359964006
+            },
+            "rank_agreement_top5": {
+              "base": -0.41333333333333344,
+              "compared": -0.43939393939393945,
+              "difference": -0.026060606060606006,
+              "effective_n": [
+                25,
+                22
+              ],
+              "ci_low": -0.19047619047619052,
+              "ci_high": 0.129526455026455,
+              "se": 0.08123932274265165,
+              "mdc": 0.22759888572532155,
+              "p_permutation": 0.7692230776922308,
+              "d_z": 0.4330127018922192,
+              "n_paired_per_instance": 16
+            },
+            "balanced_accuracy": {
+              "base": 0.5800000000000001,
+              "compared": 0.6155555555555556,
+              "difference": 0.03555555555555556,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": 0.01965065502183405,
+              "ci_high": 0.05387931034482751,
+              "se": 0.008793229536154695,
+              "mdc": 0.024634981887965347,
+              "p_permutation": 0.00019998000199980003,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.08866995073891626,
+              "compared": 0.13333333333333328,
+              "difference": 0.04466338259441702,
+              "effective_n": [
+                300,
+                300
+              ],
+              "ci_low": 0.023728555299617805,
+              "ci_high": 0.07041659698060693,
+              "se": 0.01194801371867643,
+              "mdc": 0.033473378620054846,
+              "p_permutation": 0.00019998000199980003,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "Llama-3-8B FP16 to INT4"
+        }
+      ],
+      "ratios": [
+        {
+          "label": "Phi-3-Mini FP16 to INT8",
+          "accuracy_drop_points": 1.0000000000000009,
+          "accuracy_relative_drop": 0.012765957446808522,
+          "accuracy_drop_points_ci": [
+            0.0,
+            2.3333333333333317
+          ],
+          "share_of_resamples_ratio_defined": 0.5622,
+          "metrics": {
+            "rank_agreement": {
+              "relative_drop": -0.1666666666666668,
+              "relative_drop_ci": [
+                -2.153947368421055,
+                0.4999999999999999
+              ],
+              "ratio_point": -13.055555555555554,
+              "ratio_ci_over_defined": [
+                -129.04196078431357,
+                31.60538967611331
+              ],
+              "relative_gap": -0.17943262411347533,
+              "relative_gap_ci": [
+                -2.1695554110567117,
+                0.4879919699476136
+              ],
+              "perplexity_relative_rise": 0.0008299962081681372,
+              "ratio_to_perplexity": -200.80413021947703,
+              "ratio_to_perplexity_ci": [
+                -2595.129167125927,
+                602.4123906584306
+              ]
+            },
+            "sign_agreement": {
+              "relative_drop": -0.013280047171356437,
+              "relative_drop_ci": [
+                -0.049782193760412465,
+                0.022580673819379348
+              ],
+              "ratio_point": -1.0402703617562534,
+              "ratio_ci_over_defined": [
+                -3.241109430434548,
+                1.395009632881035
+              ],
+              "relative_gap": -0.02604600461816496,
+              "relative_gap_ci": [
+                -0.06564020109763627,
+                0.011852433652583174
+              ],
+              "perplexity_relative_rise": 0.0008299962081681372,
+              "ratio_to_perplexity": -16.00012992910712,
+              "ratio_to_perplexity_ci": [
+                -59.978820710862564,
+                27.205755396421097
+              ]
+            },
+            "hallucinated_rate": {
+              "relative_drop": 0.004464285714285595,
+              "relative_drop_ci": [
+                -0.027397260273972622,
+                0.035865215416926756
+              ],
+              "ratio_point": 0.34970238095237133,
+              "ratio_ci_over_defined": [
+                -1.7668311065988485,
+                2.41809822265011
+              ],
+              "relative_gap": -0.008301671732522928,
+              "relative_gap_ci": [
+                -0.04389831165244437,
+                0.02599058208341253
+              ],
+              "perplexity_relative_rise": 0.0008299962081681372,
+              "ratio_to_perplexity": 5.378682059450131,
+              "ratio_to_perplexity_ci": [
+                -33.008898118270196,
+                43.21130032158091
+              ]
+            },
+            "omitted_rate": {
+              "relative_drop": 0.004464285714285698,
+              "relative_drop_ci": [
+                -0.02739726027397275,
+                0.03586521541692698
+              ],
+              "ratio_point": 0.3497023809523794,
+              "ratio_ci_over_defined": [
+                -1.7668311065988425,
+                2.418098222650108
+              ],
+              "relative_gap": -0.008301671732522824,
+              "relative_gap_ci": [
+                -0.043898311652444476,
+                0.025990582083412494
+              ],
+              "perplexity_relative_rise": 0.0008299962081681372,
+              "ratio_to_perplexity": 5.378682059450255,
+              "ratio_to_perplexity_ci": [
+                -33.00889811827035,
+                43.21130032158117
+              ]
+            }
+          }
+        },
+        {
+          "label": "Phi-3-Mini FP16 to INT4",
+          "accuracy_drop_points": 3.6666666666666625,
+          "accuracy_relative_drop": 0.04680851063829782,
+          "accuracy_drop_points_ci": [
+            1.333333333333342,
+            6.000000000000005
+          ],
+          "share_of_resamples_ratio_defined": 0.9953,
+          "metrics": {
+            "rank_agreement": {
+              "relative_drop": -0.4643075045759611,
+              "relative_drop_ci": [
+                -4.7457702020202,
+                0.616403417554312
+              ],
+              "ratio_point": -9.91929668866827,
+              "ratio_ci_over_defined": [
+                -122.72182364066428,
+                16.58599750364042
+              ],
+              "relative_gap": -0.5111160152142589,
+              "relative_gap_ci": [
+                -4.812933554853712,
+                0.5617818564391579
+              ],
+              "perplexity_relative_rise": 0.0664737544038953,
+              "ratio_to_perplexity": -6.984824442964713,
+              "ratio_to_perplexity_ci": [
+                -71.39314221948177,
+                9.272884059008277
+              ]
+            },
+            "sign_agreement": {
+              "relative_drop": 0.11675229097850325,
+              "relative_drop_ci": [
+                0.04775692695264716,
+                0.1832192288725253
+              ],
+              "ratio_point": 2.4942534890862085,
+              "ratio_ci_over_defined": [
+                0.8722592998487968,
+                6.437411854436511
+              ],
+              "relative_gap": 0.06994378034020543,
+              "relative_gap_ci": [
+                -0.007955092657260939,
+                0.14289952557621394
+              ],
+              "perplexity_relative_rise": 0.0664737544038953,
+              "ratio_to_perplexity": 1.7563667348938194,
+              "ratio_to_perplexity_ci": [
+                0.718432821809274,
+                2.756264190514698
+              ]
+            },
+            "hallucinated_rate": {
+              "relative_drop": 0.12266042780748639,
+              "relative_drop_ci": [
+                0.07890384820954977,
+                0.16521580973597275
+              ],
+              "ratio_point": 2.620472775887212,
+              "ratio_ci_over_defined": [
+                1.3021903698037183,
+                6.499069816383407
+              ],
+              "relative_gap": 0.07585191716918857,
+              "relative_gap_ci": [
+                0.02049628303462425,
+                0.12908521327052996
+              ],
+              "perplexity_relative_rise": 0.0664737544038953,
+              "ratio_to_perplexity": 1.8452459757606017,
+              "ratio_to_perplexity_ci": [
+                1.1869925042916798,
+                2.4854291925820764
+              ]
+            },
+            "omitted_rate": {
+              "relative_drop": 0.12500000000000003,
+              "relative_drop_ci": [
+                0.08126410835214448,
+                0.1674213406292749
+              ],
+              "ratio_point": 2.670454545454549,
+              "ratio_ci_over_defined": [
+                1.3372382155441767,
+                6.615263054518935
+              ],
+              "relative_gap": 0.0781914893617022,
+              "relative_gap_ci": [
+                0.022814664665430723,
+                0.1314634488633768
+              ],
+              "perplexity_relative_rise": 0.0664737544038953,
+              "ratio_to_perplexity": 1.8804414030911896,
+              "ratio_to_perplexity_ci": [
+                1.222499151445288,
+                2.518608165442573
+              ]
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT8",
+          "accuracy_drop_points": 2.0000000000000018,
+          "accuracy_relative_drop": 0.05217391304347831,
+          "accuracy_drop_points_ci": [
+            0.6666666666666654,
+            3.666666666666668
+          ],
+          "share_of_resamples_ratio_defined": 0.9254,
+          "metrics": {
+            "rank_agreement": {
+              "relative_drop": -0.06271777003484326,
+              "relative_drop_ci": [
+                -0.6880268907563027,
+                0.25855677199423094
+              ],
+              "ratio_point": -1.2020905923344947,
+              "ratio_ci_over_defined": [
+                -14.656921015887377,
+                5.84267453294001
+              ],
+              "relative_gap": -0.11489168307832157,
+              "relative_gap_ci": [
+                -0.7423532356938296,
+                0.20960884911268443
+              ],
+              "perplexity_relative_rise": 0.0014715394156054364,
+              "ratio_to_perplexity": -42.620516562269074,
+              "ratio_to_perplexity_ci": [
+                -467.5558693568717,
+                175.70495853001177
+              ]
+            },
+            "sign_agreement": {
+              "relative_drop": -0.04220485531044492,
+              "relative_drop_ci": [
+                -0.07584199073268384,
+                -0.011004069578265142
+              ],
+              "ratio_point": -0.8089263934501936,
+              "ratio_ci_over_defined": [
+                -2.009970557978946,
+                -0.1971791961292676
+              ],
+              "relative_gap": -0.09437876835392323,
+              "relative_gap_ci": [
+                -0.15169505315961532,
+                -0.043388599091274065
+              ],
+              "perplexity_relative_rise": 0.0014715394156054364,
+              "ratio_to_perplexity": -28.6807508265625,
+              "ratio_to_perplexity_ci": [
+                -51.53921799741948,
+                -7.477930568198699
+              ]
+            },
+            "hallucinated_rate": {
+              "relative_drop": -0.017019234490498827,
+              "relative_drop_ci": [
+                -0.04095646330548339,
+                0.005989922688716093
+              ],
+              "ratio_point": -0.3262019944012272,
+              "ratio_ci_over_defined": [
+                -1.0575338922116477,
+                0.10494623550054487
+              ],
+              "relative_gap": -0.06919314753397714,
+              "relative_gap_ci": [
+                -0.11821528603228443,
+                -0.02611988302028395
+              ],
+              "perplexity_relative_rise": 0.0014715394156054364,
+              "ratio_to_perplexity": -11.565598794033384,
+              "ratio_to_perplexity_ci": [
+                -27.83239298325736,
+                4.070514608846992
+              ]
+            },
+            "omitted_rate": {
+              "relative_drop": -0.018390804597701333,
+              "relative_drop_ci": [
+                -0.04275534441805236,
+                0.004535147392290221
+              ],
+              "ratio_point": -0.3524904214559419,
+              "ratio_ci_over_defined": [
+                -1.1083434803041927,
+                0.08376709110179985
+              ],
+              "relative_gap": -0.07056471764117964,
+              "relative_gap_ci": [
+                -0.11975610491166125,
+                -0.027198541051083228
+              ],
+              "perplexity_relative_rise": 0.0014715394156054364,
+              "ratio_to_perplexity": -12.4976636049771,
+              "ratio_to_perplexity_ci": [
+                -29.05484145693882,
+                3.08190684136335
+              ]
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT4",
+          "accuracy_drop_points": -5.333333333333329,
+          "accuracy_relative_drop": -0.13913043478260856,
+          "accuracy_drop_points_ci": [
+            -8.000000000000002,
+            -2.9999999999999973
+          ],
+          "share_of_resamples_ratio_defined": 0.0,
+          "metrics": {
+            "rank_agreement": {
+              "relative_drop": 0.6271777003484319,
+              "relative_drop_ci": [
+                0.06927390412714685,
+                1.7766252955082729
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.7663081351310405,
+              "relative_gap_ci": [
+                0.20045505083507037,
+                1.9106796776681676
+              ],
+              "perplexity_relative_rise": 0.014611504419970405,
+              "ratio_to_perplexity": 42.923554092844206,
+              "ratio_to_perplexity_ci": [
+                4.741052128243969,
+                121.59085364817426
+              ]
+            },
+            "sign_agreement": {
+              "relative_drop": -0.06668483073360122,
+              "relative_drop_ci": [
+                -0.12791650889098674,
+                -0.009537340129128187
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.07244560404900734,
+              "relative_gap_ci": [
+                -0.02115986003578399,
+                0.175082975409119
+              ],
+              "perplexity_relative_rise": 0.014611504419970405,
+              "ratio_to_perplexity": -4.563857958558951,
+              "ratio_to_perplexity_ci": [
+                -8.754506395395925,
+                -0.6527281418122107
+              ]
+            },
+            "hallucinated_rate": {
+              "relative_drop": 0.020664735382986004,
+              "relative_drop_ci": [
+                -0.018705738667832466,
+                0.058921427376294244
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.15979517016559455,
+              "relative_gap_ci": [
+                0.08096974429983365,
+                0.25062802617535945
+              ],
+              "perplexity_relative_rise": 0.014611504419970405,
+              "ratio_to_perplexity": 1.4142784198690925,
+              "ratio_to_perplexity_ci": [
+                -1.2802062080798626,
+                4.032536669924477
+              ]
+            },
+            "omitted_rate": {
+              "relative_drop": 0.025287356321838993,
+              "relative_drop_ci": [
+                -0.014285714285714114,
+                0.06306358929022488
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.16441779110444754,
+              "relative_gap_ci": [
+                0.08563841192528984,
+                0.2562918848719014
+              ],
+              "perplexity_relative_rise": 0.014611504419970405,
+              "ratio_to_perplexity": 1.7306470021852967,
+              "ratio_to_perplexity_ci": [
+                -0.9777031765592176,
+                4.3160230101995625
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "dry_bean_core": {
+      "rows": [
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.4969999999999999,
+              "compared": -0.47699999999999987,
+              "difference": 0.020000000000000018,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.014000000000000012,
+              "ci_high": 0.05599999999999994,
+              "se": 0.017520052482053166,
+              "mdc": 0.049083920054283574,
+              "p_permutation": 0.2786721327867213,
+              "d_z": 0.08117514381576381,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.7553444180522565,
+              "compared": 0.7553956834532374,
+              "difference": 5.126540098088217e-05,
+              "effective_n": [
+                178,
+                180
+              ],
+              "ci_low": -0.03767581151348701,
+              "ci_high": 0.03807288640174428,
+              "se": 0.01921263216477097,
+              "mdc": 0.05382582627386411,
+              "p_permutation": 1.0,
+              "d_z": -0.030813726755794232,
+              "n_paired_per_instance": 175,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.579,
+              "compared": 0.583,
+              "difference": 0.0040000000000000036,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.010000000000000009,
+              "ci_high": 0.018000000000000016,
+              "se": 0.0070798622892683065,
+              "mdc": 0.019834837535889528,
+              "p_permutation": 0.6762323767623237,
+              "d_z": 0.03993183294129239,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.6669303797468354,
+              "compared": 0.6700949367088608,
+              "difference": 0.0031645569620253333,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.007770007770007692,
+              "ci_high": 0.014162355885687376,
+              "se": 0.005607667322135105,
+              "mdc": 0.015710357877788843,
+              "p_permutation": 0.6762323767623237,
+              "d_z": 0.054943739561707686,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "label_accuracy": {
+              "base": 0.1,
+              "compared": 0.1,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "rank_agreement_top5": {
+              "base": 0.0,
+              "compared": -0.1666666666666667,
+              "difference": -0.1666666666666667,
+              "effective_n": [
+                1,
+                2
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.14285714285714285,
+              "compared": 0.14285714285714285,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.0,
+              "compared": 0.0,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "Phi-3-Mini FP16 to INT8"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": -0.4969999999999999,
+              "compared": -0.5399999999999999,
+              "difference": -0.04300000000000004,
+              "effective_n": [
+                200,
+                190
+              ],
+              "ci_low": -0.09038734567901224,
+              "ci_high": 0.0034445035460993166,
+              "se": 0.02390086683187908,
+              "mdc": 0.06696031521627896,
+              "p_permutation": 0.0775922407759224,
+              "d_z": -0.13981866432011128,
+              "n_paired_per_instance": 190,
+              "p_holm_table": 0.2327767223277672,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.7553444180522565,
+              "compared": 0.7424242424242424,
+              "difference": -0.012920175628014063,
+              "effective_n": [
+                178,
+                161
+              ],
+              "ci_low": -0.0671476770530321,
+              "ci_high": 0.040947232831759654,
+              "se": 0.02732798448491825,
+              "mdc": 0.07656167737376751,
+              "p_permutation": 0.6207379262073792,
+              "d_z": -0.07884495906603502,
+              "n_paired_per_instance": 160,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.579,
+              "compared": 0.6590909090909091,
+              "difference": 0.0800909090909091,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.056268801960973655,
+              "ci_high": 0.10347352434825381,
+              "se": 0.012046581915158528,
+              "mdc": 0.033749525822295144,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.5019827827214263,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.001999800019998
+            },
+            "omitted_rate": {
+              "base": 0.6669303797468354,
+              "compared": 0.7389240506329114,
+              "difference": 0.071993670886076,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.05246422893481717,
+              "ci_high": 0.09149303916323082,
+              "se": 0.009986722541894458,
+              "mdc": 0.027978654250767083,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.5696923374825799,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.001999800019998
+            },
+            "label_accuracy": {
+              "base": 0.1,
+              "compared": 0.1,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "rank_agreement_top5": {
+              "base": 0.0,
+              "compared": -0.6666666666666669,
+              "difference": -0.6666666666666669,
+              "effective_n": [
+                1,
+                1
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.14285714285714285,
+              "compared": 0.14285714285714285,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.0,
+              "compared": 0.0,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "Phi-3-Mini FP16 to INT4"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.495,
+              "compared": 0.47699999999999987,
+              "difference": -0.018000000000000127,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.05199999999999999,
+              "ci_high": 0.019000000000000017,
+              "se": 0.017966677571000542,
+              "mdc": 0.05033517830151693,
+              "p_permutation": 0.34706529347065296,
+              "d_z": -0.07093104351861824,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.8220338983050848,
+              "compared": 0.7954545454545454,
+              "difference": -0.02657935285053936,
+              "effective_n": [
+                162,
+                162
+              ],
+              "ci_low": -0.05343868456951087,
+              "ci_high": 0.00021414174166133534,
+              "se": 0.013863968631708945,
+              "mdc": 0.038841089582977655,
+              "p_permutation": 0.060493950604939506,
+              "d_z": -0.11683377124274706,
+              "n_paired_per_instance": 161,
+              "p_holm_table": 0.30246975302469753,
+              "p_holm": 0.9679032096790321
+            },
+            "hallucinated_rate": {
+              "base": 0.646,
+              "compared": 0.648,
+              "difference": 0.0020000000000000018,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.006000000000000005,
+              "ci_high": 0.010000000000000009,
+              "se": 0.00398136823708935,
+              "mdc": 0.01115414240089401,
+              "p_permutation": 0.8041195880411959,
+              "d_z": 0.03528890240984572,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.7199367088607594,
+              "compared": 0.7215189873417721,
+              "difference": 0.0015822784810126667,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.0047244094488189115,
+              "ci_high": 0.00784944771309943,
+              "se": 0.0031479920387592884,
+              "mdc": 0.008819367962525328,
+              "p_permutation": 0.8041195880411959,
+              "d_z": 0.0321145612080914,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "label_accuracy": {
+              "base": 0.135,
+              "compared": 0.135,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "rank_agreement_top5": {
+              "base": 0.0,
+              "compared": 0.0,
+              "difference": 0.0,
+              "effective_n": [
+                1,
+                1
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.14285714285714285,
+              "compared": 0.14285714285714285,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.0,
+              "compared": 0.0,
+              "difference": 0.0,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.0,
+              "se": 0.0,
+              "mdc": 0.0,
+              "p_permutation": 1.0,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "Llama-3-8B FP16 to INT8"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.495,
+              "compared": -0.022000000000000002,
+              "difference": -0.517,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.604,
+              "ci_high": -0.42797500000000027,
+              "se": 0.04489040135901458,
+              "mdc": 0.12576428488257355,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": -0.8092444078238173,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.001999800019998
+            },
+            "sign_agreement": {
+              "base": 0.8220338983050848,
+              "compared": 0.717032967032967,
+              "difference": -0.10500093127211774,
+              "effective_n": [
+                162,
+                164
+              ],
+              "ci_low": -0.15644007300703908,
+              "ci_high": -0.05589153540161534,
+              "se": 0.025315439442553152,
+              "mdc": 0.07092336093229092,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": -0.3591621296917159,
+              "n_paired_per_instance": 160,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.001999800019998
+            },
+            "hallucinated_rate": {
+              "base": 0.646,
+              "compared": 0.636,
+              "difference": -0.010000000000000009,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.027000000000000024,
+              "ci_high": 0.007000000000000006,
+              "se": 0.008760954353957072,
+              "mdc": 0.02454456021460858,
+              "p_permutation": 0.2999700029997,
+              "d_z": -0.08012087642250096,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.6215378462153784,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.7199367088607594,
+              "compared": 0.7120253164556962,
+              "difference": -0.007911392405063222,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.021565495207667706,
+              "ci_high": 0.00559563549160675,
+              "se": 0.006923706336889041,
+              "mdc": 0.019397353327983424,
+              "p_permutation": 0.2999700029997,
+              "d_z": -0.06971747041134013,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.6215378462153784,
+              "p_holm": 1.0
+            },
+            "label_accuracy": {
+              "base": 0.135,
+              "compared": 0.19,
+              "difference": 0.05499999999999999,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.024999999999999994,
+              "ci_high": 0.135,
+              "se": 0.03939757049433487,
+              "mdc": 0.11037565112649221,
+              "p_permutation": 0.20717928207179281,
+              "d_z": 0.09822325752068192,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.6215378462153784,
+              "p_holm": 1.0
+            },
+            "rank_agreement_top5": {
+              "base": 0.0,
+              "compared": null,
+              "difference": null,
+              "effective_n": [
+                1,
+                0
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.14285714285714285,
+              "compared": 0.14814814814814814,
+              "difference": 0.005291005291005291,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0,
+              "ci_high": 0.017857142857142877,
+              "se": 0.005275124990741778,
+              "mdc": 0.014778712197760474,
+              "p_permutation": 0.8869113088691131,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.0,
+              "compared": 0.006500674598307404,
+              "difference": 0.006500674598307404,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.0015202300015467786,
+              "ci_high": 0.02124864777525754,
+              "se": 0.006455788331524592,
+              "mdc": 0.01808644116086548,
+              "p_permutation": 0.8913108689131087,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "Llama-3-8B FP16 to INT4"
+        }
+      ],
+      "ratios": [
+        {
+          "label": "Phi-3-Mini FP16 to INT8",
+          "accuracy_drop_points": 0.0,
+          "accuracy_relative_drop": 0.0,
+          "accuracy_drop_points_ci": [
+            0.0,
+            0.0
+          ],
+          "share_of_resamples_ratio_defined": 0.0,
+          "metrics": {
+            "rank_agreement": {
+              "relative_drop": 0.04024144869215296,
+              "relative_drop_ci": [
+                -0.02914844917787733,
+                0.10877882557730995
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.04024144869215296,
+              "relative_gap_ci": [
+                -0.02914844917787733,
+                0.10877882557730995
+              ],
+              "perplexity_relative_rise": 0.0008299962081681372,
+              "ratio_to_perplexity": 48.48389462039688,
+              "ratio_to_perplexity_ci": [
+                -35.118773906461705,
+                131.05942473808747
+              ]
+            },
+            "sign_agreement": {
+              "relative_drop": -6.787023211619935e-05,
+              "relative_drop_ci": [
+                -0.05160530031932149,
+                0.049113778195782554
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": -6.787023211619935e-05,
+              "relative_gap_ci": [
+                -0.05160530031932149,
+                0.049113778195782554
+              ],
+              "perplexity_relative_rise": 0.0008299962081681372,
+              "ratio_to_perplexity": -0.0817717375673245,
+              "ratio_to_perplexity_ci": [
+                -62.175344672017474,
+                59.17349707437855
+              ]
+            },
+            "hallucinated_rate": {
+              "relative_drop": 0.009501187648456064,
+              "relative_drop_ci": [
+                -0.02341920374707262,
+                0.04176348358482932
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.009501187648456064,
+              "relative_gap_ci": [
+                -0.02341920374707262,
+                0.04176348358482932
+              ],
+              "perplexity_relative_rise": 0.0008299962081681372,
+              "ratio_to_perplexity": 11.447266330801542,
+              "ratio_to_perplexity_ci": [
+                -28.216037033181788,
+                50.31767997712232
+              ]
+            },
+            "omitted_rate": {
+              "relative_drop": 0.009501187648456108,
+              "relative_drop_ci": [
+                -0.02341920374707251,
+                0.04176348358482946
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.009501187648456108,
+              "relative_gap_ci": [
+                -0.02341920374707251,
+                0.04176348358482946
+              ],
+              "perplexity_relative_rise": 0.0008299962081681372,
+              "ratio_to_perplexity": 11.447266330801593,
+              "ratio_to_perplexity_ci": [
+                -28.216037033181657,
+                50.31767997712248
+              ]
+            }
+          }
+        },
+        {
+          "label": "Phi-3-Mini FP16 to INT4",
+          "accuracy_drop_points": 0.0,
+          "accuracy_relative_drop": 0.0,
+          "accuracy_drop_points_ci": [
+            0.0,
+            0.0
+          ],
+          "share_of_resamples_ratio_defined": 0.0,
+          "metrics": {
+            "rank_agreement": {
+              "relative_drop": -0.08651911468812887,
+              "relative_drop_ci": [
+                -0.19576406085336098,
+                0.006314136149881318
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": -0.08651911468812887,
+              "relative_gap_ci": [
+                -0.19576406085336098,
+                0.006314136149881318
+              ],
+              "perplexity_relative_rise": 0.0664737544038953,
+              "ratio_to_perplexity": -1.3015530033468206,
+              "ratio_to_perplexity_ci": [
+                -2.9449827621273847,
+                0.09498690432793301
+              ]
+            },
+            "sign_agreement": {
+              "relative_drop": 0.017105012388031197,
+              "relative_drop_ci": [
+                -0.05622910201272443,
+                0.08617300082796636
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.017105012388031197,
+              "relative_gap_ci": [
+                -0.05622910201272443,
+                0.08617300082796636
+              ],
+              "perplexity_relative_rise": 0.0664737544038953,
+              "ratio_to_perplexity": 0.25731978795873245,
+              "ratio_to_perplexity_ci": [
+                -0.8458842518669211,
+                1.2963462286841543
+              ]
+            },
+            "hallucinated_rate": {
+              "relative_drop": 0.1902396890520406,
+              "relative_drop_ci": [
+                0.13585061808630955,
+                0.24411455317034053
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.1902396890520406,
+              "relative_gap_ci": [
+                0.13585061808630955,
+                0.24411455317034053
+              ],
+              "perplexity_relative_rise": 0.0664737544038953,
+              "ratio_to_perplexity": 2.8618767024372063,
+              "ratio_to_perplexity_ci": [
+                2.0436730150802016,
+                3.672344903028911
+              ]
+            },
+            "omitted_rate": {
+              "relative_drop": 0.21615201900237546,
+              "relative_drop_ci": [
+                0.16037735849056628,
+                0.2712264150943394
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.21615201900237546,
+              "relative_gap_ci": [
+                0.16037735849056628,
+                0.2712264150943394
+              ],
+              "perplexity_relative_rise": 0.0664737544038953,
+              "ratio_to_perplexity": 3.2516896471505623,
+              "ratio_to_perplexity_ci": [
+                2.412641800192473,
+                4.080203044443143
+              ]
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT8",
+          "accuracy_drop_points": 0.0,
+          "accuracy_relative_drop": 0.0,
+          "accuracy_drop_points_ci": [
+            0.0,
+            0.0
+          ],
+          "share_of_resamples_ratio_defined": 0.0,
+          "metrics": {
+            "rank_agreement": {
+              "relative_drop": 0.03636363636363662,
+              "relative_drop_ci": [
+                -0.040476431463273475,
+                0.10276130725020494
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.03636363636363662,
+              "relative_gap_ci": [
+                -0.040476431463273475,
+                0.10276130725020494
+              ],
+              "perplexity_relative_rise": 0.0014715394156054364,
+              "ratio_to_perplexity": 24.7112894007501,
+              "ratio_to_perplexity_ci": [
+                -27.506182324460696,
+                69.8325210731279
+              ]
+            },
+            "sign_agreement": {
+              "relative_drop": 0.032333645735707676,
+              "relative_drop_ci": [
+                -0.00025598022025894146,
+                0.06374593215664644
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.032333645735707676,
+              "relative_gap_ci": [
+                -0.00025598022025894146,
+                0.06374593215664644
+              ],
+              "perplexity_relative_rise": 0.0014715394156054364,
+              "ratio_to_perplexity": 21.972667121800896,
+              "ratio_to_perplexity_ci": [
+                -0.17395403585137634,
+                43.31921488519518
+              ]
+            },
+            "hallucinated_rate": {
+              "relative_drop": 0.005649717514124299,
+              "relative_drop_ci": [
+                -0.01709401709401711,
+                0.027607785648917083
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.005649717514124299,
+              "relative_gap_ci": [
+                -0.01709401709401711,
+                0.027607785648917083
+              ],
+              "perplexity_relative_rise": 0.0014715394156054364,
+              "ratio_to_perplexity": 3.839324624410303,
+              "ratio_to_perplexity_ci": [
+                -11.616418094369635,
+                18.761159474317168
+              ]
+            },
+            "omitted_rate": {
+              "relative_drop": 0.005649717514124323,
+              "relative_drop_ci": [
+                -0.0170940170940169,
+                0.027607785648916944
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": null,
+              "relative_gap": 0.005649717514124323,
+              "relative_gap_ci": [
+                -0.0170940170940169,
+                0.027607785648916944
+              ],
+              "perplexity_relative_rise": 0.0014715394156054364,
+              "ratio_to_perplexity": 3.83932462441032,
+              "ratio_to_perplexity_ci": [
+                -11.616418094369493,
+                18.761159474317076
+              ]
+            }
+          }
+        },
+        {
+          "label": "Llama-3-8B FP16 to INT4",
+          "accuracy_drop_points": -5.499999999999999,
+          "accuracy_relative_drop": -0.40740740740740733,
+          "accuracy_drop_points_ci": [
+            -13.5,
+            2.4999999999999996
+          ],
+          "share_of_resamples_ratio_defined": 0.0526,
+          "metrics": {
+            "rank_agreement": {
+              "relative_drop": 1.0444444444444445,
+              "relative_drop_ci": [
+                0.9351664803413042,
+                1.149284253578732
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": [
+                3.1145239200747126,
+                19.4094762958033
+              ],
+              "relative_gap": 1.4518518518518517,
+              "relative_gap_ci": [
+                0.890253386086163,
+                2.4461224468980385
+              ],
+              "perplexity_relative_rise": 0.014611504419970405,
+              "ratio_to_perplexity": 71.48096557510812,
+              "ratio_to_perplexity_ci": [
+                64.00206669089852,
+                78.65612058454005
+              ]
+            },
+            "sign_agreement": {
+              "relative_drop": 0.12773309165061744,
+              "relative_drop_ci": [
+                0.06998832561808033,
+                0.18644539668358984
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": [
+                0.2704270637315568,
+                2.4692354275626283
+              ],
+              "relative_gap": 0.5351404990580247,
+              "relative_gap_ci": [
+                -0.024140468973655585,
+                1.518485354895894
+              ],
+              "perplexity_relative_rise": 0.014611504419970405,
+              "ratio_to_perplexity": 8.74195346209779,
+              "ratio_to_perplexity_ci": [
+                4.789946579520118,
+                12.760177961467397
+              ]
+            },
+            "hallucinated_rate": {
+              "relative_drop": -0.028248587570621497,
+              "relative_drop_ci": [
+                -0.07803799292647592,
+                0.020114942528735653
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": [
+                -0.8566128794577071,
+                0.17431423403395865
+              ],
+              "relative_gap": 0.37915881983678584,
+              "relative_gap_ci": [
+                -0.16129340179246351,
+                1.3501240935313714
+              ],
+              "perplexity_relative_rise": 0.014611504419970405,
+              "ratio_to_perplexity": -1.9333113660775743,
+              "ratio_to_perplexity_ci": [
+                -5.340859550356553,
+                1.376651024465583
+              ]
+            },
+            "omitted_rate": {
+              "relative_drop": -0.02824858757062122,
+              "relative_drop_ci": [
+                -0.07803799292647597,
+                0.020114942528735566
+              ],
+              "ratio_point": null,
+              "ratio_ci_over_defined": [
+                -0.8566128794577029,
+                0.17431423403395546
+              ],
+              "relative_gap": 0.3791588198367861,
+              "relative_gap_ci": [
+                -0.16129340179246354,
+                1.3501240935313712
+              ],
+              "perplexity_relative_rise": 0.014611504419970405,
+              "ratio_to_perplexity": -1.9333113660775552,
+              "ratio_to_perplexity_ci": [
+                -5.340859550356556,
+                1.3766510244655772
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "online_shoppers_crosscheck": {
+      "rows": [
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.06299999999999999,
+              "compared": 0.06799999999999999,
+              "difference": 0.0050000000000000044,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.02499999999999998,
+              "ci_high": 0.03300000000000001,
+              "se": 0.014836304457411058,
+              "mdc": 0.041565171259306366,
+              "p_permutation": 0.7923207679232077,
+              "d_z": 0.023517760251530583,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.7601351351351351,
+              "compared": 0.7811447811447811,
+              "difference": 0.021009646009646055,
+              "effective_n": [
+                193,
+                192
+              ],
+              "ci_low": -0.01147133820418247,
+              "ci_high": 0.05429905780112456,
+              "se": 0.016629399752165767,
+              "mdc": 0.046588680531759075,
+              "p_permutation": 0.21747825217478253,
+              "d_z": 0.08381285836672353,
+              "n_paired_per_instance": 190,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.703,
+              "compared": 0.702,
+              "difference": -0.0010000000000000009,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.0119999999999999,
+              "ci_high": 0.009024999999999641,
+              "se": 0.005370404986122692,
+              "mdc": 0.015045647224401514,
+              "p_permutation": 1.0,
+              "d_z": -0.013098904806201054,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "omitted_rate": {
+              "base": 0.5451761102603369,
+              "compared": 0.5436447166921899,
+              "difference": -0.0015313935681469104,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.01788375558867361,
+              "ci_high": 0.014611698785085772,
+              "se": 0.008226422892217032,
+              "mdc": 0.02304702477278137,
+              "p_permutation": 1.0,
+              "d_z": 0.008988655783358201,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "label_accuracy": {
+              "base": 0.785,
+              "compared": 0.775,
+              "difference": -0.010000000000000009,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.025000000000000022,
+              "ci_high": 0.0,
+              "se": 0.007026498997994442,
+              "mdc": 0.019685335727866814,
+              "p_permutation": 0.5017498250174982,
+              "d_z": -0.10025220721014103,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 1.0,
+              "p_holm": 1.0
+            },
+            "rank_agreement_top5": {
+              "base": 0.0,
+              "compared": 0.2222222222222223,
+              "difference": 0.2222222222222223,
+              "effective_n": [
+                3,
+                3
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.5865384615384616,
+              "compared": 0.5673076923076923,
+              "difference": -0.019230769230769273,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.0491803278688524,
+              "ci_high": 0.0,
+              "se": 0.013414339089330471,
+              "mdc": 0.03758141410342322,
+              "p_permutation": 0.5017498250174982,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.23650568181818182,
+              "compared": 0.18713872832369963,
+              "difference": -0.049366953494482196,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.12716480552101764,
+              "ci_high": 0.0,
+              "se": 0.03417181220086401,
+              "mdc": 0.09573524393807299,
+              "p_permutation": 0.5017498250174982,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "GGUF FP16 to GGUF Q8_0"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.06299999999999999,
+              "compared": 0.1,
+              "difference": 0.03700000000000002,
+              "effective_n": [
+                200,
+                198
+              ],
+              "ci_low": -0.013396212121212114,
+              "ci_high": 0.08862349246231155,
+              "se": 0.026106059801465305,
+              "mdc": 0.07313835124295837,
+              "p_permutation": 0.16048395160483953,
+              "d_z": 0.10987961989072395,
+              "n_paired_per_instance": 198,
+              "p_holm_table": 0.16048395160483953,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.7601351351351351,
+              "compared": 0.6781609195402298,
+              "difference": -0.08197421559490525,
+              "effective_n": [
+                193,
+                175
+              ],
+              "ci_low": -0.14692432212495166,
+              "ci_high": -0.01746562408665464,
+              "se": 0.03271650791205576,
+              "mdc": 0.0916580849546914,
+              "p_permutation": 0.011998800119988001,
+              "d_z": -0.23372971983933383,
+              "n_paired_per_instance": 174,
+              "p_holm_table": 0.023997600239976002,
+              "p_holm": 0.16798320167983202
+            },
+            "hallucinated_rate": {
+              "base": 0.703,
+              "compared": 0.7369477911646586,
+              "difference": 0.033947791164658625,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.017000000000000015,
+              "ci_high": 0.0510524096385543,
+              "se": 0.008802641258776223,
+              "mdc": 0.024661349630938797,
+              "p_permutation": 0.00029997000299970003,
+              "d_z": 0.28156069108493753,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0014998500149985001,
+              "p_holm": 0.006299370062993701
+            },
+            "omitted_rate": {
+              "base": 0.5451761102603369,
+              "compared": 0.5987748851454824,
+              "difference": 0.05359877488514553,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.027480916030534375,
+              "ci_high": 0.0804248861911987,
+              "se": 0.013465833188259035,
+              "mdc": 0.037725679209801535,
+              "p_permutation": 0.00029997000299970003,
+              "d_z": 0.25840877770246895,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0014998500149985001,
+              "p_holm": 0.006299370062993701
+            },
+            "label_accuracy": {
+              "base": 0.785,
+              "compared": 0.74,
+              "difference": -0.04500000000000004,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.07500000000000007,
+              "ci_high": -0.020000000000000018,
+              "se": 0.014724780802000648,
+              "mdc": 0.04125272823483864,
+              "p_permutation": 0.0034996500349965005,
+              "d_z": -0.21652902058136847,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.010498950104989501,
+              "p_holm": 0.05599440055994401
+            },
+            "rank_agreement_top5": {
+              "base": 0.0,
+              "compared": -0.6666666666666669,
+              "difference": -0.6666666666666669,
+              "effective_n": [
+                3,
+                1
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.5865384615384616,
+              "compared": 0.5,
+              "difference": -0.08653846153846156,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.14102564102564097,
+              "ci_high": -0.03703703703703698,
+              "se": 0.02638935436152201,
+              "mdc": 0.07393202509478505,
+              "p_permutation": 0.0034996500349965005,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.23650568181818182,
+              "compared": 0.0,
+              "difference": -0.23650568181818182,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.36842105263157887,
+              "ci_high": -0.10534556027734274,
+              "se": 0.06686552242805396,
+              "mdc": 0.18732945923583713,
+              "p_permutation": 0.0034996500349965005,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "GGUF FP16 to GGUF Q4_K_M"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.19199999999999995,
+              "compared": 0.20099999999999998,
+              "difference": 0.009000000000000036,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.04702500000000002,
+              "ci_high": 0.064,
+              "se": 0.028520307752642332,
+              "mdc": 0.07990207261583546,
+              "p_permutation": 0.7846215378462154,
+              "d_z": 0.02226906480524756,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.7846215378462154,
+              "p_holm": 1.0
+            },
+            "sign_agreement": {
+              "base": 0.7550200803212851,
+              "compared": 0.7247706422018348,
+              "difference": -0.030249438119450245,
+              "effective_n": [
+                167,
+                156
+              ],
+              "ci_low": -0.08359391165428665,
+              "ci_high": 0.021156308201445394,
+              "se": 0.026791394705998835,
+              "mdc": 0.07505837538095637,
+              "p_permutation": 0.2676732326767323,
+              "d_z": -0.09847449433092044,
+              "n_paired_per_instance": 152,
+              "p_holm_table": 0.5353464653534646,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.751,
+              "compared": 0.782,
+              "difference": 0.031000000000000028,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.015000000000000013,
+              "ci_high": 0.04700000000000004,
+              "se": 0.008160905387741906,
+              "mdc": 0.022863471900716206,
+              "p_permutation": 0.0005999400059994001,
+              "d_z": 0.26477804396683596,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0023997600239976003,
+              "p_holm": 0.010798920107989201
+            },
+            "omitted_rate": {
+              "base": 0.6186830015313936,
+              "compared": 0.666156202143951,
+              "difference": 0.04747320061255744,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.023148148148148247,
+              "ci_high": 0.07219704258874775,
+              "se": 0.012523450343551913,
+              "mdc": 0.03508551336226681,
+              "p_permutation": 0.0005999400059994001,
+              "d_z": 0.24905165738832724,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0023997600239976003,
+              "p_holm": 0.010798920107989201
+            },
+            "label_accuracy": {
+              "base": 0.635,
+              "compared": 0.75,
+              "difference": 0.11499999999999999,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.06000000000000005,
+              "ci_high": 0.17000000000000004,
+              "se": 0.027281231965616156,
+              "mdc": 0.07643069620678122,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.29444844149314725,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "rank_agreement_top5": {
+              "base": -0.11111111111111115,
+              "compared": -0.3333333333333334,
+              "difference": -0.22222222222222227,
+              "effective_n": [
+                3,
+                2
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.7284303534303534,
+              "compared": 0.7811850311850312,
+              "difference": 0.05275467775467779,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.0018275822194587857,
+              "ci_high": 0.0996384369350577,
+              "se": 0.024723305796665197,
+              "mdc": 0.06926444806282388,
+              "p_permutation": 0.04229577042295771,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.3250739644970415,
+              "compared": 0.4639794168096055,
+              "difference": 0.13890545231256402,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.05170061464095558,
+              "ci_high": 0.22281956142789722,
+              "se": 0.043187698994441345,
+              "mdc": 0.12099401910713918,
+              "p_permutation": 0.0013998600139986002,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "transformers FP16 to bitsandbytes 8-bit"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.19199999999999995,
+              "compared": 0.308,
+              "difference": 0.11600000000000005,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.05600000000000002,
+              "ci_high": 0.17499999999999996,
+              "se": 0.03068951064462189,
+              "mdc": 0.08597927937309328,
+              "p_permutation": 0.00019998000199980003,
+              "d_z": 0.268191499528714,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.004399560043995601
+            },
+            "sign_agreement": {
+              "base": 0.7550200803212851,
+              "compared": 0.7360406091370558,
+              "difference": -0.01897947118422927,
+              "effective_n": [
+                167,
+                152
+              ],
+              "ci_low": -0.0691463435572455,
+              "ci_high": 0.029924304979878594,
+              "se": 0.0251488385629942,
+              "mdc": 0.07045661437079394,
+              "p_permutation": 0.45615438456154384,
+              "d_z": -0.0789593655148142,
+              "n_paired_per_instance": 149,
+              "p_holm_table": 0.45615438456154384,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.751,
+              "compared": 0.802,
+              "difference": 0.051000000000000045,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.03400000000000003,
+              "ci_high": 0.06899999999999995,
+              "se": 0.008853551290134638,
+              "mdc": 0.0248039784222462,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.4073177512665347,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "omitted_rate": {
+              "base": 0.6186830015313936,
+              "compared": 0.6967840735068913,
+              "difference": 0.07810107197549776,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.05221383397158968,
+              "ci_high": 0.1045241809672387,
+              "se": 0.013377869214863114,
+              "mdc": 0.03747924064220904,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.38580341155229547,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "label_accuracy": {
+              "base": 0.635,
+              "compared": 0.43,
+              "difference": -0.20500000000000002,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.265,
+              "ci_high": -0.14999999999999997,
+              "se": 0.029393299514611077,
+              "mdc": 0.08234783343170148,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": -0.4916700247218671,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "rank_agreement_top5": {
+              "base": -0.11111111111111115,
+              "compared": null,
+              "difference": null,
+              "effective_n": [
+                3,
+                0
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.7284303534303534,
+              "compared": 0.58991683991684,
+              "difference": -0.1385135135135135,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.1838409122514254,
+              "ci_high": -0.0944951801116185,
+              "se": 0.02284590534015957,
+              "mdc": 0.06400475069539918,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.3250739644970415,
+              "compared": 0.10826032540675842,
+              "difference": -0.2168136390902831,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.29425091247437823,
+              "ci_high": -0.14546521829293396,
+              "se": 0.03809483861300057,
+              "mdc": 0.10672593674458154,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "transformers FP16 to bitsandbytes 4-bit"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.06299999999999999,
+              "compared": 0.19199999999999995,
+              "difference": 0.12899999999999995,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.067,
+              "ci_high": 0.18902499999999964,
+              "se": 0.030974355261383337,
+              "mdc": 0.08677729584087121,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.29430922540875937,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "sign_agreement": {
+              "base": 0.7601351351351351,
+              "compared": 0.7550200803212851,
+              "difference": -0.005115054813849995,
+              "effective_n": [
+                193,
+                167
+              ],
+              "ci_low": -0.07298101902901555,
+              "ci_high": 0.06267105732750863,
+              "se": 0.034325705255300855,
+              "mdc": 0.09616638844455351,
+              "p_permutation": 0.871012898710129,
+              "d_z": -0.059572972732394036,
+              "n_paired_per_instance": 164,
+              "p_holm_table": 0.871012898710129,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.703,
+              "compared": 0.751,
+              "difference": 0.04800000000000004,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.026000000000000023,
+              "ci_high": 0.07000000000000006,
+              "se": 0.011197434921216626,
+              "mdc": 0.03137056815606245,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.3010418342328094,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "omitted_rate": {
+              "base": 0.5451761102603369,
+              "compared": 0.6186830015313936,
+              "difference": 0.0735068912710567,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.040123342138572514,
+              "ci_high": 0.10810810810810811,
+              "se": 0.01716309011013152,
+              "mdc": 0.048083859549685345,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.3093406154969512,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "label_accuracy": {
+              "base": 0.785,
+              "compared": 0.635,
+              "difference": -0.15000000000000002,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.25,
+              "ci_high": -0.050000000000000044,
+              "se": 0.05027649924803501,
+              "mdc": 0.14085389711176266,
+              "p_permutation": 0.004899510048995101,
+              "d_z": -0.20799247478026073,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.009799020097990201,
+              "p_holm": 0.07349265073492652
+            },
+            "rank_agreement_top5": {
+              "base": 0.0,
+              "compared": -0.11111111111111115,
+              "difference": -0.11111111111111115,
+              "effective_n": [
+                3,
+                3
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.5865384615384616,
+              "compared": 0.7284303534303534,
+              "difference": 0.14189189189189189,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.07016261411599337,
+              "ci_high": 0.21250097962382436,
+              "se": 0.03628699255404164,
+              "mdc": 0.10166110194917842,
+              "p_permutation": 0.0332966703329667,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.23650568181818182,
+              "compared": 0.3250739644970415,
+              "difference": 0.08856828267885969,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.07486752986617835,
+              "ci_high": 0.24967242323101857,
+              "se": 0.08286427071648629,
+              "mdc": 0.2321513159490193,
+              "p_permutation": 0.506049395060494,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "GGUF FP16 to transformers FP16"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.06799999999999999,
+              "compared": 0.20099999999999998,
+              "difference": 0.133,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.07,
+              "ci_high": 0.195,
+              "se": 0.03186541156183928,
+              "mdc": 0.089273666000735,
+              "p_permutation": 0.00029997000299970003,
+              "d_z": 0.29165631984457,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0008999100089991002,
+              "p_holm": 0.006299370062993701
+            },
+            "sign_agreement": {
+              "base": 0.7811447811447811,
+              "compared": 0.7247706422018348,
+              "difference": -0.056374138942946295,
+              "effective_n": [
+                192,
+                156
+              ],
+              "ci_low": -0.1280252596612567,
+              "ci_high": 0.011663086208124441,
+              "se": 0.03561474586412127,
+              "mdc": 0.09977774555977213,
+              "p_permutation": 0.102989701029897,
+              "d_z": -0.16192175660406669,
+              "n_paired_per_instance": 154,
+              "p_holm_table": 0.205979402059794,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.702,
+              "compared": 0.782,
+              "difference": 0.08000000000000007,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.05800000000000005,
+              "ci_high": 0.10299999999999998,
+              "se": 0.011457466141911106,
+              "mdc": 0.03209906778020798,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.4874545520338357,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "omitted_rate": {
+              "base": 0.5436447166921899,
+              "compared": 0.666156202143951,
+              "difference": 0.12251148545176105,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.08888718734047975,
+              "ci_high": 0.1570121951219512,
+              "se": 0.017511360191770957,
+              "mdc": 0.04905956786231739,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.47640417123976536,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "label_accuracy": {
+              "base": 0.775,
+              "compared": 0.75,
+              "difference": -0.025000000000000022,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.1100000000000001,
+              "ci_high": 0.06000000000000005,
+              "se": 0.04400656834843842,
+              "mdc": 0.1232881513848631,
+              "p_permutation": 0.6619338066193381,
+              "d_z": -0.03970972328804763,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.6619338066193381,
+              "p_holm": 1.0
+            },
+            "rank_agreement_top5": {
+              "base": 0.2222222222222223,
+              "compared": -0.3333333333333334,
+              "difference": -0.5555555555555557,
+              "effective_n": [
+                3,
+                2
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.5673076923076923,
+              "compared": 0.7811850311850312,
+              "difference": 0.21387733887733895,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.1398126333570413,
+              "ci_high": 0.28351193499566657,
+              "se": 0.03663065602668755,
+              "mdc": 0.10262390445414857,
+              "p_permutation": 0.0005999400059994001,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.18713872832369963,
+              "compared": 0.4639794168096055,
+              "difference": 0.27684068848590593,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.10644572711124618,
+              "ci_high": 0.43414540051147144,
+              "se": 0.0840586463387478,
+              "mdc": 0.2354974610372216,
+              "p_permutation": 0.024897510248975102,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "GGUF Q8_0 to bitsandbytes 8-bit"
+        },
+        {
+          "n": 200,
+          "metrics": {
+            "rank_agreement": {
+              "base": 0.1,
+              "compared": 0.308,
+              "difference": 0.208,
+              "effective_n": [
+                198,
+                200
+              ],
+              "ci_low": 0.1382508793969849,
+              "ci_high": 0.2759999999999999,
+              "se": 0.03484006417512498,
+              "mdc": 0.09760740879113733,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.4321111002627354,
+              "n_paired_per_instance": 198,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "sign_agreement": {
+              "base": 0.6781609195402298,
+              "compared": 0.7360406091370558,
+              "difference": 0.05787968959682599,
+              "effective_n": [
+                175,
+                152
+              ],
+              "ci_low": -0.013214646149672667,
+              "ci_high": 0.12717920413128128,
+              "se": 0.035771575145373484,
+              "mdc": 0.10021711615589561,
+              "p_permutation": 0.10878912108789121,
+              "d_z": 0.1641032474025989,
+              "n_paired_per_instance": 144,
+              "p_holm_table": 0.10878912108789121,
+              "p_holm": 1.0
+            },
+            "hallucinated_rate": {
+              "base": 0.7369477911646586,
+              "compared": 0.802,
+              "difference": 0.06505220883534146,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.04448490945674044,
+              "ci_high": 0.08600000000000008,
+              "se": 0.010531016515814038,
+              "mdc": 0.029503540202408144,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.42368230415670183,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "omitted_rate": {
+              "base": 0.5987748851454824,
+              "compared": 0.6967840735068913,
+              "difference": 0.09800918836140893,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.06645342898600533,
+              "ci_high": 0.1295745822041554,
+              "se": 0.016060379327307583,
+              "mdc": 0.044994521320672026,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": 0.397244820802657,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "label_accuracy": {
+              "base": 0.74,
+              "compared": 0.43,
+              "difference": -0.31,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": -0.42500000000000004,
+              "ci_high": -0.19499999999999995,
+              "se": 0.058752287471453515,
+              "mdc": 0.16459954011034791,
+              "p_permutation": 9.999000099990002e-05,
+              "d_z": -0.37121437915359323,
+              "n_paired_per_instance": 200,
+              "p_holm_table": 0.0004999500049995,
+              "p_holm": 0.0034996500349965005
+            },
+            "rank_agreement_top5": {
+              "base": -0.6666666666666669,
+              "compared": null,
+              "difference": null,
+              "effective_n": [
+                1,
+                0
+              ],
+              "ci_low": null,
+              "ci_high": null,
+              "se": null,
+              "mdc": null,
+              "p_permutation": null,
+              "d_z": null,
+              "insufficient": true
+            },
+            "balanced_accuracy": {
+              "base": 0.5,
+              "compared": 0.58991683991684,
+              "difference": 0.08991683991683996,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.037549254917120856,
+              "ci_high": 0.1383928571428572,
+              "se": 0.02576851783341329,
+              "mdc": 0.07219269865477108,
+              "p_permutation": 0.23777622237776222,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            },
+            "label_kappa": {
+              "base": 0.0,
+              "compared": 0.10826032540675842,
+              "difference": 0.10826032540675842,
+              "effective_n": [
+                200,
+                200
+              ],
+              "ci_low": 0.043246474211699026,
+              "ci_high": 0.17731887045243733,
+              "se": 0.03392544370522599,
+              "mdc": 0.09504502160248478,
+              "p_permutation": 0.41155884411558846,
+              "d_z": null,
+              "n_paired_per_instance": 0
+            }
+          },
+          "label": "GGUF Q4_K_M to bitsandbytes 4-bit"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{task} Below are the feature values of one {unit}.
+
+Feature descriptions:
+{feature_descriptions}
+
+Feature values of this {unit}:
+{feature_values}
+
+{label_question} Give your answer on the first line in exactly this format, choosing one of {label_options}:
+
+Prediction: <answer>
+
+Do not write anything before or after the prediction line.

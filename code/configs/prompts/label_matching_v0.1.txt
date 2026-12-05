@@ -1,0 +1,9 @@
+{task} Below are the feature values of one {unit}.
+
+Feature descriptions:
+{feature_descriptions}
+
+Feature values of this {unit}:
+{feature_values}
+
+{label_question} Reply with exactly one of the following and nothing else: {label_options}.

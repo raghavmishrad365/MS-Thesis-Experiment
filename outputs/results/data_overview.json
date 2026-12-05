@@ -1,0 +1,153 @@
+{
+  "online_shoppers": {
+    "uci_id": 468,
+    "rows": 12330,
+    "features": 17,
+    "categorical_features": 7,
+    "numerical_features": 10,
+    "missing_values": 0,
+    "duplicate_rows": 125,
+    "classes": 2,
+    "class_distribution": {
+      "False": 10422,
+      "True": 1908
+    },
+    "largest_class": "False",
+    "largest_class_share": 0.8452554744525548,
+    "smallest_class": "True",
+    "smallest_class_share": 0.15474452554744525,
+    "split_rows": {
+      "train": 8630,
+      "validation": 1850,
+      "test": 1850
+    },
+    "split_fractions": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15,
+      "stratified": true
+    },
+    "seed": 42,
+    "test_instances_explained_by_treeshap": 1850,
+    "additivity_max_abs_residual": 3.9745984281580604e-14,
+    "mean_abs_shap_top": [
+      [
+        "PageValues",
+        1.5040775388981897
+      ],
+      [
+        "Month",
+        1.1582848622898057
+      ],
+      [
+        "ExitRates",
+        0.21343950073567022
+      ],
+      [
+        "TrafficType",
+        0.10748411889870635
+      ],
+      [
+        "ProductRelated",
+        0.09461886436030789
+      ]
+    ],
+    "genuine_set_median_5pct": 3.0,
+    "largest_single_feature_share_mean": 0.45575854001413885,
+    "core_instances": 300,
+    "core_true_label_counts": {
+      "No purchase": 254,
+      "Purchase": 46
+    },
+    "classifier": {
+      "candidates": {
+        "xgboost": 0.9278680996297213,
+        "lightgbm": 0.9290005595422008,
+        "random_forest": 0.9238844266698767
+      },
+      "budget_per_candidate": 20,
+      "winner": "lightgbm",
+      "winner_validation_auc": 0.9290005595422008,
+      "winner_test_auc": 0.930644483393844,
+      "class_weight_scale_pos_weight": 5.464419475655431
+    },
+    "crosscheck_instances": 200,
+    "pilot_instances": 60
+  },
+  "dry_bean": {
+    "uci_id": 602,
+    "rows": 13611,
+    "features": 16,
+    "categorical_features": 0,
+    "numerical_features": 16,
+    "missing_values": 0,
+    "duplicate_rows": 68,
+    "classes": 7,
+    "class_distribution": {
+      "BARBUNYA": 1322,
+      "BOMBAY": 522,
+      "CALI": 1630,
+      "DERMASON": 3546,
+      "HOROZ": 1928,
+      "SEKER": 2027,
+      "SIRA": 2636
+    },
+    "largest_class": "DERMASON",
+    "largest_class_share": 0.2605245757108221,
+    "smallest_class": "BOMBAY",
+    "smallest_class_share": 0.03835133348027331,
+    "split_rows": {
+      "train": 9527,
+      "validation": 2042,
+      "test": 2042
+    },
+    "split_fractions": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15,
+      "stratified": true
+    },
+    "seed": 42,
+    "test_instances_explained_by_treeshap": 2042,
+    "additivity_max_abs_residual": 5.684341886080802e-14,
+    "mean_abs_shap_top": [
+      [
+        "Compactness",
+        1.835043927514583
+      ],
+      [
+        "ConvexArea",
+        1.5674135348490021
+      ],
+      [
+        "Perimeter",
+        1.368991051441407
+      ],
+      [
+        "AspectRation",
+        1.1169163461589056
+      ],
+      [
+        "ShapeFactor1",
+        1.0391434936913977
+      ]
+    ],
+    "genuine_set_median_5pct": 6.0,
+    "largest_single_feature_share_mean": 0.3123401416129762,
+    "core_instances": 200,
+    "core_true_label_counts": {
+      "BARBUNYA": 19,
+      "BOMBAY": 8,
+      "CALI": 24,
+      "DERMASON": 52,
+      "HOROZ": 28,
+      "SEKER": 30,
+      "SIRA": 39
+    },
+    "classifier": {
+      "algorithm": "lightgbm",
+      "test_accuracy": 0.9226248775710089,
+      "test_macro_f1": 0.9353200123095516
+    }
+  }
+}

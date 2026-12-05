@@ -1,0 +1,75 @@
+{
+  "n_narratives": 50,
+  "format": {
+    "percent_agreement": 100.0,
+    "kappa": null
+  },
+  "drivers": {
+    "exact_list_percent": 100.0,
+    "per_slot_percent": 100.0,
+    "per_slot_kappa": 1.0
+  },
+  "directions": {
+    "n_compared": 248,
+    "percent_agreement": 100.0,
+    "kappa": 1.0
+  },
+  "counts": {
+    "percent_agreement": 100.0
+  },
+  "annotation_procedure": "pre-filled by Author from the narrative text without running the parser; the author checked and corrected 10 of 50 rows, including a random spot check of 10 rows (5 per model, seed 42); the other rows are the unchecked pre-fill. Raghav read the 10 spot-check rows on 14 October 2026 and confirmed every pre-filled cell as correct; at his instruction entered yes in checked_by_author on those rows",
+  "cells_changed_by_author_after_prefill": 0,
+  "author_check": {
+    "rows_checked": 10,
+    "checked_item_ids": [
+      "V02",
+      "V06",
+      "V11",
+      "V12",
+      "V16",
+      "V17",
+      "V40",
+      "V43",
+      "V46",
+      "V49"
+    ],
+    "spot_check_item_ids": [
+      "V02",
+      "V06",
+      "V11",
+      "V12",
+      "V16",
+      "V17",
+      "V40",
+      "V43",
+      "V46",
+      "V49"
+    ],
+    "cells_compared": 120,
+    "cells_changed": 0,
+    "rows_with_any_change": 0,
+    "changes": []
+  },
+  "checked_rows_only": {
+    "n_narratives": 10,
+    "format": {
+      "percent_agreement": 100.0,
+      "kappa": null
+    },
+    "drivers": {
+      "exact_list_percent": 100.0,
+      "per_slot_percent": 100.0,
+      "per_slot_kappa": 1.0
+    },
+    "directions": {
+      "n_compared": 50,
+      "percent_agreement": 100.0,
+      "kappa": 1.0
+    },
+    "counts": {
+      "percent_agreement": 100.0
+    }
+  },
+  "parser_version": "0.2",
+  "disagreements": []
+}

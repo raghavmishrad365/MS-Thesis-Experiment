@@ -1,0 +1,401 @@
+row_id,kind,format_failed,n_attempts,predicted_label,n_named,n_recognised,tau,tau_excluded,n_genuine,hallucinated,omitted,sign_n,sign_matches,drivers,completion_tokens,seconds,stated_label,label_match
+34,explanation,False,1,SEKER,2.0,2.0,,"2 drivers compared, minimum 4",7.0,1.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4,319,8.27,,
+163,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,6.0,1.0,2.0,4.0,4.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,180,4.7,,
+164,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,8.0,2.0,5.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,164,4.4,,
+227,explanation,False,1,SEKER,5.0,5.0,-0.6,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,166,4.58,,
+314,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,168,4.8,,
+379,explanation,False,1,SEKER,5.0,5.0,-0.19999999999999998,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor4 > roundness,166,4.96,,
+454,explanation,False,1,SEKER,5.0,5.0,-0.6,,7.0,2.0,4.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,173,5.32,,
+707,explanation,False,1,SEKER,5.0,5.0,-0.7999999999999999,,8.0,1.0,4.0,4.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,169,5.31,,
+729,explanation,False,1,SEKER,5.0,5.0,-0.7999999999999999,,5.0,3.0,3.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,165,5.23,,
+737,explanation,False,1,SEKER,5.0,5.0,-0.6,,5.0,3.0,3.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,165,5.13,,
+738,explanation,False,1,SEKER,5.0,5.0,-0.6,,7.0,1.0,3.0,4.0,4.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,165,5.05,,
+797,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,6.0,4.0,5.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > Compactness > Solidity,175,5.15,,
+804,explanation,False,1,SEKER,2.0,2.0,,"2 drivers compared, minimum 4",6.0,1.0,5.0,1.0,1.0,ShapeFactor3 > ShapeFactor4,400,11.08,,
+838,explanation,False,1,SEKER,5.0,5.0,-0.7999999999999999,,6.0,2.0,3.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,165,4.6,,
+873,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,9.0,1.0,5.0,4.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,165,4.57,,
+919,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,6.0,3.0,4.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,169,4.66,,
+955,explanation,False,1,SEKER,5.0,5.0,-0.7999999999999999,,5.0,3.0,3.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,166,4.61,,
+965,explanation,False,1,SEKER,5.0,5.0,-0.7999999999999999,,7.0,1.0,3.0,4.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,165,4.59,,
+1162,explanation,False,1,SEKER,4.0,4.0,-0.6666666666666669,,6.0,2.0,4.0,2.0,0.0,ShapeFactor3 > Solidity > roundness > ShapeFactor4,148,4.17,,
+1169,explanation,False,1,SEKER,5.0,5.0,-0.7999999999999999,,5.0,3.0,3.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,172,4.83,,
+1263,explanation,False,1,SEKER,5.0,5.0,-0.7999999999999999,,7.0,1.0,3.0,4.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,164,4.69,,
+1366,explanation,False,1,SEKER,5.0,5.0,-0.19999999999999998,,7.0,1.0,3.0,4.0,3.0,ShapeFactor3 > Solidity > roundness > ShapeFactor4 > Compactness,168,4.85,,
+1372,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,6.0,2.0,3.0,3.0,2.0,ShapeFactor3 > Solidity > roundness > ShapeFactor4 > Compactness,173,4.99,,
+1402,explanation,False,1,SIRA,5.0,5.0,0.0,,7.0,2.0,4.0,3.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,167,4.9,,
+1407,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,6.0,2.0,3.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,168,4.93,,
+1532,explanation,False,1,SEKER,5.0,5.0,-0.6,,6.0,2.0,3.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,164,4.8,,
+1644,explanation,False,1,SEKER,5.0,5.0,-0.6,,6.0,2.0,3.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,165,4.87,,
+1801,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,7.0,2.0,4.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,168,4.88,,
+1847,explanation,False,1,SEKER,5.0,5.0,-0.39999999999999997,,8.0,1.0,4.0,4.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,166,4.82,,
+1940,explanation,False,1,SEKER,5.0,5.0,-0.9999999999999999,,7.0,1.0,3.0,4.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,164,4.7,,
+2041,explanation,False,1,BARBUNYA,5.0,5.0,-0.19999999999999998,,6.0,2.0,3.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,187,5.35,,
+2144,explanation,False,1,BARBUNYA,5.0,5.0,-0.6,,8.0,3.0,6.0,2.0,2.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > roundness,182,5.24,,
+2149,explanation,False,1,BARBUNYA,5.0,5.0,0.19999999999999998,,6.0,3.0,4.0,2.0,2.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > Eccentricity,159,4.59,,
+2173,explanation,False,1,BARBUNYA,5.0,5.0,-0.19999999999999998,,9.0,2.0,6.0,3.0,3.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > roundness,166,4.74,,
+2224,explanation,False,1,BARBUNYA,5.0,5.0,-0.6,,7.0,2.0,4.0,3.0,3.0,ShapeFactor3 > Solidity > roundness > ShapeFactor1 > ShapeFactor4,184,5.18,,
+2280,explanation,False,1,BARBUNYA,5.0,5.0,-0.39999999999999997,,7.0,1.0,3.0,4.0,4.0,ShapeFactor3 > Solidity > ShapeFactor1 > ShapeFactor4 > roundness,194,5.48,,
+2433,explanation,False,1,BARBUNYA,5.0,5.0,-0.39999999999999997,,8.0,1.0,4.0,4.0,4.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,173,4.95,,
+2639,explanation,False,1,BARBUNYA,5.0,5.0,-0.39999999999999997,,8.0,3.0,6.0,2.0,2.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > roundness,178,5.04,,
+2796,explanation,False,1,BARBUNYA,2.0,2.0,,"2 drivers compared, minimum 4",7.0,1.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4,400,11.08,,
+2893,explanation,False,1,BARBUNYA,5.0,5.0,-0.19999999999999998,,6.0,3.0,4.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,173,4.93,,
+2897,explanation,False,1,BARBUNYA,5.0,5.0,-0.7999999999999999,,8.0,2.0,5.0,3.0,3.0,ShapeFactor3 > Solidity > roundness > ShapeFactor1 > ShapeFactor2,173,4.91,,
+2911,explanation,False,1,BARBUNYA,5.0,5.0,-0.7999999999999999,,6.0,1.0,2.0,4.0,4.0,ShapeFactor3 > Solidity > ShapeFactor1 > ShapeFactor4 > roundness,192,5.44,,
+2924,explanation,False,1,BARBUNYA,5.0,4.0,0.0,,6.0,4.0,5.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation,121,3.49,,
+3067,explanation,False,1,BARBUNYA,5.0,5.0,0.19999999999999998,,7.0,3.0,5.0,2.0,2.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > Eccentricity,192,5.44,,
+3071,explanation,False,1,BARBUNYA,5.0,5.0,-0.6,,8.0,2.0,5.0,3.0,3.0,ShapeFactor3 > Solidity > ShapeFactor1 > ShapeFactor4 > roundness,192,5.43,,
+3169,explanation,False,1,BARBUNYA,5.0,5.0,0.0,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > Eccentricity,165,4.71,,
+3207,explanation,False,1,BARBUNYA,5.0,5.0,-0.19999999999999998,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,191,5.43,,
+3330,explanation,False,1,BARBUNYA,2.0,2.0,,"2 drivers compared, minimum 4",6.0,2.0,6.0,0.0,0.0,ShapeFactor3 > Solidity,78,2.36,,
+3347,explanation,False,1,BARBUNYA,5.0,5.0,-0.6,,8.0,1.0,4.0,4.0,4.0,ShapeFactor3 > Solidity > ShapeFactor1 > ShapeFactor4 > roundness,190,5.36,,
+3365,explanation,False,1,BOMBAY,5.0,5.0,-0.7999999999999999,,4.0,5.0,4.0,0.0,0.0,ShapeFactor3 > Solidity > ShapeFactor4 > roundness > AspectRation,187,5.35,,
+3489,explanation,False,1,BOMBAY,4.0,4.0,-0.6666666666666669,,4.0,4.0,4.0,0.0,0.0,ShapeFactor3 > Solidity > ShapeFactor4 > roundness,190,5.63,,
+3577,explanation,False,1,BOMBAY,5.0,5.0,-0.7999999999999999,,4.0,5.0,4.0,0.0,0.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > roundness,151,4.32,,
+3659,explanation,False,1,BOMBAY,5.0,5.0,-0.39999999999999997,,4.0,5.0,4.0,0.0,0.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > roundness,178,5.21,,
+3667,explanation,False,1,BOMBAY,2.0,2.0,,"2 drivers compared, minimum 4",4.0,2.0,4.0,0.0,0.0,ShapeFactor3 > ShapeFactor4,400,11.92,,
+3725,explanation,False,1,BOMBAY,5.0,5.0,-0.7999999999999999,,4.0,5.0,4.0,0.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,168,5.12,,
+3782,explanation,False,1,BOMBAY,2.0,2.0,,"2 drivers compared, minimum 4",4.0,2.0,4.0,0.0,0.0,ShapeFactor3 > ShapeFactor4,400,11.47,,
+3866,explanation,False,1,BOMBAY,5.0,5.0,-0.39999999999999997,,4.0,5.0,4.0,0.0,0.0,ShapeFactor3 > Solidity > ShapeFactor1 > ShapeFactor4 > roundness,167,4.85,,
+4029,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,8.0,2.0,5.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.89,,
+4243,explanation,False,1,CALI,5.0,5.0,-0.19999999999999998,,9.0,2.0,6.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.88,,
+4295,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,9.0,2.0,6.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,161,4.59,,
+4455,explanation,False,1,CALI,5.0,5.0,0.0,,7.0,3.0,5.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > Compactness > roundness,134,3.84,,
+4484,explanation,False,1,CALI,5.0,5.0,-0.19999999999999998,,8.0,3.0,6.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,126,3.58,,
+4518,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,162,4.58,,
+4670,explanation,False,1,CALI,5.0,5.0,-0.19999999999999998,,8.0,2.0,5.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,163,4.63,,
+4698,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,9.0,2.0,6.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.85,,
+4791,explanation,False,1,CALI,5.0,5.0,-0.6,,9.0,2.0,6.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,162,4.65,,
+4802,explanation,False,1,CALI,5.0,5.0,-0.6,,8.0,2.0,5.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.91,,
+4864,explanation,False,1,CALI,5.0,5.0,-0.19999999999999998,,8.0,3.0,6.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,162,4.68,,
+4887,explanation,False,1,CALI,5.0,5.0,-0.6,,9.0,3.0,7.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,153,4.44,,
+4971,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,7.0,3.0,5.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.92,,
+5013,explanation,False,1,CALI,5.0,5.0,0.0,,7.0,3.0,5.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,163,4.73,,
+5027,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,7.0,3.0,5.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.95,,
+5169,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,8.0,2.0,5.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.93,,
+5220,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,9.0,1.0,5.0,4.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.95,,
+5295,explanation,False,1,CALI,5.0,5.0,-0.19999999999999998,,8.0,3.0,6.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.94,,
+5333,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,8.0,2.0,5.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.94,,
+5363,explanation,False,1,CALI,5.0,5.0,-0.6,,9.0,2.0,6.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,163,4.76,,
+5376,explanation,False,1,CALI,5.0,5.0,-0.9999999999999999,,8.0,3.0,6.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.93,,
+5436,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,8.0,3.0,6.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.94,,
+5459,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,8.0,3.0,6.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > Compactness > AspectRation,135,3.93,,
+5468,explanation,False,1,CALI,5.0,5.0,-0.19999999999999998,,8.0,3.0,6.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,163,4.71,,
+5640,explanation,False,1,HOROZ,2.0,2.0,,"2 drivers compared, minimum 4",6.0,2.0,6.0,0.0,0.0,ShapeFactor3 > ShapeFactor4,165,4.72,,
+5647,explanation,False,1,HOROZ,5.0,5.0,-0.7999999999999999,,4.0,3.0,2.0,2.0,1.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > Compactness,180,5.2,,
+5682,explanation,False,1,HOROZ,5.0,5.0,-0.39999999999999997,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,134,3.91,,
+5747,explanation,False,1,HOROZ,5.0,5.0,-0.7999999999999999,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,128,3.74,,
+5752,explanation,False,1,HOROZ,5.0,5.0,-0.6,,6.0,3.0,4.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,128,3.74,,
+5784,explanation,False,1,HOROZ,5.0,5.0,-0.19999999999999998,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,181,5.22,,
+5857,explanation,False,1,HOROZ,2.0,2.0,,"2 drivers compared, minimum 4",9.0,2.0,9.0,0.0,0.0,ShapeFactor3 > ShapeFactor4,161,4.61,,
+5916,explanation,False,1,HOROZ,5.0,5.0,-0.9999999999999999,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,167,4.81,,
+5985,explanation,False,1,HOROZ,5.0,5.0,-0.7999999999999999,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,167,4.77,,
+6141,explanation,False,1,HOROZ,5.0,5.0,-0.19999999999999998,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,134,3.9,,
+6188,explanation,False,1,HOROZ,5.0,5.0,-0.9999999999999999,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,128,3.73,,
+6381,explanation,False,1,HOROZ,5.0,5.0,-0.19999999999999998,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,159,4.6,,
+6415,explanation,False,1,HOROZ,5.0,5.0,-0.19999999999999998,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,151,4.37,,
+6528,explanation,False,1,HOROZ,5.0,5.0,-0.39999999999999997,,7.0,2.0,4.0,3.0,3.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > roundness,142,4.09,,
+6625,explanation,False,1,HOROZ,5.0,5.0,-0.39999999999999997,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,182,5.17,,
+6694,explanation,False,1,HOROZ,5.0,5.0,-0.19999999999999998,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,134,3.88,,
+6854,explanation,False,1,HOROZ,5.0,5.0,-0.6,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > AspectRation > Solidity > roundness,163,4.7,,
+6968,explanation,False,1,HOROZ,5.0,5.0,-0.39999999999999997,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,134,3.86,,
+6992,explanation,False,1,HOROZ,5.0,5.0,-0.39999999999999997,,6.0,4.0,5.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,134,3.86,,
+7008,explanation,False,1,HOROZ,5.0,5.0,-0.6,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > roundness,163,4.9,,
+7085,explanation,False,1,HOROZ,5.0,5.0,-0.7999999999999999,,3.0,3.0,1.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > Compactness > AspectRation,130,3.69,,
+7184,explanation,False,1,HOROZ,5.0,5.0,-0.7999999999999999,,6.0,2.0,3.0,3.0,2.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > AspectRation,118,3.45,,
+7192,explanation,False,1,HOROZ,5.0,5.0,-0.39999999999999997,,3.0,4.0,2.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,182,5.36,,
+7262,explanation,False,1,HOROZ,5.0,5.0,-0.19999999999999998,,3.0,4.0,2.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,171,5.16,,
+7270,explanation,False,1,HOROZ,5.0,5.0,-0.7999999999999999,,4.0,4.0,3.0,1.0,1.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > roundness,172,5.22,,
+7339,explanation,False,1,HOROZ,5.0,4.0,-0.6666666666666669,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation,134,4.02,,
+7384,explanation,False,1,HOROZ,5.0,5.0,-0.19999999999999998,,5.0,3.0,3.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Eccentricity,172,4.98,,
+7408,explanation,False,1,CALI,5.0,5.0,-0.39999999999999997,,10.0,1.0,6.0,4.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,134,3.9,,
+7442,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,6.0,3.0,4.0,2.0,1.0,ShapeFactor3 > Eccentricity > ConvexArea > Compactness > ShapeFactor4,130,3.8,,
+7525,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,8.0,3.0,6.0,2.0,0.0,ShapeFactor3 > Eccentricity > AspectRation > Compactness > Solidity,128,3.73,,
+7527,explanation,False,1,DERMASON,5.0,5.0,-0.6,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > Compactness > Solidity,191,5.38,,
+7573,explanation,False,1,DERMASON,5.0,5.0,-0.6,,8.0,4.0,7.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > ConvexArea > Solidity,182,5.1,,
+7707,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,7.0,3.0,5.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > Compactness > AspectRation,183,5.11,,
+7799,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,7.0,3.0,5.0,2.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > Compactness > AspectRation,174,4.87,,
+7883,explanation,False,1,SIRA,5.0,5.0,0.0,,7.0,2.0,4.0,3.0,2.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,175,4.88,,
+7922,explanation,False,1,SIRA,5.0,5.0,-0.6,,6.0,4.0,5.0,1.0,1.0,ShapeFactor3 > Solidity > roundness > ShapeFactor4 > AspectRation,174,4.91,,
+8108,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,7.0,3.0,5.0,2.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > Eccentricity,133,3.83,,
+8167,explanation,False,1,SIRA,5.0,5.0,-0.6,,7.0,2.0,4.0,3.0,2.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,176,5.0,,
+8168,explanation,False,1,SIRA,5.0,5.0,-0.6,,7.0,3.0,5.0,2.0,2.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,177,5.04,,
+8244,explanation,False,1,SIRA,2.0,2.0,,"2 drivers compared, minimum 4",6.0,2.0,6.0,0.0,0.0,ShapeFactor3 > ShapeFactor4,400,11.17,,
+8298,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,8.0,2.0,5.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,165,4.79,,
+8303,explanation,False,1,SIRA,5.0,5.0,-0.6,,6.0,4.0,5.0,1.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor4 > AspectRation,181,5.28,,
+8434,explanation,False,1,SIRA,5.0,5.0,-0.19999999999999998,,7.0,3.0,5.0,2.0,2.0,ShapeFactor3 > Solidity > roundness > ShapeFactor4 > AspectRation,174,5.06,,
+8471,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,6.0,4.0,5.0,1.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor4 > AspectRation,173,4.98,,
+8541,explanation,False,1,SIRA,5.0,5.0,-0.6,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,128,3.74,,
+8580,explanation,False,1,SIRA,5.0,5.0,-0.6,,8.0,2.0,5.0,3.0,3.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor4 > AspectRation,181,5.21,,
+8660,explanation,False,1,SIRA,5.0,5.0,-0.6,,6.0,3.0,4.0,2.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,180,5.21,,
+8760,explanation,False,1,SIRA,5.0,5.0,-0.6,,7.0,3.0,5.0,2.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,186,5.33,,
+8811,explanation,False,1,SIRA,5.0,5.0,-0.6,,8.0,2.0,5.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,167,4.8,,
+8928,explanation,False,1,SIRA,5.0,5.0,-0.9999999999999999,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > roundness,164,4.75,,
+9095,explanation,False,1,SIRA,5.0,5.0,-0.6,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,167,4.83,,
+9161,explanation,False,1,SIRA,5.0,5.0,-0.7999999999999999,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,167,4.81,,
+9216,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,6.0,2.0,3.0,3.0,3.0,ShapeFactor3 > Solidity > roundness > ShapeFactor1 > Compactness,125,3.69,,
+9268,explanation,False,1,SIRA,5.0,5.0,-0.6,,7.0,2.0,4.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,164,4.76,,
+9445,explanation,False,1,SIRA,5.0,5.0,-0.7999999999999999,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Compactness,173,5.01,,
+9571,explanation,False,1,SIRA,5.0,5.0,-0.6,,7.0,3.0,5.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,129,3.78,,
+9614,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,6.0,4.0,5.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,154,4.44,,
+9681,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,8.0,2.0,5.0,3.0,2.0,ShapeFactor3 > Solidity > roundness > ShapeFactor1 > Compactness,146,4.25,,
+9744,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,8.0,3.0,6.0,2.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor4 > AspectRation,171,4.91,,
+9826,explanation,False,1,SIRA,5.0,5.0,-0.6,,8.0,2.0,5.0,3.0,3.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,137,3.99,,
+9832,explanation,False,1,SIRA,5.0,5.0,-0.6,,6.0,3.0,4.0,2.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,175,5.05,,
+9839,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,7.0,2.0,4.0,3.0,2.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,164,4.75,,
+9885,explanation,False,1,SIRA,5.0,5.0,-0.6,,8.0,2.0,5.0,3.0,1.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor1 > ShapeFactor2,180,5.17,,
+9972,explanation,False,1,BARBUNYA,5.0,5.0,-0.19999999999999998,,8.0,2.0,5.0,3.0,3.0,ShapeFactor3 > Solidity > ShapeFactor4 > AspectRation > roundness,182,5.24,,
+9977,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > Solidity > Compactness > ShapeFactor4 > AspectRation,167,4.83,,
+10038,explanation,False,1,SIRA,5.0,5.0,-0.6,,5.0,4.0,4.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,168,4.86,,
+10046,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,8.0,3.0,6.0,2.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > AspectRation > Compactness,169,4.89,,
+10147,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,4.0,4.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > ConvexArea > Solidity,182,5.26,,
+10240,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,5.0,4.0,4.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > ConvexArea,128,3.78,,
+10257,explanation,False,1,DERMASON,5.0,5.0,-0.6,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > Compactness > AspectRation,130,4.03,,
+10272,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > AspectRation > Compactness > Solidity,128,3.65,,
+10348,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > AspectRation > Compactness > Solidity,123,3.55,,
+10454,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,153,4.51,,
+10553,explanation,False,1,DERMASON,5.0,5.0,-0.6,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > Solidity > Compactness,180,5.44,,
+10587,explanation,False,1,DERMASON,5.0,5.0,-0.6,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,130,4.04,,
+10659,explanation,False,1,DERMASON,5.0,5.0,-0.6,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > Solidity > Compactness,185,5.6,,
+10750,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,152,4.52,,
+10755,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > Compactness,161,4.71,,
+10857,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,4.0,4.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > ConvexArea,128,3.79,,
+10933,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,130,3.81,,
+10947,explanation,False,1,DERMASON,5.0,5.0,-0.6,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > AspectRation > Compactness > Solidity,128,3.72,,
+11016,explanation,False,1,DERMASON,5.0,5.0,-0.6,,4.0,4.0,3.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > ConvexArea > Compactness,137,3.94,,
+11133,explanation,False,1,DERMASON,5.0,5.0,-0.6,,6.0,5.0,6.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,129,3.7,,
+11176,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,152,4.34,,
+11212,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Solidity,184,5.16,,
+11222,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,6.0,4.0,5.0,1.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,152,4.31,,
+11261,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > Compactness > Solidity,191,5.4,,
+11455,explanation,False,1,DERMASON,5.0,5.0,-0.6,,6.0,5.0,6.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,125,3.62,,
+11509,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,6.0,5.0,6.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > AspectRation > Compactness,128,3.73,,
+11546,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,6.0,5.0,6.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,129,3.74,,
+11589,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > Solidity > Compactness,180,5.14,,
+11655,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > AspectRation > Compactness,128,3.75,,
+11741,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,6.0,5.0,6.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > AspectRation > Compactness,128,3.75,,
+11746,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > Compactness > Solidity,175,5.02,,
+12166,explanation,False,1,DERMASON,5.0,5.0,-0.6,,5.0,5.0,5.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > Compactness > Solidity,194,5.58,,
+12295,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,6.0,5.0,6.0,0.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > Compactness > AspectRation,130,3.83,,
+12360,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > ConvexArea,129,3.81,,
+12401,explanation,False,1,DERMASON,5.0,5.0,-0.6,,5.0,3.0,3.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > roundness > Solidity > Compactness,185,5.33,,
+12406,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > AspectRation > Compactness,128,3.77,,
+12407,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,129,3.8,,
+12565,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,129,3.76,,
+12583,explanation,False,1,DERMASON,5.0,5.0,-0.6,,7.0,4.0,6.0,1.0,1.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > Compactness > Solidity,194,5.56,,
+12700,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,6.0,5.0,6.0,0.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,152,4.38,,
+12838,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,129,3.78,,
+12840,explanation,False,1,DERMASON,5.0,5.0,-0.6,,6.0,3.0,4.0,2.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,129,3.77,,
+12893,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > Eccentricity > AspectRation > ShapeFactor2 > Compactness,129,3.73,,
+12922,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,7.0,4.0,6.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,130,3.79,,
+12960,explanation,False,1,DERMASON,2.0,2.0,,"2 drivers compared, minimum 4",6.0,2.0,6.0,0.0,0.0,ShapeFactor3 > Solidity,72,2.2,,
+13003,explanation,False,1,DERMASON,5.0,5.0,-0.6,,7.0,3.0,5.0,2.0,1.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > AspectRation > Compactness,128,3.74,,
+13052,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,7.0,2.0,4.0,3.0,3.0,ShapeFactor3 > ShapeFactor4 > Solidity > Compactness > AspectRation,172,4.92,,
+13170,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,8.0,4.0,7.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > AspectRation > Compactness,128,3.73,,
+13270,explanation,False,1,DERMASON,5.0,5.0,-0.6,,8.0,3.0,6.0,2.0,1.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > Compactness > Solidity,180,5.12,,
+13331,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,4.0,4.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,129,3.76,,
+13369,explanation,False,1,DERMASON,5.0,5.0,-0.39999999999999997,,5.0,3.0,3.0,2.0,1.0,ShapeFactor3 > ShapeFactor4 > roundness > Solidity > Compactness,203,5.74,,
+13395,explanation,False,1,DERMASON,5.0,5.0,-0.9999999999999999,,9.0,3.0,7.0,2.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > Compactness > Solidity,193,5.45,,
+13406,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,6.0,4.0,5.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor4 > AspectRation > Compactness,125,3.62,,
+13440,explanation,False,1,DERMASON,5.0,5.0,0.0,,6.0,5.0,6.0,0.0,0.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,152,4.34,,
+13464,explanation,False,1,SIRA,5.0,5.0,-0.39999999999999997,,6.0,4.0,5.0,1.0,1.0,ShapeFactor3 > ShapeFactor4 > Solidity > roundness > AspectRation,167,4.75,,
+13466,explanation,False,1,DERMASON,5.0,5.0,-0.7999999999999999,,5.0,4.0,4.0,1.0,0.0,ShapeFactor3 > Eccentricity > ShapeFactor2 > AspectRation > Compactness,128,3.72,,
+34,label,False,1,SEKER,,,,,,,,,,,9,0.73,BARBUNYA,False
+163,label,False,1,SEKER,,,,,,,,,,,9,0.47,BARBUNYA,False
+164,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+227,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+314,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+379,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+454,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+707,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+729,label,False,1,SEKER,,,,,,,,,,,9,0.47,BARBUNYA,False
+737,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+738,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+797,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+804,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+838,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+873,label,False,1,SEKER,,,,,,,,,,,9,0.49,BARBUNYA,False
+919,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+955,label,False,1,SEKER,,,,,,,,,,,9,0.49,BARBUNYA,False
+965,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+1162,label,False,1,SEKER,,,,,,,,,,,9,0.49,BARBUNYA,False
+1169,label,False,1,SEKER,,,,,,,,,,,9,0.49,BARBUNYA,False
+1263,label,False,1,SEKER,,,,,,,,,,,9,0.5,BARBUNYA,False
+1366,label,False,1,SEKER,,,,,,,,,,,9,0.49,BARBUNYA,False
+1372,label,False,1,SEKER,,,,,,,,,,,9,0.48,BARBUNYA,False
+1402,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+1407,label,False,1,SEKER,,,,,,,,,,,9,0.49,BARBUNYA,False
+1532,label,False,1,SEKER,,,,,,,,,,,9,0.49,BARBUNYA,False
+1644,label,False,1,SEKER,,,,,,,,,,,9,0.5,BARBUNYA,False
+1801,label,False,1,SEKER,,,,,,,,,,,9,0.49,BARBUNYA,False
+1847,label,False,1,SEKER,,,,,,,,,,,9,0.5,BARBUNYA,False
+1940,label,False,1,SEKER,,,,,,,,,,,9,0.5,BARBUNYA,False
+2041,label,False,1,BARBUNYA,,,,,,,,,,,9,0.49,BARBUNYA,True
+2144,label,False,1,BARBUNYA,,,,,,,,,,,9,0.5,BARBUNYA,True
+2149,label,False,1,BARBUNYA,,,,,,,,,,,9,0.5,BARBUNYA,True
+2173,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+2224,label,False,1,BARBUNYA,,,,,,,,,,,9,0.5,BARBUNYA,True
+2280,label,False,1,BARBUNYA,,,,,,,,,,,9,0.5,BARBUNYA,True
+2433,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+2639,label,False,1,BARBUNYA,,,,,,,,,,,9,0.5,BARBUNYA,True
+2796,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+2893,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+2897,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+2911,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+2924,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+3067,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+3071,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+3169,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+3207,label,False,1,BARBUNYA,,,,,,,,,,,9,0.5,BARBUNYA,True
+3330,label,False,1,BARBUNYA,,,,,,,,,,,9,0.52,BARBUNYA,True
+3347,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+3365,label,False,1,BOMBAY,,,,,,,,,,,9,0.51,BARBUNYA,False
+3489,label,False,1,BOMBAY,,,,,,,,,,,9,0.74,BARBUNYA,False
+3577,label,False,1,BOMBAY,,,,,,,,,,,9,0.47,BARBUNYA,False
+3659,label,False,1,BOMBAY,,,,,,,,,,,9,0.48,BARBUNYA,False
+3667,label,False,1,BOMBAY,,,,,,,,,,,9,0.47,BARBUNYA,False
+3725,label,False,1,BOMBAY,,,,,,,,,,,9,0.48,BARBUNYA,False
+3782,label,False,1,BOMBAY,,,,,,,,,,,9,0.47,BARBUNYA,False
+3866,label,False,1,BOMBAY,,,,,,,,,,,9,0.48,BARBUNYA,False
+4029,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4243,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4295,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4455,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4484,label,False,1,CALI,,,,,,,,,,,9,0.47,BARBUNYA,False
+4518,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4670,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4698,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4791,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4802,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4864,label,False,1,CALI,,,,,,,,,,,9,0.49,BARBUNYA,False
+4887,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+4971,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+5013,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+5027,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+5169,label,False,1,CALI,,,,,,,,,,,9,0.49,BARBUNYA,False
+5220,label,False,1,CALI,,,,,,,,,,,9,0.49,BARBUNYA,False
+5295,label,False,1,CALI,,,,,,,,,,,9,0.49,BARBUNYA,False
+5333,label,False,1,CALI,,,,,,,,,,,9,0.49,BARBUNYA,False
+5363,label,False,1,CALI,,,,,,,,,,,9,0.49,BARBUNYA,False
+5376,label,False,1,CALI,,,,,,,,,,,9,0.51,BARBUNYA,False
+5436,label,False,1,CALI,,,,,,,,,,,9,0.49,BARBUNYA,False
+5459,label,False,1,CALI,,,,,,,,,,,9,0.49,BARBUNYA,False
+5468,label,False,1,CALI,,,,,,,,,,,9,0.5,BARBUNYA,False
+5640,label,False,1,HOROZ,,,,,,,,,,,9,0.49,BARBUNYA,False
+5647,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+5682,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+5747,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+5752,label,False,1,HOROZ,,,,,,,,,,,9,0.51,BARBUNYA,False
+5784,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+5857,label,False,1,HOROZ,,,,,,,,,,,9,0.51,BARBUNYA,False
+5916,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+5985,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+6141,label,False,1,HOROZ,,,,,,,,,,,9,0.51,BARBUNYA,False
+6188,label,False,1,HOROZ,,,,,,,,,,,9,0.51,BARBUNYA,False
+6381,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+6415,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+6528,label,False,1,HOROZ,,,,,,,,,,,9,0.51,BARBUNYA,False
+6625,label,False,1,HOROZ,,,,,,,,,,,9,0.52,BARBUNYA,False
+6694,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+6854,label,False,1,HOROZ,,,,,,,,,,,9,0.5,BARBUNYA,False
+6968,label,False,1,HOROZ,,,,,,,,,,,9,0.51,BARBUNYA,False
+6992,label,False,1,HOROZ,,,,,,,,,,,9,0.52,BARBUNYA,False
+7008,label,False,1,HOROZ,,,,,,,,,,,9,0.76,BARBUNYA,False
+7085,label,False,1,HOROZ,,,,,,,,,,,9,0.47,BARBUNYA,False
+7184,label,False,1,HOROZ,,,,,,,,,,,9,0.48,BARBUNYA,False
+7192,label,False,1,HOROZ,,,,,,,,,,,9,0.48,BARBUNYA,False
+7262,label,False,1,HOROZ,,,,,,,,,,,9,0.48,BARBUNYA,False
+7270,label,False,1,HOROZ,,,,,,,,,,,9,0.48,BARBUNYA,False
+7339,label,False,1,HOROZ,,,,,,,,,,,9,0.48,BARBUNYA,False
+7384,label,False,1,HOROZ,,,,,,,,,,,9,0.48,BARBUNYA,False
+7408,label,False,1,CALI,,,,,,,,,,,9,0.48,BARBUNYA,False
+7442,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+7525,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+7527,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+7573,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+7707,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+7799,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+7883,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+7922,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8108,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8167,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8168,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8244,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8298,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8303,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8434,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8471,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8541,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8580,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+8660,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8760,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8811,label,False,1,SIRA,,,,,,,,,,,9,0.49,BARBUNYA,False
+8928,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9095,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9161,label,False,1,SIRA,,,,,,,,,,,9,0.48,BARBUNYA,False
+9216,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9268,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9445,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9571,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9614,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9681,label,False,1,SIRA,,,,,,,,,,,9,0.51,BARBUNYA,False
+9744,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9826,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9832,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+9839,label,False,1,SIRA,,,,,,,,,,,9,0.51,BARBUNYA,False
+9885,label,False,1,SIRA,,,,,,,,,,,9,0.51,BARBUNYA,False
+9972,label,False,1,BARBUNYA,,,,,,,,,,,9,0.51,BARBUNYA,True
+9977,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+10038,label,False,1,SIRA,,,,,,,,,,,9,0.51,BARBUNYA,False
+10046,label,False,1,SIRA,,,,,,,,,,,9,0.5,BARBUNYA,False
+10147,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+10240,label,False,1,DERMASON,,,,,,,,,,,9,0.52,BARBUNYA,False
+10257,label,False,1,DERMASON,,,,,,,,,,,9,0.74,BARBUNYA,False
+10272,label,False,1,DERMASON,,,,,,,,,,,9,0.47,BARBUNYA,False
+10348,label,False,1,DERMASON,,,,,,,,,,,9,0.47,BARBUNYA,False
+10454,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+10553,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+10587,label,False,1,DERMASON,,,,,,,,,,,9,0.47,BARBUNYA,False
+10659,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+10750,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+10755,label,False,1,DERMASON,,,,,,,,,,,9,0.47,BARBUNYA,False
+10857,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+10933,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+10947,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11016,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11133,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11176,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+11212,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11222,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11261,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11455,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11509,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11546,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+11589,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+11655,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+11741,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+11746,label,False,1,DERMASON,,,,,,,,,,,9,0.48,BARBUNYA,False
+12166,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12295,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12360,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12401,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12406,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12407,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12565,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12583,label,False,1,DERMASON,,,,,,,,,,,9,0.5,BARBUNYA,False
+12700,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12838,label,False,1,DERMASON,,,,,,,,,,,9,0.5,BARBUNYA,False
+12840,label,False,1,DERMASON,,,,,,,,,,,9,0.49,BARBUNYA,False
+12893,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+12922,label,False,1,DERMASON,,,,,,,,,,,9,0.5,BARBUNYA,False
+12960,label,False,1,DERMASON,,,,,,,,,,,9,0.5,BARBUNYA,False
+13003,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+13052,label,False,1,SIRA,,,,,,,,,,,9,0.51,BARBUNYA,False
+13170,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+13270,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+13331,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+13369,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+13395,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+13406,label,False,1,DERMASON,,,,,,,,,,,9,0.5,BARBUNYA,False
+13440,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
+13464,label,False,1,SIRA,,,,,,,,,,,9,0.52,BARBUNYA,False
+13466,label,False,1,DERMASON,,,,,,,,,,,9,0.51,BARBUNYA,False
